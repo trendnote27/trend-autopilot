@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --main: {{ t.main }};
+    --bg: {{ t.bg }};
+    --ink: {{ t.ink }};
+    --soft: {{ t.soft }};
+    --accent: {{ t.accent }};
+    --on-main: {{ t.on_main }};
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: {{ W }}px; height: {{ H }}px; }
+  body {
+    font-family: 'Pretendard', 'Pretendard Variable', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    overflow: hidden;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+  .card { position: relative; width: 100%; height: 100%; padding: 88px 84px 84px; display: flex; flex-direction: column; }
+
+  /* 공통 상단·하단 */
+  .top { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; }
+  .pill { display: inline-block; padding: 12px 26px; border-radius: 999px; font-size: 30px; font-weight: 800; background: var(--main); color: var(--on-main); }
+  .count { font-variant-numeric: tabular-nums; opacity: .55; }
+  .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; font-size: 26px; font-weight: 600; opacity: .6; }
+
+  /* ── 표지 ── */
+  .cover { background: var(--main); color: var(--on-main); }
+  .cover .pill { background: var(--on-main); color: var(--main); }
+  .cover .count { opacity: .7; }
+  .cover .deco { position: absolute; right: -180px; bottom: -180px; width: 720px; height: 720px; border-radius: 50%; background: var(--accent); opacity: .9; }
+  .cover .deco2 { position: absolute; right: 250px; bottom: 380px; width: 120px; height: 120px; border-radius: 50%; border: 14px solid var(--on-main); opacity: .9; }
+  .cover .body { position: relative; margin-top: 120px; z-index: 2; }
+  .cover h1 { font-size: 132px; line-height: 1.08; font-weight: 900; letter-spacing: -0.045em; max-height: 600px; }
+  .cover .sub { margin-top: 44px; font-size: 42px; line-height: 1.45; font-weight: 600; opacity: .92; max-width: 780px; }
+  .cover .foot { position: relative; z-index: 2; opacity: .85; }
+  .swipe { font-weight: 800; letter-spacing: .04em; }
+
+  /* ── 정보 카드 ── */
+  .item .brand { margin-top: 84px; font-size: 40px; font-weight: 800; color: var(--main); letter-spacing: -0.02em; }
+  .item h2 { margin-top: 18px; font-size: 92px; line-height: 1.13; font-weight: 900; letter-spacing: -0.04em; max-height: 330px; }
+  .rows { margin-top: 56px; border-top: 4px solid var(--ink); }
+  .row { display: flex; gap: 32px; padding: 30px 0; border-bottom: 2px solid var(--soft); font-size: 40px; line-height: 1.35; }
+  .row .k { flex: 0 0 168px; font-weight: 800; color: var(--main); }
+  .row .v { flex: 1; font-weight: 600; }
+  .note { margin-top: 40px; padding: 30px 36px; border-radius: 28px; background: var(--soft); font-size: 34px; line-height: 1.5; font-weight: 600; }
+  .note b { color: var(--main); }
+
+  /* ── 마무리 ── */
+  .outro { background: var(--ink); color: #fff; }
+  .outro .pill { background: var(--main); color: var(--on-main); }
+  .outro .body { margin-top: 150px; }
+  .outro h2 { font-size: 104px; line-height: 1.12; font-weight: 900; letter-spacing: -0.045em; }
+  .outro h2 em { font-style: normal; color: var(--accent); }
+  .outro .sub { margin-top: 40px; font-size: 40px; line-height: 1.5; opacity: .8; font-weight: 600; }
+  .actions { margin-top: 80px; display: flex; gap: 24px; }
+  .act { flex: 1; padding: 34px 0; text-align: center; border: 3px solid rgba(255,255,255,.35); border-radius: 26px; font-size: 36px; font-weight: 800; }
+  .act.on { background: var(--main); border-color: var(--main); color: var(--on-main); }
+  .outro .foot { opacity: .55; }
+  .src { font-size: 24px; max-width: 640px; line-height: 1.4; }
+</style>
+</head>
+<body>
+{% if kind == 'cover' %}
+<div class="card cover">
+  <div class="deco"></div><div class="deco2"></div>
+  <div class="top"><span class="pill">{{ s.eyebrow }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
+  <div class="body">
+    <h1 data-fit>{{ s.title | nl2br }}</h1>
+    {% if s.subtitle %}<p class="sub">{{ s.subtitle }}</p>{% endif %}
+  </div>
+  <div class="foot"><span>{{ handle }}</span><span class="swipe">SWIPE →</span></div>
+</div>
+
+{% elif kind == 'item' %}
+<div class="card item">
+  <div class="top"><span class="pill">{{ s.tag }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
+  {% if s.brand %}<div class="brand">{{ s.brand }}</div>{% endif %}
+  <h2 data-fit>{{ s.title | nl2br }}</h2>
+  {% if s.rows %}
+  <div class="rows">
+    {% for r in s.rows[:4] %}<div class="row"><span class="k">{{ r.label }}</span><span class="v">{{ r.value }}</span></div>{% endfor %}
+  </div>
+  {% endif %}
+  {% if s.note %}<div class="note">{{ s.note | safe_bold }}</div>{% endif %}
+  <div class="foot"><span>{{ handle }}</span><span>{{ footer_label }}</span></div>
+</div>
+
+{% else %}
+<div class="card outro">
+  <div class="top"><span class="pill">{{ s.eyebrow or '오늘의 정리 끝' }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
+  <div class="body">
+    <h2>{{ s.title | nl2br | accent }}</h2>
+    {% if s.subtitle %}<p class="sub">{{ s.subtitle }}</p>{% endif %}
+    <div class="actions"><div class="act on">저장하기</div><div class="act">팔로우</div><div class="act">공유하기</div></div>
+  </div>
+  <div class="foot"><span class="src">{{ source_note }}</span><span>{{ handle }}</span></div>
+</div>
+{% endif %}
+
+<script>
+  // 제목이 넘치면 글자 크기를 줄여서 맞춥니다
+  document.querySelectorAll('[data-fit]').forEach(el => {
+    const max = parseFloat(getComputedStyle(el).maxHeight) || 9999;
+    let size = parseFloat(getComputedStyle(el).fontSize);
+    while (el.scrollHeight > max + 2 && size > 40) {
+      size -= 4;
+      el.style.fontSize = size + 'px';
+    }
+  });
+</script>
+</body>
+</html>

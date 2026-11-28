@@ -1,0 +1,109 @@
+# ─────────────────────────────────────────────
+#  브랜드 감시 목록
+#
+#  tier1 = 집중 감시 (브랜드명으로 매일 따로 검색 + 공식 페이지 감시 가능)
+#  tier2 = 공정위 공식 목록에서 자동으로 불러온 전체 외식 브랜드
+#          → data/brands_ftc.yaml (tools/import_ftc.py로 생성)
+#          키워드 뉴스에 이 브랜드명이 나오면 후보로 잡습니다.
+#
+#  항목 형식:
+#    - name: 브랜드명
+#      aliases: [다른 표기, 줄임말]     # 뉴스 제목 매칭용
+#      watch_url: ""                    # (선택) 공식 신메뉴/이벤트 페이지 주소
+#
+#  ※ watch_url은 직접 공식 홈페이지에서 '신메뉴'·'이벤트' 메뉴 주소를 복사해 넣어 주세요.
+# ─────────────────────────────────────────────
+
+food:
+  tier1:
+    # 버거
+    - {name: 맥도날드, aliases: [맥날]}
+    - {name: 버거킹}
+    - {name: 롯데리아}
+    - {name: 맘스터치}
+    - {name: KFC}
+    - {name: 노브랜드버거}
+    - {name: 프랭크버거}
+    # 커피·음료
+    - {name: 스타벅스, aliases: [스벅]}
+    - {name: 투썸플레이스, aliases: [투썸]}
+    - {name: 이디야커피, aliases: [이디야]}
+    - {name: 메가MGC커피, aliases: [메가커피, 메가MGC]}
+    - {name: 컴포즈커피}
+    - {name: 빽다방}
+    - {name: 할리스}
+    - {name: 파스쿠찌}
+    - {name: 폴바셋}
+    - {name: 더벤티}
+    - {name: 공차}
+    # 베이커리·디저트
+    - {name: 파리바게뜨, aliases: [파리바게트]}
+    - {name: 뚜레쥬르}
+    - {name: 배스킨라빈스, aliases: [베라]}
+    - {name: 던킨}
+    - {name: 설빙}
+    # 치킨
+    - {name: BBQ, aliases: [비비큐]}
+    - {name: bhc, aliases: [BHC, bhc치킨]}
+    - {name: 교촌치킨, aliases: [교촌]}
+    - {name: 굽네치킨, aliases: [굽네]}
+    - {name: 푸라닭}
+    - {name: 처갓집양념치킨, aliases: [처갓집]}
+    - {name: 60계치킨, aliases: [60계]}
+    - {name: 네네치킨}
+    # 피자
+    - {name: 도미노피자, aliases: [도미노]}
+    - {name: 피자헛}
+    - {name: 파파존스}
+    - {name: 피자스쿨}
+    # 분식·간편식
+    - {name: 서브웨이}
+    - {name: 이삭토스트}
+    - {name: 동대문엽기떡볶이, aliases: [엽기떡볶이, 엽떡]}
+    - {name: 신전떡볶이}
+    - {name: 본죽}
+    - {name: 명랑핫도그}
+
+beauty:
+  tier1:
+    # 뷰티 편집숍·행사 (브랜드는 아니지만 신상·세일 소식의 중심)
+    - {name: 올리브영, aliases: [올영, 올영세일]}
+    # 색조
+    - {name: 롬앤, aliases: [rom&nd]}
+    - {name: 클리오, aliases: [CLIO]}
+    - {name: 페리페라}
+    - {name: 웨이크메이크}
+    - {name: 3CE}
+    - {name: 힌스}
+    - {name: 어뮤즈}
+    - {name: 퓌}
+    - {name: 데이지크}
+    - {name: 투쿨포스쿨}
+    - {name: 릴리바이레드}
+    - {name: 에뛰드}
+    # 스킨케어
+    - {name: 라운드랩}
+    - {name: 토리든}
+    - {name: 아누아}
+    - {name: 메디힐}
+    - {name: 닥터지}
+    - {name: 달바}
+    - {name: 넘버즈인}
+    - {name: 마녀공장}
+    - {name: 에스트라}
+    - {name: 아비브}
+    - {name: 조선미녀}
+    - {name: 스킨1004}
+    - {name: 코스알엑스, aliases: [COSRX]}
+    - {name: 구달}
+    - {name: 브링그린}
+    - {name: 셀퓨전씨}
+    - {name: 닥터자르트}
+    - {name: 이니스프리}
+    - {name: 라네즈}
+    - {name: 바닐라코}
+    - {name: 바이오더마}
+    - {name: 라로슈포제}
+
+# 다루지 않을 브랜드 (이해관계가 있거나 관심 없는 브랜드). 정확한 브랜드명으로 적어주세요.
+exclude_brands: []
