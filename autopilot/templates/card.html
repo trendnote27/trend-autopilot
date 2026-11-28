@@ -1,118 +1,140 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8">
 <style>
-  :root {
-    --main: {{ t.main }};
-    --bg: {{ t.bg }};
-    --ink: {{ t.ink }};
-    --soft: {{ t.soft }};
-    --accent: {{ t.accent }};
-    --on-main: {{ t.on_main }};
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: {{ W }}px; height: {{ H }}px; }
-  body {
-    font-family: 'Pretendard', 'Pretendard Variable', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
-    color: var(--ink);
-    background: var(--bg);
-    overflow: hidden;
-    word-break: keep-all;
-    -webkit-font-smoothing: antialiased;
-  }
-  .card { position: relative; width: 100%; height: 100%; padding: 88px 84px 84px; display: flex; flex-direction: column; }
+:root { --accent: {{ accent }}; --pastel: {{ pastel }}; --pastel-deep: {{ pastel_deep }}; --paper:#FFFFFF; --ink:#161616; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1350px; overflow:hidden; }
+body { font-family:'Pretendard','Pretendard Variable','Noto Sans CJK KR','Noto Sans KR',sans-serif; word-break:keep-all; -webkit-font-smoothing:antialiased; color:var(--ink); }
+.card { position:relative; width:1080px; height:1350px; overflow:hidden; background:var(--paper); }
+.wm { position:absolute; font-weight:900; letter-spacing:-.04em; color:var(--ink); }
+.wm b { color:var(--accent); font-weight:900; }
+.frame { position:absolute; left:48px; right:48px; border-radius:28px; overflow:hidden; background:#f2f2f2; }
+.frame img { width:100%; height:100%; object-fit:cover; display:block; }
+.credit { position:absolute; font-size:21px; color:#8a8580; font-weight:500; max-width:960px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.count { position:absolute; top:44px; right:52px; padding:8px 20px; border-radius:999px; background:#fff; border:2px solid #ececec; color:#555; font-size:23px; font-weight:700; }
+.tag { display:inline-flex; align-items:center; gap:14px; margin-bottom:20px; }
+.tag .pill { padding:8px 20px; background:var(--accent); color:#fff; font-size:25px; font-weight:800; letter-spacing:.06em; border-radius:6px; }
+.tag .num { font-size:56px; font-weight:900; color:var(--accent); line-height:1; }
+.kicker { font-size:34px; font-weight:600; color:#5b5650; margin-bottom:10px; }
+.headline { font-size:92px; line-height:1.12; font-weight:900; letter-spacing:-.05em; max-height:310px; }
+em { font-style:normal; color:var(--accent); }
 
-  /* 공통 상단·하단 */
-  .top { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; }
-  .pill { display: inline-block; padding: 12px 26px; border-radius: 999px; font-size: 30px; font-weight: 800; background: var(--main); color: var(--on-main); }
-  .count { font-variant-numeric: tabular-nums; opacity: .55; }
-  .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; font-size: 26px; font-weight: 600; opacity: .6; }
+/* 표지 */
+.cover .wm { top:44px; left:56px; font-size:44px; }
+.cover .issue { position:absolute; top:54px; right:56px; font-size:24px; font-weight:700; color:#8a8580; letter-spacing:.08em; }
+.cover .frame { top:120px; height:720px; }
+.cover .bottom { position:absolute; left:64px; right:64px; top:880px; }
+.cover .credit { left:64px; bottom:40px; }
+.shape { position:absolute; top:120px; left:48px; right:48px; height:720px; border-radius:28px; background:#FFE7DA; overflow:hidden; }
+.shape:before { content:""; position:absolute; width:620px; height:620px; border-radius:50%; border:110px solid var(--accent); right:-170px; top:-170px; }
+.shape:after { content:""; position:absolute; width:120px; height:120px; border-radius:50%; background:#fff; left:120px; bottom:120px; }
 
-  /* ── 표지 ── */
-  .cover { background: var(--main); color: var(--on-main); }
-  .cover .pill { background: var(--on-main); color: var(--main); }
-  .cover .count { opacity: .7; }
-  .cover .deco { position: absolute; right: -180px; bottom: -180px; width: 720px; height: 720px; border-radius: 50%; background: var(--accent); opacity: .9; }
-  .cover .deco2 { position: absolute; right: 250px; bottom: 380px; width: 120px; height: 120px; border-radius: 50%; border: 14px solid var(--on-main); opacity: .9; }
-  .cover .body { position: relative; margin-top: 120px; z-index: 2; }
-  .cover h1 { font-size: 132px; line-height: 1.08; font-weight: 900; letter-spacing: -0.045em; max-height: 600px; }
-  .cover .sub { margin-top: 44px; font-size: 42px; line-height: 1.45; font-weight: 600; opacity: .92; max-width: 780px; }
-  .cover .foot { position: relative; z-index: 2; opacity: .85; }
-  .swipe { font-weight: 800; letter-spacing: .04em; }
+/* A 현장형 */
+.scene .wm { top:44px; left:56px; font-size:34px; }
+.scene .frame { top:116px; height:800px; }
+.scene .bottom { position:absolute; left:64px; right:64px; top:950px; }
+.scene h2 { font-size:62px; font-weight:900; letter-spacing:-.045em; line-height:1.15; margin-bottom:16px; max-height:150px; }
+.scene p { font-size:29px; line-height:1.6; color:#4a4540; font-weight:500; max-height:140px; overflow:hidden; }
+.chips { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; }
+.chips span { border:2px solid var(--accent); color:var(--accent); border-radius:999px; padding:6px 18px; font-size:24px; font-weight:700; background:#fff; }
+.scene .credit { left:64px; bottom:36px; }
 
-  /* ── 정보 카드 ── */
-  .item .brand { margin-top: 84px; font-size: 40px; font-weight: 800; color: var(--main); letter-spacing: -0.02em; }
-  .item h2 { margin-top: 18px; font-size: 92px; line-height: 1.13; font-weight: 900; letter-spacing: -0.04em; max-height: 330px; }
-  .rows { margin-top: 56px; border-top: 4px solid var(--ink); }
-  .row { display: flex; gap: 32px; padding: 30px 0; border-bottom: 2px solid var(--soft); font-size: 40px; line-height: 1.35; }
-  .row .k { flex: 0 0 168px; font-weight: 800; color: var(--main); }
-  .row .v { flex: 1; font-weight: 600; }
-  .note { margin-top: 40px; padding: 30px 36px; border-radius: 28px; background: var(--soft); font-size: 34px; line-height: 1.5; font-weight: 600; }
-  .note b { color: var(--main); }
+/* B 정리형 */
+.info { background:var(--pastel); }
+.info .wm { top:46px; left:50%; transform:translateX(-50%); font-size:34px; }
+.info .inner { position:absolute; top:130px; left:72px; right:72px; }
+.label { display:inline-block; background:var(--pastel-deep); padding:12px 24px 12px 18px; font-size:34px; font-weight:800; letter-spacing:-.02em; margin-bottom:30px; max-width:936px; }
+.label i { font-style:normal; display:inline-flex; width:46px; height:46px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-size:26px; margin-right:12px; vertical-align:middle; }
+.imgbox { width:100%; height:740px; border-radius:22px; overflow:hidden; background:#fff; }
+.imgbox img { width:100%; height:100%; object-fit:cover; display:block; }
+.imgcredit { text-align:right; font-size:21px; color:#7a756f; margin:12px 4px 26px; min-height:26px; }
+.body { font-size:32px; line-height:1.68; font-weight:500; color:#2a2a2a; }
+.body b { background:linear-gradient(transparent 58%, var(--pastel-deep) 58%); font-weight:800; }
+.facts { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; }
+.facts span { background:#fff; border-radius:999px; padding:10px 22px; font-size:26px; font-weight:700; }
+/* 사진 없는 정보 장 */
+.noimg .inner { top:110px; bottom:110px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+.noimg .big { font-size:220px; font-weight:900; color:var(--accent); line-height:1; letter-spacing:-.05em; margin-bottom:30px; opacity:.9; }
+.noimg .label { font-size:46px; padding:14px 28px 14px 20px; margin-bottom:46px; }
+.noimg .body { font-size:42px; line-height:1.72; }
+.noimg .label { padding:14px 28px; }
+.noimg .facts span { font-size:30px; padding:12px 26px; }
+.noimg .credit { left:72px; bottom:40px; color:#7a756f; }
 
-  /* ── 마무리 ── */
-  .outro { background: var(--ink); color: #fff; }
-  .outro .pill { background: var(--main); color: var(--on-main); }
-  .outro .body { margin-top: 150px; }
-  .outro h2 { font-size: 104px; line-height: 1.12; font-weight: 900; letter-spacing: -0.045em; }
-  .outro h2 em { font-style: normal; color: var(--accent); }
-  .outro .sub { margin-top: 40px; font-size: 40px; line-height: 1.5; opacity: .8; font-weight: 600; }
-  .actions { margin-top: 80px; display: flex; gap: 24px; }
-  .act { flex: 1; padding: 34px 0; text-align: center; border: 3px solid rgba(255,255,255,.35); border-radius: 26px; font-size: 36px; font-weight: 800; }
-  .act.on { background: var(--main); border-color: var(--main); color: var(--on-main); }
-  .outro .foot { opacity: .55; }
-  .src { font-size: 24px; max-width: 640px; line-height: 1.4; }
-</style>
-</head>
+/* 마무리 */
+.outro { background:var(--accent); color:#fff; }
+.outro .center { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.logo-circle { width:320px; height:320px; border-radius:50%; background:#fff; color:var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:center; margin-bottom:60px; }
+.logo-circle .w { font-size:{{ [80, (440 / ((brand.main ~ brand.accent)|length))|int]|min }}px; font-weight:900; letter-spacing:-.05em; }
+.logo-circle .w b { color:var(--accent); }
+.logo-circle .m { font-size:20px; letter-spacing:.42em; font-weight:800; color:#8a8580; margin-left:.42em; }
+.outro h3 { font-size:48px; font-weight:900; letter-spacing:-.03em; margin-bottom:16px; }
+.outro .tagline { font-size:32px; opacity:.9; margin-bottom:66px; font-weight:600; }
+.outro .follow { font-size:34px; font-weight:700; }
+.outro .follow b { background:#fff; color:var(--accent); padding:4px 16px; border-radius:6px; font-weight:900; }
+.outro .handle { position:absolute; bottom:56px; left:0; right:0; text-align:center; font-size:28px; font-weight:700; opacity:.85; }
+</style></head>
 <body>
+{% set logo %}{{ brand.main }}<b>{{ brand.accent }}</b>{% endset %}
 {% if kind == 'cover' %}
 <div class="card cover">
-  <div class="deco"></div><div class="deco2"></div>
-  <div class="top"><span class="pill">{{ s.eyebrow }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
-  <div class="body">
-    <h1 data-fit>{{ s.title | nl2br }}</h1>
-    {% if s.subtitle %}<p class="sub">{{ s.subtitle }}</p>{% endif %}
+  <div class="wm">{{ logo }}</div>
+  <div class="issue">{{ issue }}</div>
+  {% if s.photo %}<div class="frame"><img src="{{ s.photo }}"></div>{% else %}<div class="shape"></div>{% endif %}
+  <div class="bottom">
+    <div class="tag"><span class="pill">{{ s.series }}</span>{% if s.number %}<span class="num">{{ s.number }}</span>{% endif %}</div>
+    <div class="kicker">{{ s.kicker }}</div>
+    <div class="headline" data-fit>{{ s.headline | mark }}</div>
   </div>
-  <div class="foot"><span>{{ handle }}</span><span class="swipe">SWIPE →</span></div>
+  {% if s.credit %}<div class="credit">©redit | {{ s.credit }}</div>{% endif %}
 </div>
 
-{% elif kind == 'item' %}
-<div class="card item">
-  <div class="top"><span class="pill">{{ s.tag }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
-  {% if s.brand %}<div class="brand">{{ s.brand }}</div>{% endif %}
-  <h2 data-fit>{{ s.title | nl2br }}</h2>
-  {% if s.rows %}
-  <div class="rows">
-    {% for r in s.rows[:4] %}<div class="row"><span class="k">{{ r.label }}</span><span class="v">{{ r.value }}</span></div>{% endfor %}
+{% elif kind == 'scene' %}
+<div class="card scene">
+  <div class="wm">{{ logo }}</div>
+  <div class="count">{{ idx }}/{{ total }}</div>
+  <div class="frame"><img src="{{ s.photo }}"></div>
+  <div class="bottom">
+    <h2 data-fit>{{ s.title | mark }}</h2>
+    <p>{{ s.desc }}</p>
+    {% if s.meta %}<div class="chips">{% for m in s.meta[:3] %}<span>{{ m }}</span>{% endfor %}</div>{% endif %}
   </div>
-  {% endif %}
-  {% if s.note %}<div class="note">{{ s.note | safe_bold }}</div>{% endif %}
-  <div class="foot"><span>{{ handle }}</span><span>{{ footer_label }}</span></div>
+  {% if s.credit %}<div class="credit">©redit | {{ s.credit }}</div>{% endif %}
+</div>
+
+{% elif kind == 'info' %}
+<div class="card info {% if not s.photo %}noimg{% endif %}">
+  <div class="wm">{{ logo }}</div>
+  <div class="count">{{ idx }}/{{ total }}</div>
+  <div class="inner">
+    {% if not s.photo %}<div class="big">{{ '%02d' % s.no }}</div>{% endif %}
+    <div class="label">{% if s.photo %}<i>{{ s.no }}</i>{% endif %}{{ s.label | strip_mark }}</div>
+    {% if s.photo %}
+      <div class="imgbox"><img src="{{ s.photo }}"></div>
+      <div class="imgcredit">{{ s.credit }}</div>
+    {% endif %}
+    <div class="body">{{ s.body | mark_b }}</div>
+    {% if s.facts %}<div class="facts">{% for f in s.facts[:3] %}<span>{{ f }}</span>{% endfor %}</div>{% endif %}
+  </div>
+  {% if not s.photo and s.credit %}<div class="credit">©redit | {{ s.credit }}</div>{% endif %}
 </div>
 
 {% else %}
 <div class="card outro">
-  <div class="top"><span class="pill">{{ s.eyebrow or '오늘의 정리 끝' }}</span><span class="count">{{ idx }} / {{ total }}</span></div>
-  <div class="body">
-    <h2>{{ s.title | nl2br | accent }}</h2>
-    {% if s.subtitle %}<p class="sub">{{ s.subtitle }}</p>{% endif %}
-    <div class="actions"><div class="act on">저장하기</div><div class="act">팔로우</div><div class="act">공유하기</div></div>
+  <div class="center">
+    <div class="logo-circle"><div class="w">{{ logo }}</div><div class="m">MAGAZINE</div></div>
+    <h3>{{ brand.tagline }}</h3>
+    <div class="tagline">{{ brand.topics }}</div>
+    <div class="follow"><b>팔로우</b>하고 새 소식 먼저 받아보세요</div>
   </div>
-  <div class="foot"><span class="src">{{ source_note }}</span><span>{{ handle }}</span></div>
+  {% if handle %}<div class="handle">{{ handle }}</div>{% endif %}
 </div>
 {% endif %}
-
 <script>
-  // 제목이 넘치면 글자 크기를 줄여서 맞춥니다
   document.querySelectorAll('[data-fit]').forEach(el => {
     const max = parseFloat(getComputedStyle(el).maxHeight) || 9999;
     let size = parseFloat(getComputedStyle(el).fontSize);
-    while (el.scrollHeight > max + 2 && size > 40) {
-      size -= 4;
-      el.style.fontSize = size + 'px';
-    }
+    while (el.scrollHeight > max + 2 && size > 36) { size -= 4; el.style.fontSize = size + 'px'; }
   });
 </script>
-</body>
-</html>
+</body></html>

@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from . import cards, collect, naver, sources, state as st, writer
 from .config import OUTPUT, ROOT, Config, load
 
-HELP = """<b>트렌드 오토파일럿 사용법</b>
+HELP = """<b>offwork 트렌드 오토파일럿 사용법</b>
 
 매일 아침 후보가 오면 버튼을 눌러주세요.
 ✍️ 단독 포스트 — 이 소식 하나로 블로그 원고 + 카드뉴스 생성
@@ -38,16 +38,24 @@ HELP = """<b>트렌드 오토파일럿 사용법</b>
 /수집 — 지금 바로 새 소식 찾기
 /상태 — 인스타 발행 한도 확인
 
-<b>직접 주제 던지기</b> (SNS 보다가 쓰고 싶은 게 생겼을 때)
-💬 키워드 — 그냥 보내면 관련 기사를 찾아서 원고를 만들어요
-   예) 두바이 쫀득쿠키
-   예) 스타벅스 크리스마스 MD
-       카드는 5장 이내로  ← 둘째 줄부터는 요청사항
-🖼 캡처 — SNS 화면 캡처를 보내면 내용을 읽고 관련 기사까지 찾아서 만들어요 (사진 설명에 메모 가능)
+<b>직접 주제 던지기</b>
+💬 키워드 — 그냥 보내면 관련 기사를 찾아서 원고를 만들어요 (둘째 줄부터는 요청사항)
+🖼 캡처 1장 — SNS 캡처를 보내면 내용을 읽고 관련 기사까지 찾아서 만들어요
 🔗 링크 — 기사·공식 페이지 주소를 보내면 그 내용으로 만들어요
-   (인스타·틱톡 링크는 내용을 읽을 수 없어서 캡처나 키워드로 보내주세요)
 
-⏱ 버튼·명령은 최대 15분 안에 처리돼요 (무료 서버가 15분마다 확인)."""
+<b>📸 카드에 공식 이미지 넣기</b>
+방금 받은 원고에 사진을 넣고 싶으면, 사진을 보내면서 설명에 <b>카드 번호</b>와 <b>출처</b>를 적어주세요.
+   예) 1 @brand_official  ← 1번 = 표지
+   예) 2 OO 공식 홈페이지
+여러 장을 한 번에 보내면 적은 번호부터 차례로 들어가요.
+
+<b>📷 직접 다녀온 후기</b>
+사진 여러 장(최대 8장)을 한 번에 보내면서 설명 첫 단어를 <b>후기</b>로 적고 내용을 쓰세요.
+   예) 후기 성수 OO팝업 다녀옴! 대기 30분, 굿즈 귀여움...
+글이 길면 사진 설명엔 '후기'만 적고, 바로 이어서 글을 따로 보내도 돼요.
+→ 카드 이미지와 캡션을 만들어 드려요. 인스타에는 직접 올려주세요.
+
+⏱ 버튼·메시지는 최대 15분 안에 처리돼요 (무료 서버가 15분마다 확인)."""
 
 
 def _tz(cfg: Config) -> ZoneInfo:
@@ -93,12 +101,21 @@ def produce(cfg: Config, state: dict, tg, cand_ids: list[str], mode: str = "sing
         text = c.get("text") or (sources.fetch_article(c["link"]) if c.get("link") else "")
         materials.append({**c, "text": text})
     post = writer.generate(cfg, materials, mode=mode, extra=extra)
+    # 브랜드 공식 페이지(감시 목록)에서 온 소식이면 그 페이지 대표 이미지를 표지에 사용. 뉴스 기사 사진은 쓰지 않아요.
+    photos = {}
+    for c in cands:
+        if c.get("origin") == "watch" and c.get("link"):
+            img = sources.og_image(c["link"])
+            if img:
+                brand = (c.get("brands") or [c.get("source", "")])[0]
+                photos["cover"] = (img, f"{brand} 공식 홈페이지".strip())
+                break
     # 출처는 실제 주소가 있는 것만 (SNS 캡처는 출처 링크 없음)
     post["sources"] = [s for s in post.get("sources") or [] if s.get("url", "").startswith("http")]
     if not post["sources"]:
         post["sources"] = [{"title": c.get("source") or c["title"][:30], "url": c["link"]}
                            for c in cands if c.get("link", "").startswith("http")]
-    return finalize(cfg, state, tg, post, cand_ids, mode)
+    return finalize(cfg, state, tg, post, cand_ids, mode, photos=photos)
 
 
 def _add_candidate(state: dict, title: str, link: str = "", source: str = "", text: str = "",
@@ -149,47 +166,168 @@ def screenshot_post(cfg: Config, state: dict, tg, file_id: str, media_type: str,
     return topic_post(cfg, state, tg, kw, extra=note, facts=[str(f) for f in info.get("facts") or []])
 
 
-def finalize(cfg: Config, state: dict, tg, post: dict, cand_ids: list[str], mode: str, demo: bool = False) -> str:
+def _brand(cfg: Config) -> dict:
+    return {"main": cfg.get("magazine.logo_main", "off"), "accent": cfg.get("magazine.logo_accent", "work"),
+            "tagline": cfg.get("magazine.tagline", ""), "topics": cfg.get("magazine.topics", "")}
+
+
+def _render_post(cfg: Config, out_dir: Path, post: dict, photos_meta: dict, version: int, issue: str) -> list[Path]:
+    """원고 + 사진 정보로 카드 이미지를 만듭니다 (처음 만들 때와 사진 교체 때 공통)."""
+    cd = json.loads(json.dumps(post["cards"]))
+    default_credit = cfg.get("magazine.default_credit", "각 브랜드 공식 채널")
+    photos = {}
+    for slot, m in photos_meta.items():
+        photos[slot] = out_dir / m["file"]
+        credit = m.get("credit") or default_credit
+        if slot == "cover":
+            cd["cover"]["credit"] = credit
+        elif slot.isdigit() and 0 < int(slot) <= len(cd["slides"]):
+            cd["slides"][int(slot) - 1]["credit"] = credit
+    if "cover" not in photos_meta and photos_meta:
+        first = sorted((k for k in photos_meta if k.isdigit()), key=int)
+        if first:
+            cd["cover"]["credit"] = photos_meta[first[0]].get("credit") or default_credit
+    return cards.render(cd, out_dir, photos, accent=cfg.get("cards.accent", "#FF5B1F"), brand=_brand(cfg),
+                        handle=cfg.get("cards.handle", ""), issue=issue, version=version,
+                        max_slides=int(cfg.get("cards.max_slides", 10)))
+
+
+def _next_issue(state: dict, post: dict) -> str:
+    series = (post["cards"].get("cover") or {}).get("series") or cards.SERIES_BY_CATEGORY.get(post.get("category"), "ISSUE")
+    issues = state.setdefault("issues", {})
+    issues[series] = issues.get(series, 0) + 1
+    return f"{series} NO.{issues[series]:02d}"
+
+
+def finalize(cfg: Config, state: dict, tg, post: dict, cand_ids: list[str], mode: str,
+             photos: dict | None = None, demo: bool = False) -> str:
+    """photos: { "cover" | "1" | "2" ...: (사진 bytes, 출처 문구) }"""
     now = time.time()
     pid = hashlib.sha1(f"{cand_ids}{now}".encode()).hexdigest()[:6]
     day = datetime.now(_tz(cfg)).strftime("%Y-%m-%d")
     out_dir = OUTPUT / ("demo" if demo else f"{day}-{pid}")
     if out_dir.exists():
         shutil.rmtree(out_dir)
-    names = sorted({s.get("title", "") for s in post.get("sources", []) if s.get("title")})
-    source_note = ("출처: " + ", ".join(names))[:70] if names else ""
-    images = cards.render(post["cards"], post.get("category", "food"), out_dir,
-                          handle=cfg.get("cards.handle", ""), source_note=source_note,
-                          width=int(cfg.get("cards.width", 1080)), height=int(cfg.get("cards.height", 1350)),
-                          max_slides=int(cfg.get("cards.max_slides", 10)))
+    out_dir.mkdir(parents=True)
+    photos_meta = {}
+    for slot, (data, credit) in (photos or {}).items():
+        try:
+            cards.save_photo(data, out_dir / "src" / f"{slot}.jpg")
+            photos_meta[slot] = {"file": f"src/{slot}.jpg", "credit": credit}
+        except Exception as e:  # 깨진 이미지 등은 건너뜀
+            print(f"  ! 사진 저장 실패({slot}): {e}")
+    (out_dir / "photos.json").write_text(json.dumps(photos_meta, ensure_ascii=False), encoding="utf-8")
+    for m in photos_meta.values():
+        if m["credit"] and m["credit"] not in post["credits"]:
+            post["credits"].append(m["credit"])
+
+    issue = "ISSUE NO.00" if demo else _next_issue(state, post)
+    images = _render_post(cfg, out_dir, post, photos_meta, 1, issue)
+    caption = writer.build_caption(cfg, post)
+    post["final_caption"] = caption
     zpath = naver.build(post, images, out_dir, footer=cfg.get("blog.footer", ""))
     (out_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    caption = post.get("instagram_caption", "")
-    max_tags = int(cfg.get("instagram.hashtags_max", 15))
-    tags = re.findall(r"#\S+", caption)
-    if len(tags) > max_tags:  # 해시태그가 너무 많으면 뒤에서부터 정리
-        for t in tags[max_tags:]:
-            caption = caption.replace(t, "", 1)
-        caption = re.sub(r"[ \t]+\n", "\n", caption).rstrip()
 
     state["posts"][pid] = {
         "id": pid, "mode": mode, "cand_ids": cand_ids, "created_at": now, "status": "draft",
         "title": post["blog"].get("title", ""), "dir": str(out_dir.relative_to(ROOT)),
         "images": [str(p.relative_to(ROOT)) for p in images], "caption": caption,
+        "version": 1, "issue": issue, "manual": mode == "review",
     }
     for c in cand_ids:
         if c in state["candidates"]:
             state["candidates"][c]["status"] = "drafted"
     if tg is None:
         return pid
-
-    tg.send_photos(images, caption=f"🖼 카드뉴스 미리보기\n{post['blog'].get('title', '')}")
-    tg.send_file(zpath, caption="📝 네이버 원고 꾸러미 — PC에서 압축을 풀고 naver_post.html을 열어 복사·붙여넣기 하세요")
-    checks = "\n".join(f"□ {html.escape(c)}" for c in post.get("check_items", [])[:8]) or "(없음)"
-    tg.send(f"<b>발행 전 확인할 항목</b>\n{checks}\n\n<b>인스타 캡션</b>\n{html.escape(caption[:700])}",
-            [[("📤 인스타 발행", f"p:{pid}")], [("🔄 다시 쓰기", f"r:{pid}"), ("🗑 폐기", f"x:{pid}")]])
+    state["last_draft"] = pid
+    _send_preview(cfg, tg, state["posts"][pid], post, images, zpath, has_photos=bool(photos_meta))
     return pid
+
+
+def _send_preview(cfg: Config, tg, p: dict, post: dict, images: list[Path], zpath: Path,
+                  has_photos: bool, note: str = "") -> None:
+    pid = p["id"]
+    tg.send_photos(images, caption=f"{note}🖼 카드뉴스 미리보기 ({p['issue']})\n{post['blog'].get('title', '')}")
+    tg.send_file(zpath, caption="📝 원고 꾸러미 — 카드 원본 이미지 + 네이버 블로그 원고(naver_post.html)가 들어 있어요")
+    if p.get("manual"):
+        tg.send("📷 <b>후기 카드가 준비됐어요!</b>\n압축 파일 속 card 이미지를 순서대로 인스타 앱에 올리고, "
+                "아래 캡션을 길게 눌러 복사해서 붙여넣으세요. 음악도 앱에서 넣을 수 있어요 🎵")
+        tg.send(html.escape(p["caption"]))
+        tg.send("마음에 안 들면 다시 쓰거나 사진 번호를 바꿔 다시 보내주세요.",
+                [[("🔄 다시 쓰기", f"r:{pid}"), ("🗑 폐기", f"x:{pid}")]])
+        return
+    checks = "\n".join(f"□ {html.escape(c)}" for c in post.get("check_items", [])[:8]) or "(없음)"
+    tip = "" if has_photos else ("\n\n💡 <b>공식 이미지 넣기</b>: 사진을 보내면서 설명에 카드 번호와 출처를 적어주세요. "
+                                 "예) <code>1 @brand_official</code> (1번 = 표지)")
+    tg.send(f"<b>발행 전 확인할 항목</b>\n{checks}{tip}")
+    tg.send(f"<b>인스타 캡션</b>\n{html.escape(p['caption'][:1500])}",
+            [[("📤 인스타 발행", f"p:{pid}")], [("🔄 다시 쓰기", f"r:{pid}"), ("🗑 폐기", f"x:{pid}")]])
+
+
+PHOTO_SLOT = re.compile(r"^\s*(표지|\d{1,2})\s*(?:번|장)?(?:\s+|$)(.*)$", re.S)
+
+
+def replace_photos(cfg: Config, state: dict, tg, file_ids: list[str], caption: str) -> None:
+    """가장 최근 원고의 지정한 카드에 사진을 넣고 다시 만듭니다."""
+    m = PHOTO_SLOT.match(caption)
+    pid = state.get("last_draft")
+    p = state["posts"].get(pid) if pid else None
+    if not p or p["status"] != "draft":
+        tg.send("⚠️ 사진을 넣을 원고가 없어요. (발행·폐기된 원고에는 넣을 수 없어요)")
+        return
+    out_dir = ROOT / p["dir"]
+    total = len(p["images"])
+    start = 1 if m.group(1) == "표지" else int(m.group(1))
+    credit = m.group(2).strip()
+    meta = json.loads((out_dir / "photos.json").read_text(encoding="utf-8")) if (out_dir / "photos.json").exists() else {}
+    placed = []
+    for k, fid in enumerate(file_ids):
+        no = start + k
+        if no < 1 or no >= total:  # 마지막 장(마무리 카드)에는 사진이 들어가지 않아요
+            continue
+        slot = "cover" if no == 1 else str(no - 1)
+        cards.save_photo(tg.download(fid), out_dir / "src" / f"{slot}.jpg")
+        meta[slot] = {"file": f"src/{slot}.jpg", "credit": credit or (meta.get(slot) or {}).get("credit", "")}
+        placed.append(no)
+    if not placed:
+        tg.send(f"⚠️ 카드 번호를 확인해 주세요. 이 원고는 1~{total - 1}번 카드에 사진을 넣을 수 있어요.")
+        return
+    (out_dir / "photos.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+    post = json.loads((out_dir / "post.json").read_text(encoding="utf-8"))
+    if credit and credit not in post.setdefault("credits", []):
+        post["credits"].append(credit)
+    p["version"] = p.get("version", 1) + 1
+    images = _render_post(cfg, out_dir, post, meta, p["version"], p["issue"])
+    p["caption"] = writer.build_caption(cfg, post)
+    post["final_caption"] = p["caption"]
+    zpath = naver.build(post, images, out_dir, footer=cfg.get("blog.footer", ""))
+    (out_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), encoding="utf-8")
+    p["images"] = [str(x.relative_to(ROOT)) for x in images]
+    nums = ", ".join(f"{n}번" for n in placed)
+    _send_preview(cfg, tg, p, post, images, zpath, has_photos=True, note=f"📸 {nums} 카드에 사진을 넣었어요\n")
+
+
+def review_post(cfg: Config, state: dict, tg, photos: list[bytes], text: str) -> str | None:
+    """직접 다녀온 곳: 사진 여러 장 + 줄글 → 현장형 카드 + 캡션 (업로드는 직접)."""
+    from io import BytesIO
+    from PIL import Image, ImageOps
+    photos = photos[: max(1, int(cfg.get("cards.max_slides", 10)) - 2)]
+    tg.send(f"📷 사진 {len(photos)}장과 후기로 카드를 만드는 중…")
+    small = []
+    for data in photos:  # AI가 사진을 볼 수 있게 작게 줄여서 전달
+        im = ImageOps.exif_transpose(Image.open(BytesIO(data))).convert("RGB")
+        im.thumbnail((1024, 1024))
+        buf = BytesIO(); im.save(buf, "JPEG", quality=85); small.append(buf.getvalue())
+    cid = _add_candidate(state, text[:40] or "직접 다녀온 후기", source="직접 방문", text=text, origin="review")
+    post = writer.generate(cfg, [state["candidates"][cid]], mode="review", images=small)
+    post["cards"]["template"] = "A"
+    post["cards"].setdefault("cover", {})["series"] = "REVIEW"
+    post["cards"]["slides"] = post["cards"]["slides"][: len(photos)]
+    post["sources"] = []
+    if "직접 촬영" not in post.setdefault("credits", []):
+        post["credits"].insert(0, "직접 촬영")
+    return finalize(cfg, state, tg, post, [cid], "review",
+                    photos={str(i): (data, "직접 촬영") for i, data in enumerate(photos, 1)})
 
 
 def publish(cfg: Config, state: dict, tg, pid: str) -> None:
@@ -245,7 +383,13 @@ def handle_callback(cfg: Config, state: dict, tg, cq: dict) -> None:
         if p:
             tg.clear_buttons(msg_id, "🔄 다른 구성으로 다시 쓸게요")
             p["status"] = "discarded"
-            produce(cfg, state, tg, p["cand_ids"], p["mode"], extra="이전 원고와 다른 제목·구성·표현으로 새로 써주세요.")
+            if p["mode"] == "review":
+                src = ROOT / p["dir"] / "src"
+                photos = [f.read_bytes() for f in sorted(src.glob("[0-9]*.jpg"), key=lambda f: int(f.stem))]
+                cand = state["candidates"].get(p["cand_ids"][0], {}) if p["cand_ids"] else {}
+                review_post(cfg, state, tg, photos, cand.get("text", "") + "\n(이전과 다른 제목·표현으로 써주세요)")
+            else:
+                produce(cfg, state, tg, p["cand_ids"], p["mode"], extra="이전 원고와 다른 제목·구성·표현으로 새로 써주세요.")
     elif action == "x":
         p = state["posts"].get(ident)
         if p:
@@ -258,19 +402,46 @@ SNS_HOSTS = ("instagram.com", "tiktok.com", "threads.net", "threads.com", "x.com
              "facebook.com", "youtube.com/shorts")
 
 
-def handle_message(cfg: Config, state: dict, tg, msg: dict) -> None:
-    # 🖼 사진(캡처)으로 보낸 경우
-    note = (msg.get("caption") or "").strip()
+def _file_ids(msg: dict) -> list[str]:
+    if msg.get("photo_ids"):
+        return list(msg["photo_ids"])
     if msg.get("photo"):
-        best = max(msg["photo"], key=lambda p: p.get("file_size", 0) or p.get("width", 0))
-        screenshot_post(cfg, state, tg, best["file_id"], "image/jpeg", note)
-        return
+        return [max(msg["photo"], key=lambda p: p.get("file_size", 0) or p.get("width", 0))["file_id"]]
     doc = msg.get("document") or {}
-    if doc.get("mime_type", "") in ("image/jpeg", "image/png", "image/webp", "image/gif"):
-        screenshot_post(cfg, state, tg, doc["file_id"], doc["mime_type"], note)
+    if doc.get("mime_type", "") in ("image/jpeg", "image/png", "image/webp", "image/heic"):
+        return [doc["file_id"]]
+    return []
+
+
+def handle_message(cfg: Config, state: dict, tg, msg: dict) -> None:
+    note = (msg.get("caption") or "").strip()
+    file_ids = _file_ids(msg)
+    if file_ids:
+        if note.startswith("후기"):
+            text = note[2:].lstrip(" :：\n")
+            if len(text) < 5:
+                # 글은 다음 메시지로 받기
+                state["pending_review"] = {"file_ids": file_ids, "at": time.time()}
+                tg.send(f"📷 사진 {len(file_ids)}장 받았어요! 이제 후기 내용을 글로 보내주세요. (30분 안에)")
+                return
+            review_post(cfg, state, tg, [tg.download(f) for f in file_ids], text)
+        elif PHOTO_SLOT.match(note):
+            replace_photos(cfg, state, tg, file_ids, note)
+        elif len(file_ids) > 1:
+            tg.send("사진을 여러 장 보내셨네요! 설명 첫 단어를 정해 주세요.\n"
+                    "• <b>후기</b> 내용… → 직접 다녀온 후기 카드\n• <b>2</b> @출처 → 최근 원고 2번 카드부터 사진 넣기")
+        else:
+            doc = msg.get("document") or {}
+            screenshot_post(cfg, state, tg, file_ids[0], doc.get("mime_type") or "image/jpeg", note)
         return
 
     text = (msg.get("text") or "").strip()
+    pend = state.get("pending_review")
+    if pend and text and not text.startswith("/") and time.time() - pend.get("at", 0) < 1800:
+        state.pop("pending_review", None)
+        review_post(cfg, state, tg, [tg.download(f) for f in pend["file_ids"]], text)
+        return
+
     if not text:
         return
     cmd, _, rest = text.partition(" ")
@@ -329,13 +500,38 @@ def handle_message(cfg: Config, state: dict, tg, msg: dict) -> None:
         topic_post(cfg, state, tg, keyword, "\n".join(lines[1:]).strip())
 
 
+def _merge_albums(ups: list[dict]) -> list[dict]:
+    """텔레그램은 사진 여러 장을 한 장씩 따로 보내요. 같은 묶음(media_group_id)을 한 메시지로 합칩니다."""
+    out, groups = [], {}
+    for u in ups:
+        m = u.get("message")
+        gid = m.get("media_group_id") if m else None
+        if not gid:
+            out.append(u)
+            continue
+        fids = _file_ids(m)
+        if gid in groups:
+            g = groups[gid]
+            g["message"]["photo_ids"].extend(fids)
+            if m.get("caption") and not g["message"].get("caption"):
+                g["message"]["caption"] = m["caption"]
+            g["update_id"] = max(g["update_id"], u["update_id"])
+            continue
+        m2 = {k: v for k, v in m.items() if k not in ("photo", "document")}
+        m2["photo_ids"] = fids
+        g = {"update_id": u["update_id"], "message": m2}
+        groups[gid] = g
+        out.append(g)
+    return out
+
+
 def cmd_poll(cfg: Config, state: dict) -> None:
     from .telegram import Telegram
     tg = Telegram(cfg)
-    ups = tg.updates(int(state.get("tg_offset", 0)))
+    ups = _merge_albums(tg.updates(int(state.get("tg_offset", 0))))
     print(f"텔레그램 업데이트 {len(ups)}건")
     for u in ups:
-        state["tg_offset"] = u["update_id"] + 1
+        state["tg_offset"] = max(int(state.get("tg_offset", 0)), u["update_id"] + 1)
         try:
             if "callback_query" in u:
                 cq = u["callback_query"]

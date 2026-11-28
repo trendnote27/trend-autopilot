@@ -105,7 +105,7 @@ def build(post: dict, images: list[Path], out_dir: Path, footer: str = "") -> Pa
     checks = post.get("check_items") or ["(없음)"]
     (out_dir / "확인할_항목.txt").write_text("발행 전에 원문과 대조해 주세요\n\n" + "\n".join(f"□ {c}" for c in checks),
                                        encoding="utf-8")
-    (out_dir / "instagram_caption.txt").write_text(post.get("instagram_caption", ""), encoding="utf-8")
+    (out_dir / "instagram_caption.txt").write_text(post.get("final_caption") or post.get("instagram_caption", ""), encoding="utf-8")
 
     zpath = out_dir / "package.zip"
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:

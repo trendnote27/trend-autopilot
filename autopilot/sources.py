@@ -183,3 +183,21 @@ def fetch_article(url: str, limit: int = 6000) -> str:
     if len(text) < 200:
         text = re.sub(r"\s+", " ", container.get_text(" ")).strip()
     return text[:limit]
+
+
+# ── 공식 페이지 대표 이미지 (브랜드 공식 페이지에서만 사용) ──────────
+
+def og_image(url: str) -> bytes | None:
+    """페이지의 대표 이미지(og:image)를 내려받습니다. 뉴스 기사 사진에는 쓰지 않아요."""
+    r = _get(url)
+    if not r:
+        return None
+    soup = BeautifulSoup(r.text, "html.parser")
+    tag = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+    src = tag.get("content") if tag else None
+    if not src:
+        return None
+    img = _get(urljoin(url, src), timeout=20)
+    if not img or not img.headers.get("content-type", "").startswith("image/") or len(img.content) < 15_000:
+        return None  # 아이콘처럼 너무 작은 이미지는 제외
+    return img.content
