@@ -100,7 +100,12 @@ def produce(cfg: Config, state: dict, tg, cand_ids: list[str], mode: str = "sing
     for c in cands:
         text = c.get("text") or (sources.fetch_article(c["link"]) if c.get("link") else "")
         materials.append({**c, "text": text})
-    post = writer.generate(cfg, materials, mode=mode, extra=extra)
+    try:
+        post = writer.generate(cfg, materials, mode=mode, extra=extra)
+    except writer.CannotWrite as e:
+        tg.send(f"🙅 이 자료로는 원고를 만들지 않았어요.\n이유: {html.escape(str(e))}\n\n"
+                "다른 키워드(브랜드명 + 신메뉴/팝업 등)나 기사 링크로 다시 보내주세요.")
+        return None
     # 브랜드 공식 페이지(감시 목록)에서 온 소식이면 그 페이지 대표 이미지를 표지에 사용. 뉴스 기사 사진은 쓰지 않아요.
     photos = {}
     for c in cands:
@@ -398,6 +403,9 @@ def handle_callback(cfg: Config, state: dict, tg, cq: dict) -> None:
         tg.clear_buttons(msg_id, "🗑 폐기했어요")
 
 
+GREETINGS = {"안녕", "안녕하세요", "하이", "헬로", "ㅎㅇ", "hi", "hello", "hey", "테스트", "test", "시작",
+             "반가워", "고마워", "감사", "감사합니다", "ㅇㅇ", "ㄱㄱ", "응", "네", "넹", "ok", "오케이"}
+
 SNS_HOSTS = ("instagram.com", "tiktok.com", "threads.net", "threads.com", "x.com", "twitter.com",
              "facebook.com", "youtube.com/shorts")
 
@@ -494,6 +502,9 @@ def handle_message(cfg: Config, state: dict, tg, msg: dict) -> None:
         # 💬 그냥 글자만 보낸 경우 → 첫 줄은 키워드, 둘째 줄부터는 요청사항
         lines = text.splitlines()
         keyword = lines[0].strip()
+        if re.sub(r"[\s!?.~ㅎㅋㅠㅜ^]+", "", keyword).lower() in GREETINGS:
+            tg.send("안녕하세요! 👋 저는 offwork 카드뉴스 봇이에요.\n" + HELP)
+            return
         if len(keyword) < 2 or len(keyword) > 60:
             tg.send("키워드는 2~60자로 보내주세요. 예) 두바이 쫀득쿠키")
             return

@@ -58,7 +58,9 @@ RULES = """작성 규칙 (반드시 지킬 것):
 5. 블로그 본문은 공백 포함 {min_chars}자 이상, 소제목 3~5개. 메인 키워드를 제목·도입·소제목 1곳에 자연스럽게 넣습니다.
 6. 카드 slides는 3~6장, 한 장에 정보 하나. 글자 수 제한을 꼭 지킵니다 (이미지에 들어갑니다).
 7. 오늘 날짜는 {today}입니다. 이미 끝난 행사는 "종료"로 표시합니다.
-8. 출력은 JSON 하나만. 설명이나 코드블록 없이."""
+8. 출력은 JSON 하나만. 설명이나 코드블록 없이.
+9. 자료가 매거진 주제(팝업·신메뉴·뷰티·할인·트렌드)와 관련이 없거나 사실 정보가 너무 적어 쓸 수 없으면,
+   원고 대신 {{"error": "쓸 수 없는 이유를 한 문장으로"}} 만 출력합니다."""
 
 NO_EXPERIENCE = "직접 먹어보거나 가본 것처럼 쓰지 않습니다 (예: \"먹어보니 맛있었어요\" 금지). 소식을 전하는 톤으로 씁니다."
 REVIEW_EXPERIENCE = ("이 글은 사용자가 직접 다녀온 후기입니다. 사용자 글에 있는 경험·느낌은 1인칭 후기 말투로 살리되, "
@@ -97,12 +99,19 @@ def _call(cfg: Config, system: str, user: str | list) -> str:
     raise RuntimeError("Claude API가 계속 바빠요. 잠시 후 다시 시도해 주세요.")
 
 
+class CannotWrite(RuntimeError):
+    """AI가 '이 자료로는 쓸 수 없다'고 판단한 경우."""
+
+
 def _parse(text: str) -> dict:
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
     start, end = text.find("{"), text.rfind("}")
     if start < 0 or end < 0:
-        raise ValueError("JSON을 찾지 못했어요")
-    return json.loads(text[start:end + 1])
+        raise ValueError(f"원고 대신 이런 답이 왔어요: {text[:150]}")
+    data = json.loads(text[start:end + 1])
+    if isinstance(data, dict) and data.get("error") and "blog" not in data:
+        raise CannotWrite(data["error"])
+    return data
 
 
 def _validate(post: dict) -> dict:

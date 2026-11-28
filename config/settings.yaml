@@ -12,7 +12,7 @@ max_age_days: 3
 
 llm:
   model: claude-sonnet-5-5        # 비용을 더 줄이려면 claude-haiku-5-5
-  max_tokens: 4000
+  max_tokens: 8000
 
 blog:
   # 블로그 말투·캐릭터. 원고 생성 시 그대로 AI에 전달됩니다.
