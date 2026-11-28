@@ -269,10 +269,66 @@
    ],
    "found_at": 1795858481.1882842,
    "status": "proposed"
+  },
+  "45c661": {
+   "id": "45c661",
+   "title": "Google에서 Hypebeast 선호하기",
+   "link": "https://hypebeast.kr/2026/11/starbucks-japan-debuts-the-savory-potato-soupaccino",
+   "source": "하입비스트",
+   "published": 1795535940.0,
+   "summary": "",
+   "origin": "topic",
+   "category": "",
+   "brands": [],
+   "found_at": 1795860275.2302415,
+   "status": "topic",
+   "text": ""
+  },
+  "0c6b4a": {
+   "id": "0c6b4a",
+   "title": "[프랜차이즈 Pick] 겨울 신메뉴·판매 채널 확대",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=211593",
+   "source": "라이센스뉴스",
+   "published": 1794982800.0,
+   "summary": "",
+   "origin": "topic",
+   "category": "",
+   "brands": [],
+   "found_at": 1795860275.2302487,
+   "status": "topic",
+   "text": ""
+  },
+  "d2bd66": {
+   "id": "d2bd66",
+   "title": "스타벅스 재팬, 수프와 카푸치노를 반반 섞은 겨울 음료 '포테이토 수푸치노' 출시",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTdFeWd0ZkVuTlRpZGtDLWgweVJkTkl0ckNsQi1JeEZmVks0aHdZWE5pNkl0OWQxMFVyZlNBSXItbDdIWHRlUGpwLXNETDdwdmpkcFpaOUNfMjI2U1RFRzNCTW1oRUtfR2pGcURaWjI1N3ZOaFdPNVJXMDBsUHdsaFJHanBnZlU?oc=5",
+   "source": "Hypebeast.KR",
+   "published": 1795590571.0,
+   "summary": "",
+   "origin": "topic",
+   "category": "",
+   "brands": [],
+   "found_at": 1795860275.230254,
+   "status": "topic",
+   "text": ""
+  },
+  "398b83": {
+   "id": "398b83",
+   "title": "통영 굴에 설향 딸기...엠즈씨드, 추동시즌 제철 신메뉴 초대",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rdXFucVYwV0FTRTlIczBvdWdUZ0R3Y0RNSVZRbWJ2ck10R1FnOUZndEwyeldiUk9pcFBhN0ZGeElTbXNEQXlEYzQ3MEIzZlJqcXBvSHBBWnpzdHVXbW05NGNoaw?oc=5",
+   "source": "조세금융신문",
+   "published": 1795571689.0,
+   "summary": "",
+   "origin": "topic",
+   "category": "",
+   "brands": [],
+   "found_at": 1795860275.2302568,
+   "status": "topic",
+   "text": ""
   }
  },
  "basket": [],
  "posts": {},
  "page_hashes": {},
- "tg_offset": 152948503
+ "tg_offset": 152948508
 }
