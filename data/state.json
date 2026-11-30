@@ -63,7 +63,15 @@
   "fe36b81798ef": 1796003668.7374074,
   "490368f90670": 1796003668.7374074,
   "5ecaccf98902": 1796003668.7374074,
-  "555dfc2658c6": 1796003668.7374074
+  "555dfc2658c6": 1796003668.7374074,
+  "400b49d2aebd": 1796082847.0409126,
+  "4dc94e47edee": 1796082847.0409126,
+  "dde9039e900a": 1796082847.0409126,
+  "c0d5e53d54a4": 1796082847.0409126,
+  "7efb60cd447f": 1796082847.0409126,
+  "0a0076ab2da6": 1796082847.0409126,
+  "36ad62a80873": 1796082847.0409126,
+  "5910acbf9aed": 1796082847.0409126
  },
  "candidates": {
   "9a52a0": {
@@ -732,6 +740,129 @@
     "바닐라코"
    ],
    "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "2cbd29": {
+   "id": "2cbd29",
+   "title": "마녀공장, 올영세일서 ‘퓨어 소이빈 클렌징 오일’ 한정판 출시…최대 57% 할인",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSHUxUW1uVUVJUHhXSWhfSmU3QU1EbEtrdTZMTlFpakRSZ3FocXNBeUhkejhpdWhGbkFEUnVlMXluZ3hHZlZ5aWZ5YmtPWkIxUzQtWU92YlhSX1pmcDV1RTI0Qm5wa1BGZExrZQ?oc=5",
+   "source": "나눔경제뉴스",
+   "published": 1796004575.0,
+   "summary": "마녀공장, 올영세일서 ‘퓨어 소이빈 클렌징 오일’ 한정판 출시…최대 57% 할인 나눔경제뉴스",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영",
+    "마녀공장"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "ad1a87": {
+   "id": "ad1a87",
+   "title": "할리스, 리센느 한정판 MD 3종 출시⋯8000원 이상 구매 시 5000원 할인",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1icWJuT2JCbXRTd040N0JQa2Y4eVVwQWZfWkltUjhJb1Q5MGlNMjdGellEajJGR2VQTWs0ZXBkSEhwelZac3RrQmpoRmxwVnFya1pwTU0yYk5KUXF6TGhFeWdoZ2VMSnVwdGI2QUdqWQ?oc=5",
+   "source": "엠투데이",
+   "published": 1796024100.0,
+   "summary": "할리스, 리센느 한정판 MD 3종 출시⋯8000원 이상 구매 시 5000원 할인 엠투데이",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "할리스"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "fed898": {
+   "id": "fed898",
+   "title": "맥도날드, 크리스마스 한정 메뉴 4종 출시…트러플·4가지 치즈 조합 선봬",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089113",
+   "source": "신아일보",
+   "published": 1796029740.0,
+   "summary": "트러플 치즈 버거 2종은 프랑스 요리 알리고에서 착안한 치즈 감자 크로켓을 넣었다. 모차렐라·체다·까망베르·에멘탈 등 네 가지 치즈와 트러플 랜치 소스를 조합했다. 핫 트러플 치즈 버거에는 매콤한 트러플 레드 소스를 추가했다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "eec584": {
+   "id": "eec584",
+   "title": "토코보, 12월 올영세일 참여… 인기 제품 최대 39% 할인 혜택",
+   "link": "https://www.jangup.com/news/articleView.html?idxno=100642",
+   "source": "장업신문",
+   "published": 1796007840.0,
+   "summary": "넥스트 더마 비건 코스메틱 토코보(TOCOBO)가 11월 29일부터 12월 5일까지 7일간 진행되는 ‘12월 올영세일’에 참여해 신제품부터 베스트셀러까지 다양한 라인업을 최대 39% 할인된 가격으로 선보인다.이번 올영세일에서는 새롭게 출시된 ▲프레쉬 베일 핸드 선 세럼을 28% 할인된 가격으로 만나볼 수 있다. 자외선 차단은 물론 손 피부까지 산뜻하게 케어 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "0fae8b": {
+   "id": "0fae8b",
+   "title": "투썸플레이스, 12월 1일 출시 3종 케이크 10~15% 할인·최대9천원 혜택",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWUJJdDNIcGFrR0c4MHZ1QmZmQUl0cmptS1ZtMHNORDluWVc0ZjZXbVNJTjFqVjZRZUlQRmtlcE9sdW91TGx0emRuMXVBRy1YVDZ3T3JYcC1ENnVNT0NMUFgzSGFtdnh3Y2RybnZhZDBEUQ?oc=5",
+   "source": "스페셜타임스",
+   "published": 1796081840.0,
+   "summary": "투썸플레이스, 12월 1일 출시 3종 케이크 10~15% 할인·최대9천원 혜택 스페셜타임스",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "투썸플레이스"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "7374ef": {
+   "id": "7374ef",
+   "title": "페리페라, ‘2026 올영 어워즈’ 2관왕 기념 한정기획 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VU1RYkFNUW12ZmhhSzJ1OVJhdlpuVDluU2JUc0xxc3FDR2ZrbXlzd3FlTWltNGlrMGJjcmphN1FtUWNMS1paRGFab1ktZTIzT1l6Q2tGMkRXUzZwak9fNHl2dTNMdw?oc=5",
+   "source": "싱글리스트",
+   "published": 1796032012.0,
+   "summary": "페리페라, ‘2026 올영 어워즈’ 2관왕 기념 한정기획 출시 싱글리스트",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "페리페라",
+    "올리브영"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "d66c6d": {
+   "id": "d66c6d",
+   "title": "[오늘의 신상] 배스킨라빈스·오뚜기·하이트진로·이디야 등 연말 수요 겨냥 신제품 출시",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92a2JPUlFkWGZ4a0RUcW9tSkxVT3pGdnVveW9Cak5wUTd5ei1rVUltWVBjQVJ3ZWtxVjc2YndReWNyUWR2aHJuNjlhcFY2RU1HSWpZUW5MS3RTM3N6c3FMbW1FSHFtanVLdlE?oc=5",
+   "source": "한국면세뉴스",
+   "published": 1796031204.0,
+   "summary": "[오늘의 신상] 배스킨라빈스·오뚜기·하이트진로·이디야 등 연말 수요 겨냥 신제품 출시 한국면세뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "배스킨라빈스",
+    "이디야커피"
+   ],
+   "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "7f6d6b": {
+   "id": "7f6d6b",
+   "title": "배스킨라빈스, ‘40주년 무신사 한정 컬렉션’…행운권 이벤트로 최대 200만원 상품권 증정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKWC14NkhVcENKSHZjSWJkdW9NMzBSRVRGZlRBLWNHLTdLUFNMbFVSR29kNm0tY19Vc20tdU1JNzZWdlh1UU5XOTNJSk1BSkVwY3BTNXpCUnB5ZEJIdnVYYkpnWGF0aDVNWGw4?oc=5",
+   "source": "비즈월드",
+   "published": 1796027580.0,
+   "summary": "배스킨라빈스, ‘40주년 무신사 한정 컬렉션’…행운권 이벤트로 최대 200만원 상품권 증정 비즈월드",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "배스킨라빈스"
+   ],
+   "found_at": 1796082847.0409126,
    "status": "proposed"
   }
  },
