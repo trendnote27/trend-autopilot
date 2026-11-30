@@ -53,7 +53,17 @@
   "97edd4820119": 1795995544.8940208,
   "e656a48ba05d": 1795995544.8940208,
   "78d1db33b1c1": 1795995544.8940208,
-  "fdea010c45df": 1795995544.8940208
+  "fdea010c45df": 1795995544.8940208,
+  "c87fe407d412": 1796003668.7374074,
+  "825a74fe7f5e": 1796003668.7374074,
+  "d668a79ba26b": 1796003668.7374074,
+  "07fc672690e2": 1796003668.7374074,
+  "288737ededc7": 1796003668.7374074,
+  "3b58d5fc428b": 1796003668.7374074,
+  "fe36b81798ef": 1796003668.7374074,
+  "490368f90670": 1796003668.7374074,
+  "5ecaccf98902": 1796003668.7374074,
+  "555dfc2658c6": 1796003668.7374074
  },
  "candidates": {
   "9a52a0": {
@@ -601,6 +611,127 @@
     "올리브영"
    ],
    "found_at": 1795995544.8940208,
+   "status": "proposed"
+  },
+  "cd9a70": {
+   "id": "cd9a70",
+   "title": "더파운더즈 프롬랩스, '12월 올영세일' 참가 및 전 품목 할인 프로모션 진행",
+   "link": "https://www.newspim.com/news/view/20261130000146",
+   "source": "뉴스핌",
+   "published": 1795951620.0,
+   "summary": "[서울=뉴스핌] 오경진 기자 = 브랜드 빌더 기업 더파운더즈가 운영하는 헤어케어 브랜드 프롬랩스(FROM LABS)가 11월 29일부터 12월 5일까지 진행되는 '12월 올영세일'에 참가해 전 품목 할인 프로모션을 운영한다고 밝혔다.[사진=프 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "1377ca": {
+   "id": "1377ca",
+   "title": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙프라이데이 세일 外",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ORi1qM3A0cmkzaWZJX29VbE4xYlBNOG04b3lzRXNOVG5hNWJ0VGFKc1ZocGdyaDB2SExsT0VzS2hYei1QeEtQcXBnR2dQUDdKSU1iMVpRaV9tMzROd3JtdlRaUjh2Z0RB?oc=5",
+   "source": "데일리팝",
+   "published": 1796001300.0,
+   "summary": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙프라이데이 세일 外 데일리팝",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "2cd8f0": {
+   "id": "2cd8f0",
+   "title": "[유통ㆍ뷰티]에스트라, ‘2026 한국-싱가포르 피부과학 워크숍’서 피부장벽·노화 연구 발표/이랜드그룹, 임직원 헌혈 나눔 공로로 한마음혈액원 기업 감사패 수상/헤라, ‘누드 립 밤’ 리뉴얼 출시",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYLW8zbnVZdG5hS2o2MDZPUWlZY0wyNmxxUUtoTjJya29hMGFyaU5IQ3ZaS1pEQ0pheUNERFFKUi1ka0Z0WHRuRlpJZERfWEZVVjdMZ3lLZlIyOVVrb0FWZ19VaTJmUmhVUUg2MWtTMWZYQQ?oc=5",
+   "source": "웹이코노미",
+   "published": 1795999800.0,
+   "summary": "[유통ㆍ뷰티]에스트라, ‘2026 한국-싱가포르 피부과학 워크숍’서 피부장벽·노화 연구 발표/이랜드그룹, 임직원 헌혈 나눔 공로로 한마음혈액원 기업 감사패 수상/헤라, ‘누드 립 밤’ 리뉴얼 출시 웹이코노미",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "에스트라"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "f0767f": {
+   "id": "f0767f",
+   "title": "마녀공장, 클렌징부터 잡티케어 신상·인기템 최대 57% 할인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tT2NIamkwRHFtYnpyS3Y1MzVab2FxTV9RSHk0cmx2Wm1sU19DeW00UDJhdlBDWW5DQm5MYl9Ed0Q2VjViRjYyb3Z0Y1o3ODU4M3IzOExYb0c0LTQzRGlST0xXZHMtUQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1795997690.0,
+   "summary": "마녀공장, 클렌징부터 잡티케어 신상·인기템 최대 57% 할인 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "마녀공장"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "87da5f": {
+   "id": "87da5f",
+   "title": "에스쁘아, ‘더마 커버 블레미쉬 밤’ 올리브영 어워즈 수상 기념 한정 기획 출시",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMTjIyMGZUeVpFYlFfTUV6VS04d0loRnZGUmZLakhLRHBsZHdvU2VTUzJ1d1Y2bnpBT0l6bFl4ZmxCbEs5ZmZ2cy1DTDktcXVqOFdPZWFBNUxfZWtjaGxQYkFsY1A0Rk0tUHg4UTJlQUpQWE04Y3ByeXRZRVE5dkJsTmRoZw?oc=5",
+   "source": "뷰티트래블뉴스",
+   "published": 1795997362.0,
+   "summary": "에스쁘아, ‘더마 커버 블레미쉬 밤’ 올리브영 어워즈 수상 기념 한정 기획 출시 뷰티트래블뉴스",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "4dc6dc": {
+   "id": "4dc6dc",
+   "title": "올리브영 12월 세일, 아누아 PDRN 마스크 67% 할인",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qc0piVlAxTVpHUUluSWtYa0taOUNtTHFpMXZUVEN1SnFhZ05ZUGhpNkwzbUM4MXNxMXUxb1FBdl9yUGZsNUVSdEM3c1pBcHRZMm9GbzFhSDYtTTBhREtkcl9aS2lBcWhKaFNFVFA0Rkxadw?oc=5",
+   "source": "스페셜타임스",
+   "published": 1795997253.0,
+   "summary": "올리브영 12월 세일, 아누아 PDRN 마스크 67% 할인 스페셜타임스",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영",
+    "아누아"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "80d6b3": {
+   "id": "80d6b3",
+   "title": "올영 어워즈 패드 부문 6년 연속 수상 스킨푸드 '당근패드', 12월 올영세일 한정 기획",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQbG5uc3FjRkoxQjBiVWViZENhUlVmSlpIMlVJRG5FcVluOEtaZHlScF9KNklta0lCQkFsS3NaSmN5Vy1POGR4bFNiZXYxelV1TjRQMER3?oc=5",
+   "source": "위키트리",
+   "published": 1795997160.0,
+   "summary": "올영 어워즈 패드 부문 6년 연속 수상 스킨푸드 '당근패드', 12월 올영세일 한정 기획 위키트리",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796003668.7374074,
+   "status": "proposed"
+  },
+  "a949a2": {
+   "id": "a949a2",
+   "title": "CJ제일제당, 바닐라코와 'PHA 팝업스토어' 운영... 생분해성 소재 적용 확대",
+   "link": "https://www.msn.com/ko-kr/news/other/cj%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9-%EB%B0%94%EB%8B%90%EB%9D%BC%EC%BD%94%EC%99%80-pha-%ED%8C%9D%EC%97%85%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%9A%B4%EC%98%81-%EC%83%9D%EB%B6%84%ED%95%B4%EC%84%B1-%EC%86%8C%EC%9E%AC-%EC%A0%81%EC%9A%A9-%ED%99%95%EB%8C%80/ar-AA2ivome",
+   "source": "글로벌경제신문 on MSN",
+   "published": 1795968958.0,
+   "summary": "CJ제일제당이 뷰티 브랜드 바닐라코와 협업해 생분해성 바이오 소재인 PHA의 소비자 접점을 확대한다.CJ제일제당은 다음 달 5일까지 서울 성동구 성수동에서 PHA 소재를 주제로 한 팝업스토어 ‘PHA PLANET’을 운영한다고 29일 밝혔다.CJ제일제당에 따르면 지난 28일 문을 연 팝업스토어에는 첫날 1000여명이 방문했다.팝업스토어는 미생물 발효를 통한 ...",
+   "origin": "bing",
+   "category": "popup",
+   "brands": [
+    "바닐라코"
+   ],
+   "found_at": 1796003668.7374074,
    "status": "proposed"
   }
  },
