@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from . import cards, collect, naver, sources, state as st, writer
 from .config import OUTPUT, ROOT, Config, load
 
-HELP = """<b>offwork 트렌드 오토파일럿 사용법</b>
+HELP = """<b>tipoff 트렌드 오토파일럿 사용법</b>
 
 매일 아침 후보가 오면 버튼을 눌러주세요.
 ✍️ 단독 포스트 — 이 소식 하나로 블로그 원고 + 카드뉴스 생성
@@ -100,6 +100,8 @@ def produce(cfg: Config, state: dict, tg, cand_ids: list[str], mode: str = "sing
     for c in cands:
         text = c.get("text") or (sources.fetch_article(c["link"]) if c.get("link") else "")
         materials.append({**c, "text": text})
+    if mode in ("single", "roundup"):
+        materials += _supplement(cfg, cands)
     try:
         post = writer.generate(cfg, materials, mode=mode, extra=extra)
     except writer.CannotWrite as e:
@@ -121,6 +123,54 @@ def produce(cfg: Config, state: dict, tg, cand_ids: list[str], mode: str = "sing
         post["sources"] = [{"title": c.get("source") or c["title"][:30], "url": c["link"]}
                            for c in cands if c.get("link", "").startswith("http")]
     return finalize(cfg, state, tg, post, cand_ids, mode, photos=photos)
+
+
+def _search_query(c: dict) -> str:
+    """후보 제목에서 검색어를 만듭니다. 예) '[할인] 올리브영 헉슬리, 몬치치와 2차 콜라보' → '헉슬리 몬치치 2차 콜라보 올리브영'"""
+    title = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", c.get("title", ""))
+    title = re.sub(r"[^0-9A-Za-z가-힣\s]", " ", title)
+    words = [w for w in title.split() if len(w) > 1][:6]
+    for b in c.get("brands") or []:
+        if b not in words:
+            words.append(b)
+    return " ".join(words[:7])
+
+
+def _supplement(cfg: Config, cands: list[dict], per: int = 3) -> list[dict]:
+    """기사 하나엔 세부 정보(가격·기간 등)가 없는 경우가 많아서, 같은 소식을 다룬 다른 기사를 더 찾아 붙입니다."""
+    out, used = [], {c.get("link") for c in cands}
+    for c in cands[:3]:
+        q = _search_query(c)
+        if not q:
+            continue
+        try:
+            found = collect.research(cfg, q, days=21, limit=per + 2)
+        except Exception as e:
+            print(f"  ! 보충 자료 검색 실패: {e}")
+            continue
+        n = 0
+        for it in found:
+            if it.link in used or n >= per:
+                continue
+            used.add(it.link)
+            text = sources.fetch_article(it.link, limit=5000) if it.origin != "google" else ""
+            out.append({"title": it.title, "link": it.link, "source": it.source, "published": it.published,
+                        "text": text or getattr(it, "summary", ""), "extra": True})
+            n += 1
+        # 뉴스 말고 일반 웹(공식 홈페이지·이벤트 페이지 등)도 찾아봐요
+        try:
+            for it in sources.web_search(q, limit=4):
+                if it.link in used or sum(1 for o in out if o.get("web")) >= 2 * (cands.index(c) + 1):
+                    continue
+                used.add(it.link)
+                text = sources.fetch_article(it.link, limit=4000)
+                if len(text) >= 200:
+                    out.append({"title": it.title, "link": it.link, "source": "웹 검색", "published": time.time(),
+                                "text": text, "extra": True, "web": True})
+        except Exception as e:
+            print(f"  ! 웹 검색 실패: {e}")
+    print(f"  보충 자료 {len(out)}건 (웹 페이지 {sum(1 for o in out if o.get('web'))}건)")
+    return out
 
 
 def _add_candidate(state: dict, title: str, link: str = "", source: str = "", text: str = "",
@@ -172,7 +222,7 @@ def screenshot_post(cfg: Config, state: dict, tg, file_id: str, media_type: str,
 
 
 def _brand(cfg: Config) -> dict:
-    return {"main": cfg.get("magazine.logo_main", "off"), "accent": cfg.get("magazine.logo_accent", "work"),
+    return {"main": cfg.get("magazine.logo_main", "tip"), "accent": cfg.get("magazine.logo_accent", "off"),
             "tagline": cfg.get("magazine.tagline", ""), "topics": cfg.get("magazine.topics", "")}
 
 
@@ -503,7 +553,7 @@ def handle_message(cfg: Config, state: dict, tg, msg: dict) -> None:
         lines = text.splitlines()
         keyword = lines[0].strip()
         if re.sub(r"[\s!?.~ㅎㅋㅠㅜ^]+", "", keyword).lower() in GREETINGS:
-            tg.send("안녕하세요! 👋 저는 offwork 카드뉴스 봇이에요.\n" + HELP)
+            tg.send("안녕하세요! 👋 저는 tipoff 카드뉴스 봇이에요.\n" + HELP)
             return
         if len(keyword) < 2 or len(keyword) > 60:
             tg.send("키워드는 2~60자로 보내주세요. 예) 두바이 쫀득쿠키")

@@ -113,6 +113,18 @@ def bing_news(query: str) -> list[Item]:
     return parse_rss(r.text, "bing") if r else []
 
 
+LOGIN_HOSTS = ("instagram.com", "facebook.com", "tiktok.com", "threads.net", "threads.com", "x.com/", "twitter.com")
+
+
+def web_search(query: str, limit: int = 3) -> list[Item]:
+    """일반 웹 검색 (브랜드 공식 홈페이지·이벤트 페이지 등). 로그인이 필요한 SNS 주소는 뺍니다."""
+    url = f"https://www.bing.com/search?q={quote_plus(query)}&format=rss&setlang=ko-KR&cc=KR"
+    r = _get(url)
+    items = parse_rss(r.text, "web") if r else []
+    items = [it for it in items if it.link.startswith("http") and not any(h in it.link for h in LOGIN_HOSTS)]
+    return items[:limit]
+
+
 def google_news(query: str, days: int = 3) -> list[Item]:
     url = (f"https://news.google.com/rss/search?q={quote_plus(query + f' when:{days}d')}"
            f"&hl=ko&gl=KR&ceid=KR:ko")
@@ -160,7 +172,7 @@ def watch_page(url: str, previous: list[str] | None) -> tuple[list[Item], list[s
 
 # ── 원문 본문 추출 (원고 작성용) ───────────────────────
 
-def fetch_article(url: str, limit: int = 6000) -> str:
+def fetch_article(url: str, limit: int = 12000) -> str:
     r = _get(url, timeout=20)
     if not r:
         return ""

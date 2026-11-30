@@ -68,7 +68,7 @@ def render(cards: dict, out_dir: Path, photos: dict[str, Path] | None = None, *,
         old.unlink()
     rel = {k: os.path.relpath(Path(v), out_dir) for k, v in (photos or {}).items() if v and Path(v).exists()}
     pages = plan(cards, rel, max_slides)
-    brand = {"main": "off", "accent": "work", "tagline": "퇴근길에 읽는 트렌드 한 장", "topics": "팝업 · 신메뉴 · 뷰티 · 할인",
+    brand = {"main": "tip", "accent": "off", "tagline": "친구한테만 알려주는 이번 주 꿀정보", "topics": "팝업 · 신메뉴 · 뷰티 · 할인",
              **(brand or {})}
     tpl = _env().get_template("card.html")
     total = len(pages)
