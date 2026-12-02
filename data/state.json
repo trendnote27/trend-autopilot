@@ -71,7 +71,18 @@
   "7efb60cd447f": 1796082847.0409126,
   "0a0076ab2da6": 1796082847.0409126,
   "36ad62a80873": 1796082847.0409126,
-  "5910acbf9aed": 1796082847.0409126
+  "5910acbf9aed": 1796082847.0409126,
+  "6c0fb488e09e": 1796171524.4137528,
+  "110a9444ef1d": 1796171524.4137528,
+  "7a0d75e5c8b2": 1796171524.4137528,
+  "fc7096cd529c": 1796171524.4137528,
+  "19ce9550a526": 1796171524.4137528,
+  "47d416325e5d": 1796171524.4137528,
+  "f2b512f515dd": 1796171524.4137528,
+  "df66e81147eb": 1796171524.4137528,
+  "a290a8f29ca8": 1796171524.4137528,
+  "63c1f3a04b9b": 1796171524.4137528,
+  "3ec4f74f75c6": 1796171524.4137528
  },
  "candidates": {
   "9a52a0": {
@@ -863,6 +874,129 @@
     "배스킨라빈스"
    ],
    "found_at": 1796082847.0409126,
+   "status": "proposed"
+  },
+  "4a4226": {
+   "id": "4a4226",
+   "title": "닥터지, '블랙 스네일' 세트로 12월 올영세일 공략…최대 52% 할인 혜택",
+   "link": "https://www.bizwnews.com/news/articleView.html?idxno=153702",
+   "source": "비즈월드",
+   "published": 1796103960.0,
+   "summary": "[비즈월드] 닥터지가 오는 12월 5일까지 올리브영 온·오프라인에서 진행되는 12월 올영세일 행사에 참여한다고 1일 밝혔다.이번 행사에서 닥터지는 겨울철을 위한 보습, 탄력 관리 신제품 '블랙 스네일 글로우 퍼밍 크림'과 '블랙 스네일 글로우 퍼밍 세럼'을 비롯해 진정·클렌징·선케어 부문 인기 제품을 특별한 할인과 구성으로 선보인다.대표 제품인 '블랙 스네 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영",
+    "닥터지"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "d960b3": {
+   "id": "d960b3",
+   "title": "기다렸던 딸기 밀크티가 돌아왔다… 공차, 겨울 한정 메뉴 3종 출시",
+   "link": "https://www.newstap.co.kr/news/articleView.html?idxno=338724",
+   "source": "뉴스탭",
+   "published": 1796101380.0,
+   "summary": "글로벌 프리미엄 밀크티 브랜드 공차코리아(Gong cha Korea)가 겨울 제철 과일인 감귤과 딸기를 활용한 시즌 한정 음료 ‘메리 윈터 시리즈’ 3종을 오는 12월 2일 출시한다. 이번 시즌 메뉴는 겨울을 대표하는 과일을 공차 특유의 차(茶)와 조합해 연말 분위기를 느낄 수 있도록 기획됐다. 제주 감귤 자스민티, 딸기 말차 밀크티, 딸기 바닐라 쥬얼리 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "공차"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "d2f8e6": {
+   "id": "d2f8e6",
+   "title": "BBQ, 리니지2M 서비스 7주년 협업...한정 세트 4종 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByUzlQVUw0azlhUndmNUdXakFIdjNYTG1XXzBodURuUndlLXU1U3dhLVRQeFdhek9FM2JXb05mSGRfd3FzNERDMndma0dzODVBTG9XcFh4Yy1aTFNjdm9SOHRRMl9Edw?oc=5",
+   "source": "푸드투데이",
+   "published": 1796169070.0,
+   "summary": "BBQ, 리니지2M 서비스 7주년 협업...한정 세트 4종 출시 푸드투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "5bf937": {
+   "id": "5bf937",
+   "title": "뚜레쥬르, 아시아 주요국 현지 맞춤형 신메뉴 출시... 글로벌 음료 개발 영상 공개",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OaEc2RjE3VDVGVWZPbU8tX1pmT3JydlFLaUthdFlLeXBrYVJnMS1WUmJDTnRNSk5qVk9tTEJ6UWRnOGVzLWNVTUwzTkozdw?oc=5",
+   "source": "인사이트",
+   "published": 1796108577.0,
+   "summary": "뚜레쥬르, 아시아 주요국 현지 맞춤형 신메뉴 출시... 글로벌 음료 개발 영상 공개 인사이트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "뚜레쥬르"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "642a24": {
+   "id": "642a24",
+   "title": "[오늘의 신상품] 크라운제과, 미니쉘 2년 만에 재출시 外 아웃백 스테이크하우스·삼양식품·파리바게뜨·투썸플레이스·맘스터치",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KOVZpMzlwSjhvRzg1RkNidnM4RVd2cG9YS3E1N1RxVkdxQ2tya3FHQ0ZBSHJoNnJCcFE5bTBCWDZTNVZ0aGVmd3B2Y0Jwc2s2QTNXeVBDQUNvYzVGMUkxaUNBM3gweVNYVEFrZFRYdmXSAXBBVV95cUxPSjlWaTM5cEo4b0c4NUZDYnZzOEVXdnBvWEtxNTdUcVZHcUNrcmtxR0NGQUhyaDZyQnBROW0wQlg2UzVWdGhlZndwdmNCcHNrNkEzV3lQQ0FDb2M1RjFJMWlDQTN4MHlTWFRBa2RUWHZl?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1796106879.0,
+   "summary": "[오늘의 신상품] 크라운제과, 미니쉘 2년 만에 재출시 外 아웃백 스테이크하우스·삼양식품·파리바게뜨·투썸플레이스·맘스터치 글로벌경제신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "투썸플레이스",
+    "파리바게뜨",
+    "맘스터치"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "8ea232": {
+   "id": "8ea232",
+   "title": "[우컨신상 ON] 파리바게뜨, 카카오프렌즈 협업 ‘라이언 산타 케이크’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldUI5R2h5RFROLWlULTZoT3AxRHdFZzBwVU8tNXBiY1FNR0JzdHJyWHRtbDZNMzJzUVg4LUEwaEktLWFEZHpWZTM2VTBYdjZRVF9XSUlna3RsazFDLUNTaTN5RFRDbDVEVm0tOQ?oc=5",
+   "source": "우먼컨슈머",
+   "published": 1796104921.0,
+   "summary": "[우컨신상 ON] 파리바게뜨, 카카오프렌즈 협업 ‘라이언 산타 케이크’ 출시 우먼컨슈머",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "621435": {
+   "id": "621435",
+   "title": "던킨, ‘피너츠’ 테마 도넛·음료·쿠키 출시…한정판 굿즈도",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWlRvU01aaGZNTGpIOUxuWkRDam9VeDVLRmVfRHp2eTdWV2ZRVjU5N1pyai10dzQ2Uk1namtBRG5TMVIxZlpYR2pYekhESDFfQmVGalVMX2dwb1JHME5VVXFSUFNpVWkxSWpGS01Vbw?oc=5",
+   "source": "이코노뉴스",
+   "published": 1796100623.0,
+   "summary": "던킨, ‘피너츠’ 테마 도넛·음료·쿠키 출시…한정판 굿즈도 이코노뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "던킨"
+   ],
+   "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "0e099b": {
+   "id": "0e099b",
+   "title": "던킨, 피너츠와 손잡고 크리스마스 공략…시즌 한정 제품 9종 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmOHpka19JZDVYTTVOdmhEZDJmM1NBNlh6aVJOcWhseTJKYVcza2VONXpqQVRrb1pxSkZMRV9ISlYwQndROVlGcEt4MlpRYUppUjd5UFVOY1NoN21VbHYzVTdZUWNXU1JBd19wbQ?oc=5",
+   "source": "나눔경제뉴스",
+   "published": 1796100252.0,
+   "summary": "던킨, 피너츠와 손잡고 크리스마스 공략…시즌 한정 제품 9종 출시 나눔경제뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "던킨"
+   ],
+   "found_at": 1796171524.4137528,
    "status": "proposed"
   }
  },
