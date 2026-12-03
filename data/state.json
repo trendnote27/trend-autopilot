@@ -82,7 +82,16 @@
   "df66e81147eb": 1796171524.4137528,
   "a290a8f29ca8": 1796171524.4137528,
   "63c1f3a04b9b": 1796171524.4137528,
-  "3ec4f74f75c6": 1796171524.4137528
+  "3ec4f74f75c6": 1796171524.4137528,
+  "2238d649c563": 1796259008.5674481,
+  "df9b203105c6": 1796259008.5674481,
+  "779f6c67f8bc": 1796259008.5674481,
+  "6f43f1ce9927": 1796259008.5674481,
+  "0d6bf4c0b2d3": 1796259008.5674481,
+  "fd35e6bb2c16": 1796259008.5674481,
+  "de6e65ff140a": 1796259008.5674481,
+  "01247945772d": 1796259008.5674481,
+  "320a99c4ce00": 1796259008.5674481
  },
  "candidates": {
   "9a52a0": {
@@ -997,6 +1006,127 @@
     "던킨"
    ],
    "found_at": 1796171524.4137528,
+   "status": "proposed"
+  },
+  "0dcdfb": {
+   "id": "0dcdfb",
+   "title": "미니레코드, 이브 올리브영 팝업스토어 오픈… ‘리얼포카’ 트레이딩 카드 첫 공개",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603755",
+   "source": "스타데일리뉴스",
+   "published": 1796212500.0,
+   "summary": "특히 미니레코드의 정품 인증 솔루션 ‘리얼포카 (Real Poca)’ 기술을 적용한 첫 번째 ‘리얼포카 트레이딩 카드 (RTC)’가 공개됐다. 특허 출원 중인 자체 개발 인증 엔진 ‘RAE (RealPoca Authentication Engine)’를 적용한 제품으로, 포토카드의 원본 이미지를 보존하면서 정품 여부를 확인할 수 있도록 설계됐다.",
+   "origin": "bing",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "625144": {
+   "id": "625144",
+   "title": "공차, 겨울 한정 ‘메리 윈터 시리즈’ 출시... 가격·메뉴 구성은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197109",
+   "source": "금강일보",
+   "published": 1796209560.0,
+   "summary": "공차가 겨울 과일을 활용한 시즌 메뉴 ‘메리 윈터 시리즈를 출시했다.지난 1일 공차코리아는 겨울 과일인 감귤과 딸기를 활용한 겨울 한정 음료 3종을 출시한다고 밝혔다.메뉴는 '제주 감귤 자스민티', '딸기 말차 밀크티', '딸기 바닐라 쥬얼리 밀크티' 총 3종으로 구성됐다.이번 라인업에는 고객들의 재출시 요청이 이어졌던 ‘딸기 말차 밀크티’와 ‘딸기 바닐라 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "공차"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "19fca1": {
+   "id": "19fca1",
+   "title": "컴포즈커피, 전통차 신메뉴 '대추쌍화차' 출시",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=730477",
+   "source": "컨슈머타임스",
+   "published": 1796209380.0,
+   "summary": "컨슈머타임스=안솔지 기자 | 컴포즈커피가 겨울철을 맞아 전통차 신메뉴 '대추쌍화차'를 3일 출시했다.대추쌍화차는 컴포즈커피가 기존에 선보였던 대추차와 쌍화차의 특징을 한 잔에 담은 제품이다. 대추 특유의 은은한 단맛에 쌍화의 쌉싸름한 풍미를 더했다. 토핑으로 대추칩과 견과류를 활용해 고소한 맛과 씹는 식감도 살렸다.컴포즈커피는 대추쌍화차와 함께 '청귤생강차 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "컴포즈커피"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "e8034c": {
+   "id": "e8034c",
+   "title": "닥터지, '올영세일' 참여... 블랙 스네일 크림 '최대 52%' 할인",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197048",
+   "source": "금강일보",
+   "published": 1796199780.0,
+   "summary": "스킨케어 브랜드 닥터지가 12월 올영세일에 참여한다.닥터지는 지난달 29일부터 오는 5일까지 7일간 올리브영 온·오프라인에서 진행되는 ‘12월 올영세일’에 참여한다고 밝혔다.닥터지는 이번 세일에서 ‘블랙 스네일 글로우 퍼밍 크림’ 더블 기획세트를 51% 할인하고, 오는 4일 온라인몰 오늘의 특가에서는 52% 할인 혜택을 제공한다. 신제품 ‘블랙 스네일 글로 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영",
+    "닥터지"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "768294": {
+   "id": "768294",
+   "title": "빽다방, 글로벌 인기 캐릭터 ‘미니언즈’ 만났다... 3일 신메뉴·10일 한정판 굿즈 출격",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UOUR6T0kzcXFQUXpxTjVkNEVfZ2RIVzV5M0dWNEpPQ1ZoZ0xQODZpZkx6RlpudGsydUROU3FaYVREakFnLWVyYmgyY3MxZw?oc=5",
+   "source": "인사이트",
+   "published": 1796258357.0,
+   "summary": "빽다방, 글로벌 인기 캐릭터 ‘미니언즈’ 만났다... 3일 신메뉴·10일 한정판 굿즈 출격 인사이트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "빽다방"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "96c609": {
+   "id": "96c609",
+   "title": "빽다방, ‘미니언즈’와 협업…캐릭터 굿즈 및 초코바나나 신메뉴 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92aUZzak1MWGxlWnh5SlJsU0JLSWdRejJDRnN0VWVQd0NKNFBBZWtWSmF0YmNXTV9WMS1yUFdMVkZpYVA3N2tWaWN6ZFptN0NPNmZoQ3lyVXJPTTUycW1MRVJIUlNCQQ?oc=5",
+   "source": "자유방송",
+   "published": 1796256797.0,
+   "summary": "빽다방, ‘미니언즈’와 협업…캐릭터 굿즈 및 초코바나나 신메뉴 출시 자유방송",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "빽다방"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "dde610": {
+   "id": "dde610",
+   "title": "파스쿠찌, 밀크티·견과류 활용 겨울 신메뉴 4종 출시 … 시즌 음료 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaG9fWUVnblptV3FOUEZqdTk5b0NocWhDaGZCeTNUTVFZMEJ2S19fVzhhcVNteEdJNVpLbWJXdDlPcUxBTFJpbS1taXFQRjFfemxMYmJodTVCaS0wUEdlX1hZcmdxUXZiWjAxRw?oc=5",
+   "source": "워크투데이",
+   "published": 1796256221.0,
+   "summary": "파스쿠찌, 밀크티·견과류 활용 겨울 신메뉴 4종 출시 … 시즌 음료 강화 워크투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파스쿠찌"
+   ],
+   "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "fd249d": {
+   "id": "fd249d",
+   "title": "이디야커피, 인기 IP '데못죽'과 두 번째 협업…한정판 굿즈 출시",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNkJhemVOQTVDVG4zUVJkNk5CZHFtWTVNdU9QVEZkT1g1VWMyMlh5dEVZVXRBTmFHcjNYTnM2WVRqeVlzeXpKN1BDWVVqUXY3enYxTUNLc2dCMGFqX0hJ?oc=5",
+   "source": "뉴스1",
+   "published": 1796254182.0,
+   "summary": "이디야커피, 인기 IP '데못죽'과 두 번째 협업…한정판 굿즈 출시 뉴스1",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796259008.5674481,
    "status": "proposed"
   }
  },
