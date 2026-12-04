@@ -91,7 +91,25 @@
   "fd35e6bb2c16": 1796259008.5674481,
   "de6e65ff140a": 1796259008.5674481,
   "01247945772d": 1796259008.5674481,
-  "320a99c4ce00": 1796259008.5674481
+  "320a99c4ce00": 1796259008.5674481,
+  "455109435f0c": 1796345843.5610688,
+  "41741f5412cc": 1796345843.5610688,
+  "6e14a02c849f": 1796345843.5610688,
+  "cd0605cdf373": 1796345843.5610688,
+  "2b81f0369f6d": 1796345843.5610688,
+  "ac412de2b6f7": 1796345843.5610688,
+  "4046124a2588": 1796345843.5610688,
+  "5971ede14d7b": 1796345843.5610688,
+  "d259db9dd320": 1796345843.5610688,
+  "5db91aeaaa4e": 1796345843.5610688,
+  "b9949f2edab3": 1796345843.5610688,
+  "178632920620": 1796345843.5610688,
+  "9a6f14268117": 1796345843.5610688,
+  "386f3bf6d750": 1796345843.5610688,
+  "29c209e6d63f": 1796345843.5610688,
+  "951886a923bf": 1796345843.5610688,
+  "61433ad0d627": 1796345843.5610688,
+  "565c71156fd0": 1796345843.5610688
  },
  "candidates": {
   "9a52a0": {
@@ -1127,6 +1145,126 @@
     "이디야커피"
    ],
    "found_at": 1796259008.5674481,
+   "status": "proposed"
+  },
+  "cd7c02": {
+   "id": "cd7c02",
+   "title": "빽다방, 미니언즈와 협업⋯초코바나나 신메뉴 3종·한정판 굿즈 출시",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OMHNSeUpKT0NOcUNad3RLbERRUHV2bFV2ZVFzcHpMdzdOWlRta1AwSXVKc3M1dmxUVWE3Q2owUl9CWVluMmxSUEZkTUFORDA1dmx4dkM1bXlGX3NYN2NQQlRYbmlfZHFTYThsQm1MZw?oc=5",
+   "source": "엠투데이",
+   "published": 1796304435.0,
+   "summary": "빽다방, 미니언즈와 협업⋯초코바나나 신메뉴 3종·한정판 굿즈 출시 엠투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "빽다방"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "3f1402": {
+   "id": "3f1402",
+   "title": "BBQ, 간장치킨 신메뉴 쏘이뿜 출시",
+   "link": "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/bbq-%EA%B0%84%EC%9E%A5%EC%B9%98%ED%82%A8-%EC%8B%A0%EB%A9%94%EB%89%B4-%EC%8F%98%EC%9D%B4%EB%BF%9C-%EC%B6%9C%EC%8B%9C/ar-AA2iOXbr",
+   "source": "조선비즈 on MSN",
+   "published": 1796313250.0,
+   "summary": "제너시스BBQ가 간장 기반 신제품 '쏘이뿜'을 출시하며, 특유의 풍미를 살린 차별화된 간장치킨을 선보인다. 31일까지 프로모션도 진행.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "560bc2": {
+   "id": "560bc2",
+   "title": "대한다업, ‘12월 올영세일’ 참여...12월 5일까지 처음딴차·호박차 등 대표 제품 할인",
+   "link": "https://www.sisunnews.co.kr/news/articleView.html?idxno=251041",
+   "source": "시선뉴스",
+   "published": 1796295660.0,
+   "summary": "차(茶) 전문 기업 대한다업이 지난 11월 29일부터 12월 5일까지 진행되는 ‘12월 올영세일’에 참여한다. 대한다업의 주요 제품은 올리브영 온라인몰과 올리브베러 성수점·잠실역점에서 만나볼 수 있다.대한다업은 이번 행사를 통해 프리미엄 한국차 라인업인 ‘대한다업 클래식’의 대표 제품 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "7421d2": {
+   "id": "7421d2",
+   "title": "버거킹, 최자 협업 '해장 와퍼' 출시…연말 한정 판매",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPLW1XVnRSWUYzWjdpM3pZbHgxVGJaT2lGcTdFV2tqSkZzbmJXc01qZHJEV1laTmhsYnlmNXJJdnVSVVJvUk54bmp1UmtfU2JsRUUwcHloNk1pZ250YTVUY3FGaXNvdGdheXgzVlFrNTF3S2FLeVEtSVhMNGNjdlVuZXFKVlZTdVBBRjJDWHpBOUVaSzZFWDVuMWt1MVRad0J2dDJEejBNcGRJWjlVVE93RXVMb1hFYWhZRi1nN3BxSEdtcjM1X2lIN0FBV1puS0dzX0lWMlNGZ0ExWC1JeFJHZDVxb0lCbjg5Wml5OGVsOEFxUXg3YVNkTUVaZ25wV1VaOFhaVGZuczJyZVUzcDZjRmJwa213Qmo0?oc=5",
+   "source": "데일리안",
+   "published": 1796342580.0,
+   "summary": "버거킹, 최자 협업 '해장 와퍼' 출시…연말 한정 판매 데일리안",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "ec0ddd": {
+   "id": "ec0ddd",
+   "title": "투썸플레이스 '음료 1+1' 프로모션… 일정·대상별 할인 혜택은?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNFRSRXAyMFNPZEVZeWRoTnptZjF1dG5yWEdmczhrQVdiMUc4SzJfNVRwclh5aDRFRi1tcDluRjBMbWJkQnVabS1NVGt2NnBwMEZhTF9IWHlSV2haYmEzZ0N6Y2wzYmRGY3c?oc=5",
+   "source": "금강일보",
+   "published": 1796298162.0,
+   "summary": "투썸플레이스 '음료 1+1' 프로모션… 일정·대상별 할인 혜택은? 금강일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "투썸플레이스"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "28555d": {
+   "id": "28555d",
+   "title": "이디야커피, '데못죽'과 두 번째 협업…크리스마스 한정 굿즈 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwQ2w1dk9FTDhMNktnd0FQeUx4UTU4LXg0OUdTaTIxRkE0dkVPTmZGdmIxSmNodzhpQVRhNGhxU2RQUkpTRlVfSml5d21jaVkzZEUzV1B4ek9yZTdQaEVNSEJrVGpsX0VSNXNLd1hIR3DSAXRBVV95cUxPalB2QWZhYXVaY291VVRnMG1ic2tibEh1YkdLZWNZSW0wRS1WT2cteW9PVGZTWkZ6ZjJwZUV0dFdpRVMyREROdHQ4V1pEbWtRNXFYTGdWTlZYa2FRRjMxTnpjQmU2RENXSmd6cXFZU01lUkhaaQ?oc=5",
+   "source": "주간한국",
+   "published": 1796276531.0,
+   "summary": "이디야커피, '데못죽'과 두 번째 협업…크리스마스 한정 굿즈 출시 주간한국",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "895629": {
+   "id": "895629",
+   "title": "배민 케이크 79종·던킨 굿즈 앱으로 사전예약…오설록·오뚜기도 한정판 출시",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MRjQ5bFFFOTlsWkhQUDZUVXMwdXgzMEdIN2ZMY20tWC0wcVE3eDJDWndaMWl0Y3dkRWg4ZlJmRnNYYzRZbko4bkU0eks5aUYwOF9yd2xQU3pvSXBuN2syOERuZjdxSlNw?oc=5",
+   "source": "데일리팝",
+   "published": 1796268600.0,
+   "summary": "배민 케이크 79종·던킨 굿즈 앱으로 사전예약…오설록·오뚜기도 한정판 출시 데일리팝",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "던킨"
+   ],
+   "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "8a7ce2": {
+   "id": "8a7ce2",
+   "title": "배스킨라빈스, 독일 니키와 협업…크리스마스 한정 ‘하트 인형’ 2종 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lckR5SkxXcFYyemxEMjg4WDhRSE93VEpnZEVsMGJseDdCZjB3Z1BrQnBJZjZBcWtvRkFlcEE4QXVSd3dtSS03b2l0Y0cybGtjT2dydG9URXktbjRhT09MYWpNVGRiVklSRlB0Yw?oc=5",
+   "source": "나눔경제뉴스",
+   "published": 1796263827.0,
+   "summary": "배스킨라빈스, 독일 니키와 협업…크리스마스 한정 ‘하트 인형’ 2종 출시 나눔경제뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "배스킨라빈스"
+   ],
+   "found_at": 1796345843.5610688,
    "status": "proposed"
   }
  },
