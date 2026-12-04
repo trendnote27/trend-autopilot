@@ -109,7 +109,23 @@
   "29c209e6d63f": 1796345843.5610688,
   "951886a923bf": 1796345843.5610688,
   "61433ad0d627": 1796345843.5610688,
-  "565c71156fd0": 1796345843.5610688
+  "565c71156fd0": 1796345843.5610688,
+  "b385674a677f": 1796428158.628802,
+  "bb281692aec5": 1796428158.628802,
+  "761ecac71767": 1796428158.628802,
+  "256d75ca8359": 1796428158.628802,
+  "cafcd8b10a2b": 1796428158.628802,
+  "104f3e5beae9": 1796428158.628802,
+  "24522536f86c": 1796428158.628802,
+  "f9d76bfa29ba": 1796428158.628802,
+  "8fffc0d2cb75": 1796428158.628802,
+  "67fd0897dfdf": 1796428158.628802,
+  "b7902afef1e4": 1796428158.628802,
+  "16cf954a8841": 1796428158.628802,
+  "366a3b32e9d9": 1796428158.628802,
+  "08032a615898": 1796428158.628802,
+  "93e55994a501": 1796428158.628802,
+  "21d97c5e6362": 1796428158.628802
  },
  "candidates": {
   "9a52a0": {
@@ -1265,6 +1281,126 @@
     "배스킨라빈스"
    ],
    "found_at": 1796345843.5610688,
+   "status": "proposed"
+  },
+  "70fa79": {
+   "id": "70fa79",
+   "title": "BBQ, 소이소스 간장치킨 신메뉴 '쏘이뿜' 출시",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141770",
+   "source": "뉴스락",
+   "published": 1796353800.0,
+   "summary": "[뉴스락] 제너시스BBQ그룹은 자체 개발한 특제 소이소스로 간장 본연의 깊은 풍미와 달콤짭짤한 감칠맛을 극대화한 간장치킨 신메뉴 '쏘이뿜'을 출시한다고 4일 밝혔다.쏘이뿜은 전통 발효 식재료인 간장을 BBQ만의 현대적인 조리기법으로 재해석한 제품이다.마늘과 양파를 튀기듯 볶아낸 향미유에 간장을 가열해 간장 본연의 깊은 풍미와 감칠맛을 끌어올리는 소이 로스팅 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "e8fe0d": {
+   "id": "e8fe0d",
+   "title": "할리스, 리센느 MD 한정 출시 및 프로모션 진행",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pR0tNalZuaHd3SFBIZEs5Qzd6akFHRWVubTNmazVhVzlibHl4bFBZQmpuT3BUVm1qN1ViemJNbzAzY0hnckZWTzVwZ05yVjRqQ0Y5cmMtQndHUV9WQ2t3WUhHZ3dQSUR4aFE?oc=5",
+   "source": "뉴스에이",
+   "published": 1796419056.0,
+   "summary": "할리스, 리센느 MD 한정 출시 및 프로모션 진행 뉴스에이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "할리스"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "dc1e75": {
+   "id": "dc1e75",
+   "title": "버거킹, 최자 참여한 한정 메뉴 ‘해장 와퍼’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IMkhTNDAzMDNSSzVlTDZHMGtKVTdNX0x2Nk9SOHZ3cDhaelZlZmJTb2JScGpCRmxXU2RwYXV0OXhaTGxuWW5VVzljaXUyOGJCNWZncVFiUUNGbTlxRTdUc0ZObHJEVVdFeGlteGF2OFAycXVLWkNpUEhn?oc=5",
+   "source": "로이슈",
+   "published": 1796372895.0,
+   "summary": "버거킹, 최자 참여한 한정 메뉴 ‘해장 와퍼’ 출시 로이슈",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "666808": {
+   "id": "666808",
+   "title": "[유통단신] 신세계 강남점, 투바투 캐릭터 '뿔바투' 팝업 오픈 外 이마트24·한국맥도날드·롯데칠성음료·오뚜기·아모레퍼시픽",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82cGdKQmhTSDFGZkFkMm52bm9EOURyOGhWd3pObnlWekNlSzcyUTE2a0NIenhYZ0hCMVNhTmJHS3BUSlRsTU5aT193WkF1cGNGLWlUVFRxQ0NHX0VKZWVidmdLdDNiYzZkUi03adIBcEFVX3lxTE9jMmRpWVF6UmlsR1JISmc1Szg3NzR2blZCUG1WYmtqdDZydVVycmV6dDJZdFVsZmRSN2E1N0Q5QVdickJVWkRJYmMxV09WcHZFU0RkSldpNjhwNnE2bHhpeThTVG92cDBkeDZLeEotc1I?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1796347193.0,
+   "summary": "[유통단신] 신세계 강남점, 투바투 캐릭터 '뿔바투' 팝업 오픈 外 이마트24·한국맥도날드·롯데칠성음료·오뚜기·아모레퍼시픽 글로벌경제신문",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "b650d4": {
+   "id": "b650d4",
+   "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰티 TOP3",
+   "link": "https://www.mediapen.com/news/view/1142580",
+   "source": "미디어펜",
+   "published": 1796378160.0,
+   "summary": "왜 떴는데? : 무신사가 오늘 (4일) 발표한 연중 최대 할인 행사 '무진장 26 겨울 블랙프라이데이'의 온·오프라인 누적 판매액이 사상 처음으로 4000억 원을 넘어선 4132억 원을 기록하며 업계를 뒤흔들었습니다. 행사 기간 패션·뷰티 상품만 820만 개가 팔려나갔고, 무신사 스토어 등 전국 오프라인 매장에도 300만 명의 방문객이 몰리며 온·오프라인 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "305e8b": {
+   "id": "305e8b",
+   "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxQjl5Rk8tckwwdkVHTU04dVVwQ3pUTk91V056UGxmNWlPSndfcWg3ajhKUEN3YkprR3FqeXRBLThtVXFTUEU2QWdaMGF3bkRtc29KU3lvcl9xV3BHY196YtIBYEFVX3lxTFBxQjl5Rk8tckwwdkVHTU04dVVwQ3pUTk91V056UGxmNWlPSndfcWg3ajhKUEN3YkprR3FqeXRBLThtVXFTUEU2QWdaMGF3bkRtc29KU3lvcl9xV3BHY196Yg?oc=5",
+   "source": "연합뉴스",
+   "published": 1796421608.0,
+   "summary": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤' 연합뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "5e049a": {
+   "id": "5e049a",
+   "title": "던킨, ‘피너츠’ 협업 겨울 굿즈 4종 출시 … 실용성 앞세워 연말 소비자 공략",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LMXlOVk0wb1R5Y0RQcUJTSWNWeWw0Y1ZacUFxZEdHWU1UOVBqNnU3ME5QSDh3RHdERkQ1eHViX1RaaDFpVDgyenRKMjFPSHBDUzBscEZzTjF0SFo1UGVrbkxIZHZiQTNfb0o5Vw?oc=5",
+   "source": "워크투데이",
+   "published": 1796391299.0,
+   "summary": "던킨, ‘피너츠’ 협업 겨울 굿즈 4종 출시 … 실용성 앞세워 연말 소비자 공략 워크투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "던킨"
+   ],
+   "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "5bc7d7": {
+   "id": "5bc7d7",
+   "title": "[오늘의신상]\"간장을 붓으로 바른다\"…BBQ '쏘이뿜'",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDNpRUNXMXVFT29kMUptUDJSRkFwYXZsNzRUUkxWMndZcjNtcnZXUHYxdUZQS3BBX2ItRE9RSFZ5MFZNSjVxZzhEd3dQSVZ3WjVvVWp1SmpwSGc3QzI5WjFpR3EwdktveWVoNU5pNXBMallpWlNGYUJwUG5IVkJSNUlR?oc=5",
+   "source": "아시아경제",
+   "published": 1796386842.0,
+   "summary": "[오늘의신상]\"간장을 붓으로 바른다\"…BBQ '쏘이뿜' 아시아경제",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1796428158.628802,
    "status": "proposed"
   }
  },
