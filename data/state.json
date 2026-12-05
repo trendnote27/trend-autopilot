@@ -125,7 +125,17 @@
   "366a3b32e9d9": 1796428158.628802,
   "08032a615898": 1796428158.628802,
   "93e55994a501": 1796428158.628802,
-  "21d97c5e6362": 1796428158.628802
+  "21d97c5e6362": 1796428158.628802,
+  "259dbde809d7": 1796513886.5462792,
+  "e58807a225c3": 1796513886.5462792,
+  "9320d67efaa6": 1796513886.5462792,
+  "7e1df53a6070": 1796513886.5462792,
+  "1db1d835fb16": 1796513886.5462792,
+  "c378146c9f1f": 1796513886.5462792,
+  "5c3bd63879af": 1796513886.5462792,
+  "ce536bf2adc5": 1796513886.5462792,
+  "70cc02ae0e36": 1796513886.5462792,
+  "3c7af0904811": 1796513886.5462792
  },
  "candidates": {
   "9a52a0": {
@@ -1401,6 +1411,129 @@
     "BBQ"
    ],
    "found_at": 1796428158.628802,
+   "status": "proposed"
+  },
+  "e30cbc": {
+   "id": "e30cbc",
+   "title": "맘스터치, '주술회전' 협업 세트 출시…한정판 굿즈 3종 선봬",
+   "link": "https://news.google.com/rss/articles/CBMihwZBVV95cUxOT3BJNDlPVlEzMU05SXc0UnVfeVZEM1VjWmU1TTE5TDlKN3Vnc2NhYUZwSUJnYXUzYkxKSFY1OUhsVmZJV1RodVpLdWh5VUxBelNJVko3dGZnUi04RTA0OXV0UVJhNG1pZmd5eXVLaFIwOEFyVkNlTG93UGtkYlJmbGw2REJOa18tbTJETHh4c0lQUzluRm5sTUxxS0FnMkZoak5oZVZzM1lkNEdYbjFubkJrS1QtZEdqTnV4Q094ZnMtWjR1dk1WS2xXSTRwYjNBN0FGOXpSSWdsUnVBMjJrV3FnbDIyME9fZ2VCNGxXb1ZTVVM1ekg2OE52VVh1Z3VaTk9acGFQSVdGNkdZX0trTDRBSU8tdlhYN3EweEhGb2FvWjR3NWxHM2pGUG1IVjFNdGp3d0pTV25RUnh1Zk9pN29ZUVMzZi1BWTdiYUNoenNHbGNmNUtGbEc1a1luVU1aTG1oWms5cUdWclRITHA5dXNXdDN2VGtWRExiZnozc09kZklUbktSN1BZRGd2bFJqUkt0bE5FaFMwMEVFaTFwek5YSTc4eW9TbjdCSVJQZmZPRktyU2NwQTRyNFBxdnpGV3pBeHYtQXVxeVZ0WGZ0U3B2R283R2NHTDdYUWRSYV83cHdBY2l6UWp0QnFnbTIzRnRmRzM3U1d5NElwejJndHVtRllUak9NZm1odVBNeWlvN3pQWWlaMFN5em5UOVZaYW03dFlxdWRDYWlQZ1UwQ0ZWU19Gd1dzUnRqa2syZkVlVE1EaVRwWXh1NS1sQ3ptNU1VRnU5Y1RMYWhGenlLQmZ5ZEtEY1BPT0ZRU2ZnNDlvbm9ES2Q5ekp2T0NYdUMxWjFibE9CM1RvcExibUJ5TkQyQlFmVzZIcWhMTXNuQ3BnNEpRTndaTU5zdkZoU1BnOXZ2c3NESTVEc0hkSnNEdk9KQ0pBZGp2R2dMZEdTbUdJVWlCZ1J4TEtzSEJnYnpLS29za3dyeDhrZHpLYlVNd0ZiUW5sUG1wMWJua3ZJclpEM0sxVVlB?oc=5",
+   "source": "전자신문",
+   "published": 1796494151.0,
+   "summary": "맘스터치, '주술회전' 협업 세트 출시…한정판 굿즈 3종 선봬 전자신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맘스터치"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "7c8474": {
+   "id": "7c8474",
+   "title": "에스쁘아, 올리브영 어워즈 한정 기획 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rcFliLU9OX2poV1JIcF9VVUlTR09PSDdQcnlsb2NxclVJaUlqNk4wRkhBWmJXcWJyNm5TWDlTVkZadWJPQXd3RXRQMmowVkFCVFF3OEU3QUctVnlNRjQ2ZVdGT2FhX000bFlR?oc=5",
+   "source": "주간신문씨엠엔",
+   "published": 1796468999.0,
+   "summary": "에스쁘아, 올리브영 어워즈 한정 기획 출시 주간신문씨엠엔",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "c0c5c2": {
+   "id": "c0c5c2",
+   "title": "식품·외식업계 겨울 한정판 출시…주류·치킨 신메뉴",
+   "link": "https://news.jkn.co.kr/post/1145828",
+   "source": "재경일보",
+   "published": 1796396760.0,
+   "summary": "식품·외식업계가 겨울을 맞아 일품진로 에디션, 파리바게뜨 딸기 케이크, 오뚜기 한정 패키지 등 다양한 시즌 상품을 선보였다. 또한 BBQ 쏘이뿜 치킨과 버거킹 최자의 해장 와퍼를 비롯해 카페, 건강기능식품, DIY 키트 등 각 브랜드의 개성을 담은 신메뉴와 협업 제품이 잇따라 출시됐다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "파리바게뜨",
+    "버거킹",
+    "BBQ"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "b54bd2": {
+   "id": "b54bd2",
+   "title": "설빙 ‘생딸기설빙’ 출시 7일 만에 20만 개 판매…전년 대비 2.1배 급증",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ME1aa1VtQVFoaGFRTDQ0bXlqWDFIbmNxTV9oTXdFeVVYdVVIZU5jb1BnVUhIcUZFT1B6YklzSWRoWlo3SndqMzdzekQycXJCbUxZek5UYmNxSFRQMDdXVkpSWUtKSEhOUTJ6dg?oc=5",
+   "source": "나눔경제뉴스",
+   "published": 1796510098.0,
+   "summary": "설빙 ‘생딸기설빙’ 출시 7일 만에 20만 개 판매…전년 대비 2.1배 급증 나눔경제뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "설빙"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "34979a": {
+   "id": "34979a",
+   "title": "BBQ ‘쏘이뿜’·하이트진로 ‘일품진로 겨울 에디션’ 외[나왔다 신상]",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nalRLa0NZSTQyYVU3QTlFYTRuTW15Sko4UmRZOTZhczlBd2FoWi1DV1ZjMmpEVDNucDBOdk5NNmdzOWQtRENNbkxod1RIV3M2dTdKVg?oc=5",
+   "source": "이투데이",
+   "published": 1796500800.0,
+   "summary": "BBQ ‘쏘이뿜’·하이트진로 ‘일품진로 겨울 에디션’ 외[나왔다 신상] 이투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "8b3312": {
+   "id": "8b3312",
+   "title": "도미노피자, 소방의 날 맞아 소방관·가족에 포장 50% 할인",
+   "link": "https://news.google.com/rss/articles/CBMihwZBVV95cUxPWF9aNkJQeUl2TWQ0N29vUGZFUFl5Q0t2Tzh4S05NamU4WFpPVXVHQV9SLW1kcThlZGNOcnVISU0xQmw5WlVXZ1M3dkhuQm9iaDVLbUdnXzdMMExuUzBYVzh3TkVkM1hLcHlLdW5rUVM4dVRPM01VdnF1a0VseVRucWxCMk5LUllWeUl1MXJGOVNHTVJvU0dlWHBBOWpia1lSallOM3pBbEdjWEh0VWI1SGxYbnhVdzIwOHVXWU4yaTBGdFF3WXdnX09VLWxmVjAtSlNVekpiS1M0MEFJNUVFS0JmOFFYaVQ3YUh2ZlM1ZDBVWkRDdGVxME1VbFpxQjdkLUNtcnJGbXJybWRxd0Q0cjQ0TW9xeTdPcVpfWC1BLUk0a0RRSEh5aWoyOHp2UW9nM0pyZm5IQ1BQdGx0WlZXdW04bFVOWWhPRi0ySWt2eGlEMXhUYVh6MXFXTWFuNk44OGg5MHJfSXFzTW56NGNfbTJVYVhYT1pMVDJEbU55SGtSLTRnZEVKczR0Q0JPbkliazlFVWJyVVo2aTllMEZTZmxYSldtU0tfOTU1dUM2X2RybjFWR3c3eFZZUUNsLWJUeDNzTnFyTDJfYzlqVTZaWE9XQWJURkNvMHZnSWN0QXZMM0M3YXJJVFJkSzRiamwwazRYSTYxWUJPbk1VNkYxUUxWbG9Kb1NfMEhUOGlaenZ3bjc1bllGR0JISXljRVAzTHczU0lfaml6aHcwcmlxRml1al9wQmNfQkRLVkEyM0wyNUdNeVhvM0lpSWlQUmJzVVpwbkszRG8tMWlHS3dfdl9HR2tkOW02T1FsQVUzMDlqWmI5N25EVUEzcFNlMjZfMXZCMjNZbUtrWUxFdHF6RktmNVk0OC11QnZBaVdxQWJwTmNYLVowcjVxTzVfWng4UkhzRHB3bElJUVV4NWRsT2k0ZDd1a1F5eUNHMUlqVm90c2pRRHFpOUppTXVwVXVBVXJNZ0VfUWJ6SzRhQ1dvVFVLYTNESDNYV2VXV2tibzhrdDB6UXNr?oc=5",
+   "source": "전자신문",
+   "published": 1796489337.0,
+   "summary": "도미노피자, 소방의 날 맞아 소방관·가족에 포장 50% 할인 전자신문",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "863098": {
+   "id": "863098",
+   "title": "K뷰티 수출 훈풍에도 중동발 냉기…물류 악재 뚫고 중동으로 향하는 이유",
+   "link": "https://www.news1.kr/industry/general-industry/6376302",
+   "source": "뉴스1",
+   "published": 1796460000.0,
+   "summary": "전쟁 장기화에 화장품 발주 축소·유통 계약 지연 달바, 중동 세포라 입점 추진…구다이도 현지화 속도 K뷰티 수출 호황에도 중동 시장의 성장세는 제약받고 있다. 중동 정세 불안이 장기화하면서 물류비 부담이 커지고 해외 바이어들이 화장품 발주량을 줄이거나 현지 유통 ...",
+   "origin": "bing",
+   "category": "beauty",
+   "brands": [
+    "달바"
+   ],
+   "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "e06b58": {
+   "id": "e06b58",
+   "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연말 굿즈 경쟁 치열",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00VHpuelhVNUFMcTdsc2pqeExiYVB1bDBxcEtaLUdrSS1RdnFKU3R4ZmYwY2E0Q0RSbEFoWHFLYzdId3p0THFpeXpMcUpGaG1KbTMzeGc3Z3BpWlg2ZERLcE9qZUhDSzRBbVRlT2J5TQ?oc=5",
+   "source": "비즈니스포스트",
+   "published": 1796504400.0,
+   "summary": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연말 굿즈 경쟁 치열 비즈니스포스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "스타벅스",
+    "폴바셋"
+   ],
+   "found_at": 1796513886.5462792,
    "status": "proposed"
   }
  },
