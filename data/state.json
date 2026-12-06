@@ -135,7 +135,17 @@
   "5c3bd63879af": 1796513886.5462792,
   "ce536bf2adc5": 1796513886.5462792,
   "70cc02ae0e36": 1796513886.5462792,
-  "3c7af0904811": 1796513886.5462792
+  "3c7af0904811": 1796513886.5462792,
+  "4e2fcd0d022f": 1796600222.1597273,
+  "0dfe79e3c174": 1796600222.1597273,
+  "962d746553ee": 1796600222.1597273,
+  "dabfc1a88c5e": 1796600222.1597273,
+  "0af65c16e762": 1796600222.1597273,
+  "0da3c0b8d471": 1796600222.1597273,
+  "23194e22f9a7": 1796600222.1597273,
+  "53a76e4a4414": 1796600222.1597273,
+  "c17e6d278f11": 1796600222.1597273,
+  "a32e03b17728": 1796600222.1597273
  },
  "candidates": {
   "9a52a0": {
@@ -1534,6 +1544,126 @@
     "폴바셋"
    ],
    "found_at": 1796513886.5462792,
+   "status": "proposed"
+  },
+  "5fc735": {
+   "id": "5fc735",
+   "title": "스누피 귀 모양 방한모자부터 도넛까지…던킨, 연말 한정 상품 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtMVNDbUptbDZHd3VKLUhib1R1QWRMRmVSNzBFeUFicjdlSzlnaEFYMUdmbmZKdGpGaVFjT081ZGJ6Y1BKZjRIeG1vZTFIRVNOd05HdmdhY21CNUJKZ2ZaLWljeWNENnVFa2h6ZTdPQjE?oc=5",
+   "source": "신아일보",
+   "published": 1796541000.0,
+   "summary": "스누피 귀 모양 방한모자부터 도넛까지…던킨, 연말 한정 상품 출시 신아일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "던킨"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "9bcc94": {
+   "id": "9bcc94",
+   "title": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15R2x5dXVncndrTFBhNEFHNVcycWhZNjZhOG4zWHNwMU5XUWpmRmhRMDZxUkZENWhPX3l2aGR4Zlp5S29hV1JWYmQtOG80X3pkLVR6M18ta2N3emFFWFNLTFFPWlI?oc=5",
+   "source": "디지털데일리",
+   "published": 1796534864.0,
+   "summary": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시 디지털데일리",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "6d888a": {
+   "id": "6d888a",
+   "title": "이디야커피, 스틱형 전통차 '쌍화차'·'율무차' 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tUTc1RnhDSmY3N01sM2dWV05tSWgwUDJUY1RzcGdpQ2xiMkN5SVU5UGxYWm1XWnptelFpVDA3WE1GWUVtSTJHaGx3Z1RMTzZKaVNhZ1RiN0h1VVZ4T1hBclNwN3lqUQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1796599779.0,
+   "summary": "이디야커피, 스틱형 전통차 '쌍화차'·'율무차' 출시 싱글리스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "b350bc": {
+   "id": "b350bc",
+   "title": "11번가, ‘뚜레쥬르 홀리데이 케이크’ 10종 단독 할인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RdlAtak5lLVpLTXhlZFM4ZUFvRzZiandveDdEN1FFUjlxcnpISzhNcHVTN2lWMXFQV0lTVEgzVHp5QVgyMm5XZVkweHJybHdFUm1wV0RHcWZFRHZiYmthc3A1OFBKQQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1796599329.0,
+   "summary": "11번가, ‘뚜레쥬르 홀리데이 케이크’ 10종 단독 할인 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "뚜레쥬르"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "777931": {
+   "id": "777931",
+   "title": "[상주 소식] 10만원 이상 고향사랑기부땐 롯데리아 쿠폰 증정",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mcHNzN0xON3QzM2NCYXotaHVXRjRhTXEyNjVMV3FJS3BKNF9ITU9PR040c3ZEcnJTc19kSm9qUXlVRFNJYU1aSUI2TFlIR3lIQTZ1cUdJRFNxRDEydXc?oc=5",
+   "source": "www.sidae.com",
+   "published": 1796598249.0,
+   "summary": "[상주 소식] 10만원 이상 고향사랑기부땐 롯데리아 쿠폰 증정 www.sidae.com",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "477b21": {
+   "id": "477b21",
+   "title": "롯데온, 앱 전용 '퍼스트앱더블데이' 행사…리스테린·오아·에스트라 할인",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRMF9nMm93VkV2dFJZMk1DbEdDVzA4M1Vac0hiREY3WTZCVXlQU2FONzM1ck8wRjF6RmF4Qk1UdGhGbUZ4bjNsNjliaU85SlhpbHVuc2l0MDdndXhVT3hN?oc=5",
+   "source": "뉴스1",
+   "published": 1796590800.0,
+   "summary": "롯데온, 앱 전용 '퍼스트앱더블데이' 행사…리스테린·오아·에스트라 할인 뉴스1",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "에스트라"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "a1a7e2": {
+   "id": "a1a7e2",
+   "title": "투썸 초코케이크 종류별 특징과 연말 사전예약 할인 혜택 정리",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1N4cmg4SEV1Y2JuTWM3a2lKY0ZRSWl6bjhkSUtyS0lmYWMyNmExb2pOdmdHRHRkUzhQeFJ3RmEtUVBKdUUyYXJOSy03bXZSQzl0THgyM2I2TnVDdkNURndqYUFiaGVLWldfd1dfSUhNYktCQzRQSXJURVEybzBqR3VkZVp1R1JMcGZWVUdYUEZ6SkVXYW0zc0I0NzBTMU0?oc=5",
+   "source": "블로그차트",
+   "published": 1796559529.0,
+   "summary": "투썸 초코케이크 종류별 특징과 연말 사전예약 할인 혜택 정리 블로그차트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "투썸플레이스"
+   ],
+   "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "60a803": {
+   "id": "60a803",
+   "title": "스타벅스, '차이 티 라떼' 2년 만에 재출시…2주 만에 20만 잔",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYURnaU9PdFhEa3UtQW1fc3R3ZzE4eWd1RXJNcFhPbTdTMHBvUnd4MHlQSzgwRXN0RW80Q25pc2NhOUY0VHpscHFzeDhhT1phRmcwMDUzVm53d3RfZXJaaXBEZVVad2VlMmfSAW9BVV95cUxOeFhzSHNqOFdVa3VMZ2dMZjVyVHZ1OTBjc0hwRFF1S1dEYmVtLVRDUzAxLTZJS2tXSVp3V1NxNmF5dTlDbEs1X1pBNzVnRnd5TzJQbHQxZXZId1pLMmRYN3pyMjVXTElvdC1VbXFGSVk?oc=5",
+   "source": "머니투데이",
+   "published": 1796544286.0,
+   "summary": "스타벅스, '차이 티 라떼' 2년 만에 재출시…2주 만에 20만 잔 머니투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1796600222.1597273,
    "status": "proposed"
   }
  },
