@@ -145,7 +145,16 @@
   "23194e22f9a7": 1796600222.1597273,
   "53a76e4a4414": 1796600222.1597273,
   "c17e6d278f11": 1796600222.1597273,
-  "a32e03b17728": 1796600222.1597273
+  "a32e03b17728": 1796600222.1597273,
+  "fb6b5b7c0259": 1796687508.788148,
+  "ad0a0231e629": 1796687508.788148,
+  "79bebe555f87": 1796687508.788148,
+  "785955068c3a": 1796687508.788148,
+  "965ba65b70af": 1796687508.788148,
+  "5c9fc5287cdb": 1796687508.788148,
+  "33889ecd5763": 1796687508.788148,
+  "090da5c9ee4e": 1796687508.788148,
+  "23c1c341714a": 1796687508.788148
  },
  "candidates": {
   "9a52a0": {
@@ -1664,6 +1673,127 @@
     "스타벅스"
    ],
    "found_at": 1796600222.1597273,
+   "status": "proposed"
+  },
+  "a4f784": {
+   "id": "a4f784",
+   "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+   "link": "https://www.msn.com/ko-kr/news/other/%EC%98%A4%ED%94%88ai-%EC%84%B1%EC%88%98%EB%8F%99%EC%97%90-%EC%B1%97gpt-%ED%8C%9D%EC%97%85-%EB%8B%B7%EC%83%9D%EB%B3%B8%EB%B6%80-%EC%97%B0%EB%8B%A4-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%87%BC%ED%95%91-%EC%B2%B4%ED%97%98-%EA%B7%B9%EB%8C%80%ED%99%94/ar-AA2iZHze",
+   "source": "매일경제 on MSN",
+   "published": 1796609160.0,
+   "summary": "17~20일 성수동 쏀느서 팝업 새해 ‘갓생’ 계획 AI와 설계 올리브영·무신사 등 8개사 협력 대화로 상품 찾아 장바구니까지 플러스 이용자로 넓힌 ‘닷츠’ 크리에이터 6명 활용법 공개도 오픈AI(OpenAI)가 서울 성수동 쎈느에서 국내 첫 챗GPT(ChatGPT) 팝업스토어 ‘닷생본부’를 연다. 오픈AI가 서울 성수동에 챗GPT 팝업스토어를 열고 인공지 ...",
+   "origin": "bing",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "278b91": {
+   "id": "278b91",
+   "title": "빽다방, 겨울철 간식 재해석한 디저트 신메뉴 2종 출시",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6QVFab2VvbFNlWTNGWTJ3MlB2LWxGV3hvMWpidWNFSmZhQl85QXBRc0xFdU52cDRxMWFVbDlIVHVlYUdOa3R4Um8xdUNGQVpBN3EzOGNNV2lqUWNsLTRpQTRieE14aXQ5eWJNNHRHaUh5dHZIc0FIQnFFemo?oc=5",
+   "source": "비욘드포스트",
+   "published": 1796684565.0,
+   "summary": "빽다방, 겨울철 간식 재해석한 디저트 신메뉴 2종 출시 비욘드포스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "빽다방"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "fbed8d": {
+   "id": "fbed8d",
+   "title": "[오늘의 신상품] 오뚜기, '스낵면 누룽지' 출시 外 이디야커피·해태제과·아모레퍼시픽",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaSjVUSmJmSnRaNGRWbFR4SU1CM2lBT2s3R3NMU0p2TUYyQXNvQUpycnV1c2l5VjBycXFRRkd0NFBaem5VVmFZTFA3NVkyZFVlWlhuQmxGSE4zSE1IWnR2cmdMdlJwd0Fac3VIS9IBcEFVX3lxTE91SmpGd3VsclVmR0pqOXprZkx1LUxFZTk1VTZRRzdVbV9SOXdkY2tER2F4VlJxSXpBSnYybVpxUHVtTHp1XzFzbmxFd3VQTnhfRHlRNTN2V3cyRWtkUU9yUWtpQ0d5b25aRWJmZ1MxSTU?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1796635500.0,
+   "summary": "[오늘의 신상품] 오뚜기, '스낵면 누룽지' 출시 外 이디야커피·해태제과·아모레퍼시픽 글로벌경제신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "6c21bd": {
+   "id": "6c21bd",
+   "title": "다이닝브랜즈그룹 ‘2026 대한민국 인적자원개발대상’ 수상·‘2026 bhc 치킨 챌린지’ 성료·연말 한정 점심 메뉴 2종 출시·전 매장 새단장",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kVEpuMl9TbUIyZ0JBMFpIUjM1WDg3cVNZWU1WRUdGU1h5ZjJ6RjMwSmdPcnh2UldOSjdHVVZLYVFTSDhZS3NyVXYxb0g5a1VXTFF4dElsNzRObEliYXp5aGpST0pEZms?oc=5",
+   "source": "여성소비자신문",
+   "published": 1796627164.0,
+   "summary": "다이닝브랜즈그룹 ‘2026 대한민국 인적자원개발대상’ 수상·‘2026 bhc 치킨 챌린지’ 성료·연말 한정 점심 메뉴 2종 출시·전 매장 새단장 여성소비자신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "3f8b14": {
+   "id": "3f8b14",
+   "title": "성수동 상륙한 오픈AI, 챗GPT 팝업 '닷생본부' 연다…올리브영·무신사·컬리까지 손잡았다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FNjJjUzhCSndrUnEzUk5qZllodE1WMjBXYjNCLWF3R1ZqcGdCZnNJV0NNSV9LZS1PSzNZMnlNQ2dCSVhFOThRUjlzY2RPM1pMNHV6SWl0UVFTRlQ0QTFLQXM0cmFuQ2gzSGxzeU530gFyQVVfeXFMTTNVUi0zbk1wZGY3d2NUTEd5RU1VS0tsYVZVS3hIcFJxX2ZBREZ2YlhuZUx2dGxfNEdmbEFSUzgyNFhmOGhYaTJ6YmFDaTRGTWFXdktHV1JyZ180WHEtODNDb3VqSlF2WVBDU3ljcjlHTzN3?oc=5",
+   "source": "AI포스트",
+   "published": 1796614526.0,
+   "summary": "성수동 상륙한 오픈AI, 챗GPT 팝업 '닷생본부' 연다…올리브영·무신사·컬리까지 손잡았다 AI포스트",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "e42d31": {
+   "id": "e42d31",
+   "title": "상주시, 고향사랑기부자에 롯데리아 1+1 쿠폰 증정",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03SlpNNVdNckVpZU04ZGs0aTlCbC04TGl5OEgycm55ZGpMbWl5QXRuQzJRZy1PVWV3ZzhrTWVrNzBxTE1MYkJFVFJNT1loNTE0YWxFZVZfS3RaX3VmWEhIbUtFc1ZqejZES01fUU5KdGxpZw?oc=5",
+   "source": "웹이코노미",
+   "published": 1796607336.0,
+   "summary": "상주시, 고향사랑기부자에 롯데리아 1+1 쿠폰 증정 웹이코노미",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "ce6ecf": {
+   "id": "ce6ecf",
+   "title": "이디야커피, 동절기 한정 스틱형 MD ‘쌍화차·율무차’ 2종 출시",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RTWNsakMtY0thVWcyUGRPQ2tVWHZLZlJlZXVrRldPSG1iUTN5NmlSSmtKRkhGRmRTa05kajh6SjZfRDhxZ0djVnAyQks2X2FLbG5uWlFiaVhvdEp2d1J0cTZLRDIwczJtWkRsLVJ5VdIBckFVX3lxTE1Nd3FqVGhSQlc3SmdMZ1FmbWF1QTNlUXVJdHQyYnQ0STZnSHRhMzBLVlhUSXpJM3NSaTFwTm9yM2M0TTJ3SkVOOUo0YWZUa3VIZ0ExLUFGdmtVUlNaTGNnb1lFTnlYMTY2azYxY3RFbWwwUQ?oc=5",
+   "source": "팝콘뉴스",
+   "published": 1796601575.0,
+   "summary": "이디야커피, 동절기 한정 스틱형 MD ‘쌍화차·율무차’ 2종 출시 팝콘뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "1c8a07": {
+   "id": "1c8a07",
+   "title": "[유통 소식] 파리바게뜨 '베리밤' 6종 확대 출시 外...BBQ, 삼립 등 연말 신제품",
+   "link": "https://www.dailypop.kr/news/articleView.html?idxno=105443",
+   "source": "데일리팝",
+   "published": 1796612160.0,
+   "summary": "파리바게뜨가 지난해 크리스마스 이브 하루에만 5만개 이상 팔린 ‘베리밤 케이크’를 올겨울에도 선보이며 라인업을 6종으로 확대했다. 이와 함께 삼립이 프리미엄 베이커리 미각제빵소 신제품 6종을 출시하고, BBQ가 간장치킨 신메뉴 ‘쏘이뿜’을 선보이며 연말 유통 및 식음료 시장 공략에 나섰다.베리밤 케이크는 파리바게뜨가 지난해 홀리데이 시즌에 선보인 시그니처 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "파리바게뜨",
+    "BBQ"
+   ],
+   "found_at": 1796687508.788148,
    "status": "proposed"
   }
  },
