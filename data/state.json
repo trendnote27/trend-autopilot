@@ -154,7 +154,21 @@
   "5c9fc5287cdb": 1796687508.788148,
   "33889ecd5763": 1796687508.788148,
   "090da5c9ee4e": 1796687508.788148,
-  "23c1c341714a": 1796687508.788148
+  "23c1c341714a": 1796687508.788148,
+  "401291945c43": 1796773957.198407,
+  "a661c0b5c2fa": 1796773957.198407,
+  "4202519839be": 1796773957.198407,
+  "f8550ac3410d": 1796773957.198407,
+  "821da5ac6dc1": 1796773957.198407,
+  "4249b18be1ac": 1796773957.198407,
+  "f3a54ae011f4": 1796773957.198407,
+  "af89758e58aa": 1796773957.198407,
+  "cd3d76fb71b2": 1796773957.198407,
+  "f237df47734d": 1796773957.198407,
+  "087120e5f036": 1796773957.198407,
+  "d64a4f32d2c0": 1796773957.198407,
+  "a563632c9f8b": 1796773957.198407,
+  "2ebd49a52d06": 1796773957.198407
  },
  "candidates": {
   "9a52a0": {
@@ -1794,6 +1808,128 @@
     "BBQ"
    ],
    "found_at": 1796687508.788148,
+   "status": "proposed"
+  },
+  "97d7f7": {
+   "id": "97d7f7",
+   "title": "[오늘의 신상품] 삼양식품, 美 슈퍼 크로거 협업한 '불닭 히트롤' 한정 출시 外 하림·동서식품·파리바게뜨·대상·풀무원·KFC·맘스터치",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yZDlMOWNRakhucGMta293MktQWTlUY2VNT1EyT1c1b1k5a3BWOV9UblExNkk2Nm5sdjE4ekFOeEVvTE83NkhMRDJabmFIT0RWdzFVX0lHSVItbGNWZTd2UGh3RW9xN2RCREo0YtIBcEFVX3lxTE1QN1k4X05HMXQ0SnBjbThNY3ljamRPS3B0VUtISnByX3FxS3dhR3IwdnVzYjhuMTE5SldDOC02S3hZSGF4MVlsZlN0dmVmMnRFMXV0dEctajhaNzN2UUs4MWh3dXNCNEdiaFcxRFk0OEs?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1796716960.0,
+   "summary": "[오늘의 신상품] 삼양식품, 美 슈퍼 크로거 협업한 '불닭 히트롤' 한정 출시 外 하림·동서식품·파리바게뜨·대상·풀무원·KFC·맘스터치 글로벌경제신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨",
+    "맘스터치",
+    "KFC"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "78bc0a": {
+   "id": "78bc0a",
+   "title": "도미노피자, 겨울 신메뉴 ‘라구 스테이크 피자’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XUUlRTWxfMklUdFk5OXhGTHlHc0lmZUdZOHRFcFFybnZQMXBhSGJXbHNZTmxlbTBWbW5Xek9PME5JLWp2cUZOY1JFZ0Vzb3lERnZRdktOVUtaNGJkOHFPRHU2RzY5My1Ybmc?oc=5",
+   "source": "충청매일",
+   "published": 1796723700.0,
+   "summary": "도미노피자, 겨울 신메뉴 ‘라구 스테이크 피자’ 출시 충청매일",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "794483": {
+   "id": "794483",
+   "title": "질레트랩스 딥클렌징바, 올리브영 어워즈 2년 연속 1위…한정 기획팩 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5udDFKOTZ1ekhiLWhYLW5iX3VzRkMtbHRTWnZxODVVNzdER1Y2LXpqQWFNN2dwcF80ZGRnVVJ2STlhZ2dmbE80SHFROTl1ZE9PUDVOUzkzakRYMFd2STN4d183U1hsQS0zSjE5eA?oc=5",
+   "source": "뉴스탭",
+   "published": 1796706425.0,
+   "summary": "질레트랩스 딥클렌징바, 올리브영 어워즈 2년 연속 1위…한정 기획팩 출시 뉴스탭",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "f2608f": {
+   "id": "f2608f",
+   "title": "'할인은 기본, 한정판 픽업까지'...뚜레쥬르, 홀리데이 케이크 사전예약 혜택 강화",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41amx5T2JrUjBuTzg0Q1JnWFhtdmVJWkNfeHpfWllrYTlfbDFYdmhINEdZTXc4UnFyQThyXzNacWJOZzhKNWpGd2tzRDBKamJpRXNuV1g0dEZRSWh5RXFrT191emI4NnFoUXfSAWpBVV95cUxONWpseU9ia1Iwbk84NENSZ1hYbXZlSVpDX3h6X1pZa2E5X2wxWHZoSDRHWU13OFJxckE4cl8zWnFiTmc4SjVqRndrc0QwSmpiaUVzbldYNHRGUUloeUVxa09fdXpiODZxaFF3?oc=5",
+   "source": "테크M",
+   "published": 1796704994.0,
+   "summary": "'할인은 기본, 한정판 픽업까지'...뚜레쥬르, 홀리데이 케이크 사전예약 혜택 강화 테크M",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "뚜레쥬르"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "223189": {
+   "id": "223189",
+   "title": "KFC, 매운맛 강화한 ‘핫윙버켓’ 시즌 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uYld0OWg0Wjl1X1BOcXJneU83TDF0MkJYbl9uOTNPalpFa3FrNXhRaDVEdnpLSWZEOEpDLURBb3YzZ2Y4aHQ5SlNPSVAtSHhmRWZqOG9vYUJTRG5FNHI2VzNGandOdF9nWWt4ei1KWVlIX3RJcmdkZFhzbmM?oc=5",
+   "source": "비욘드포스트",
+   "published": 1796689191.0,
+   "summary": "KFC, 매운맛 강화한 ‘핫윙버켓’ 시즌 한정 출시 비욘드포스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "138efc": {
+   "id": "138efc",
+   "title": "투썸플레이스, 12월 ‘SKT T day Week’ 제휴 프로모션 진행… 1만 원 이상 구매 시 35% 할인",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XZUZHb09DZnQ4c0JQVWtEeTZBUEc2OGoxcmJhWGdvTkpzOE40M29UZEFyX3lLT09xNUYtWTJoMjk3Q0NuMWdJTTZ0V3p5bTZuS0xTWUVvYjJFSzdJRnRpbDU5dXJfYjhJNHZ3?oc=5",
+   "source": "미디어데일",
+   "published": 1796772021.0,
+   "summary": "투썸플레이스, 12월 ‘SKT T day Week’ 제휴 프로모션 진행… 1만 원 이상 구매 시 35% 할인 미디어데일",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "투썸플레이스"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "d24d0d": {
+   "id": "d24d0d",
+   "title": "파리바게뜨, '생크림샤르르' 출시 기념 마크리 협업 포토카드 프로모션",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RMkZEQVgzdERRUmRIaHNBbGp2c29lNUhGeld6YkJGYkYySmJHSDRfdTlJWVA5bVM3QjhmYkF1QldUUm8tTm1qWDlnbmhlRm55Rkh3bE12aENuRE02NFhNRkZSU3J2YjNhQ2VVVUIwaUVyVEnSAXdBVV95cUxQNkhET3paeUtqZmIydzlZNXlESlJjbEJWTWZtaWxzWlFPNmJXSzd0OVpQbENfMGdLb3p1NUtURXhUQnJWdkphNWVPS3hocWJ5Sy1IdlBiYW1KeTlxbWdDZ0JIaFBNNTNoS0dFQUFhdklHcWlQS2RHcw?oc=5",
+   "source": "핀포인트뉴스",
+   "published": 1796771919.0,
+   "summary": "파리바게뜨, '생크림샤르르' 출시 기념 마크리 협업 포토카드 프로모션 핀포인트뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "449431": {
+   "id": "449431",
+   "title": "빽다방, 미니언즈 초코바나나 메뉴 3종 출시…굿즈 4종도 선보여",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xWkhnVHRlalBQb2VXZVVFeHpnQ2g3YjZCSDBjaFNlUGFOSF95NFV6dXFacV9ackthUmNFOVRkcFJiWnF6ei1uaEUwWjhYWWt1bXBNbk9hR0UxVU1PdXBQZ0hTaEJNSGE2RTNDeUMyeWE?oc=5",
+   "source": "신아일보",
+   "published": 1796771400.0,
+   "summary": "빽다방, 미니언즈 초코바나나 메뉴 3종 출시…굿즈 4종도 선보여 신아일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "빽다방"
+   ],
+   "found_at": 1796773957.198407,
    "status": "proposed"
   }
  },
