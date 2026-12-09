@@ -168,7 +168,15 @@
   "087120e5f036": 1796773957.198407,
   "d64a4f32d2c0": 1796773957.198407,
   "a563632c9f8b": 1796773957.198407,
-  "2ebd49a52d06": 1796773957.198407
+  "2ebd49a52d06": 1796773957.198407,
+  "2c4d8ad19e18": 1796860492.6155996,
+  "41e996719def": 1796860492.6155996,
+  "8b75e46632eb": 1796860492.6155996,
+  "b2823cd3bf6f": 1796860492.6155996,
+  "8e5ad320808b": 1796860492.6155996,
+  "e7991cff8762": 1796860492.6155996,
+  "cd97f19d5436": 1796860492.6155996,
+  "27bdfaf1d3b7": 1796860492.6155996
  },
  "candidates": {
   "9a52a0": {
@@ -1930,6 +1938,126 @@
     "빽다방"
    ],
    "found_at": 1796773957.198407,
+   "status": "proposed"
+  },
+  "d5e2dd": {
+   "id": "d5e2dd",
+   "title": "메가MGC커피, '호떡모찌 베이글' 등 겨울 신메뉴 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LSlhDWm1qVVl4a3VHN2lkRDJxQzFFRU4xemJwY0h6bFhEVEtrX3lrZHp3bFRvd2VIZXh4d2w5RHU4Qm5nSVVUVUVNUEVXTlJHSlFmY3NuMTNKa1RTVUp2M09NRno0QQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1796859812.0,
+   "summary": "메가MGC커피, '호떡모찌 베이글' 등 겨울 신메뉴 출시 싱글리스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "메가MGC커피"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "2db43a": {
+   "id": "2db43a",
+   "title": "스킨1004, 명동 매장 3주년 이벤트...할인 및 증정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYY21Xbml0WE9ic25fSHhJNnJUQVRXN3ZiVk9EUnlrbi01OEVHUnZtaTJiNkZySzBpb1lGYVNQaDRhUGZEaUZiZ1BHN1BiajFqQmRESmxIZzB6b2x1OGdvLTF5NG9KZw?oc=5",
+   "source": "싱글리스트",
+   "published": 1796859452.0,
+   "summary": "스킨1004, 명동 매장 3주년 이벤트...할인 및 증정 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스킨1004"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "1f9285": {
+   "id": "1f9285",
+   "title": "이디야커피, 겨울 한정 텀블러 3종 출시...콜드컵→보온병",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5V1JpNzJjTGd5Vlpwdl9aZHNLLVdaVkthci00YkFaNTNwSWtFOXYwSnpWekthMW82YnhFVTU3cTZtUXlvbHBJWlZSREVpc3pNY19mNlFKY0lPWndCQk1VNmJFX0Z4dw?oc=5",
+   "source": "싱글리스트",
+   "published": 1796858994.0,
+   "summary": "이디야커피, 겨울 한정 텀블러 3종 출시...콜드컵→보온병 싱글리스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "db67ec": {
+   "id": "db67ec",
+   "title": "도미노피자, '신제품·협업·할인' 업계 1위 굳힌다…'라구 스테이크' 출시",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WY3UyWmgwOUd2d0ViUUlnNGRRRURzUlEwS2pNMGNqaERQeE5Fa1NhdlBpaDZHckdXVDU0aTJBV2dkaXJYeEZvVUhWYVY3V2ZXaUxfS3R3VTMwb09HS1RsZGtYMHpKN0lZeHUteDJFNNIBc0FVX3lxTE52NVJWTzRtOWZVZ2JyQUc1eXpna3VjMHRnQVpQcW5LOTZhMTNkMlBPZnBmWGRfQS1qeGRPbmlTRUxpTTVqeVFsQnZ5bWxmT1BMQ0NrbFZGZTA0SVZ5UGdGcXU3a0RTaFhGOVNRQ1RkRWJIVmc?oc=5",
+   "source": "뉴스웍스",
+   "published": 1796805794.0,
+   "summary": "도미노피자, '신제품·협업·할인' 업계 1위 굳힌다…'라구 스테이크' 출시 뉴스웍스",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "34acb7": {
+   "id": "34acb7",
+   "title": "토마토·화이트 두 가지 라구에 스테이크까지... 도미노피자, 겨울 신메뉴 '라구 스테이크 피자' 출시",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FaGRYM3dGZHNGSlZYTnRvang4MG1HOWNXeFRHSlVZZHZKRzhIblgxVzc4S3E3eFhsVHBVNjBOeXE0MjFVMkgtRXZuYjZuQQ?oc=5",
+   "source": "인사이트",
+   "published": 1796801768.0,
+   "summary": "토마토·화이트 두 가지 라구에 스테이크까지... 도미노피자, 겨울 신메뉴 '라구 스테이크 피자' 출시 인사이트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "e666f6": {
+   "id": "e666f6",
+   "title": "[포토] 올겨울은 스테이크 피자라구!…도미노피자 신메뉴 출시",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fckV6RzlJR1g3UU94UHlwVTRTcnR6SjNJc2pJVGhxaXJsWmEtM1pPZGdBLXBhZWU2TUplbzZIZVpEdXZ6bUZiUkhqT2FkdGdMbzdPS0Y2TXVhbTRyT3ZTeERkRkpHcVlJNXZieWZB?oc=5",
+   "source": "아시아투데이",
+   "published": 1796792692.0,
+   "summary": "[포토] 올겨울은 스테이크 피자라구!…도미노피자 신메뉴 출시 아시아투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "c22529": {
+   "id": "c22529",
+   "title": "KFC, 신메뉴 '핫윙버켓' 출시… 가격·판매 일정은?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FYm93cEhlbTZDYVdySF9uWFgxbFJ2SWozX1ZMcGc5blZBNF9VTWRQNXhGbjJsdVhQZXA4VGIzZTAwUXR5aXZBMm4wUEhfcFZ6YmsyWi1mQS15SlFSWkw5dVZtaGZnbEVqMGc?oc=5",
+   "source": "금강일보",
+   "published": 1796791954.0,
+   "summary": "KFC, 신메뉴 '핫윙버켓' 출시… 가격·판매 일정은? 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1796860492.6155996,
+   "status": "proposed"
+  },
+  "0f6c6b": {
+   "id": "0f6c6b",
+   "title": "파리바게뜨, DIY 케이크 출시...마크리 미공개 포토카드 증정",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzSl9FNnRFQm15V0c3NWl3UkpyWUVFdnlMRDhXb0M0THYwVUJxX25yX2VmTEpPakcxdGJ6X2hZRFNvdFdFVGVaTE9FUUxCWHF6X2JxUUJyWm1mWGs3M0VpXzZhbm02WW5VaXNsX0VuVmVXd9IBckFVX3lxTFAzSl9FNnRFQm15V0c3NWl3UkpyWUVFdnlMRDhXb0M0THYwVUJxX25yX2VmTEpPakcxdGJ6X2hZRFNvdFdFVGVaTE9FUUxCWHF6X2JxUUJyWm1mWGs3M0VpXzZhbm02WW5VaXNsX0VuVmVXdw?oc=5",
+   "source": "팝콘뉴스",
+   "published": 1796777217.0,
+   "summary": "파리바게뜨, DIY 케이크 출시...마크리 미공개 포토카드 증정 팝콘뉴스",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1796860492.6155996,
    "status": "proposed"
   }
  },
