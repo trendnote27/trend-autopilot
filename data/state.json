@@ -206,7 +206,19 @@
   "7b5ebc2313bd": 1796947302.40967,
   "b8a42f9a85a0": 1796947302.40967,
   "036c21c3ffbb": 1796947302.40967,
-  "12264e9dd6c1": 1796947302.40967
+  "12264e9dd6c1": 1796947302.40967,
+  "f7fdb3f4c7e8": 1797033490.9009974,
+  "893ec85d2799": 1797033490.9009974,
+  "2489eee778d1": 1797033490.9009974,
+  "305d3dbdd520": 1797033490.9009974,
+  "8ed61561d956": 1797033490.9009974,
+  "e2c19b8e717e": 1797033490.9009974,
+  "8f531a524697": 1797033490.9009974,
+  "1a64af1222b1": 1797033490.9009974,
+  "fbade4845b67": 1797033490.9009974,
+  "80820b3a074e": 1797033490.9009974,
+  "63483b9fc9ea": 1797033490.9009974,
+  "9fae02760620": 1797033490.9009974
  },
  "candidates": {
   "9a52a0": {
@@ -2208,6 +2220,128 @@
     "처갓집양념치킨"
    ],
    "found_at": 1796947302.40967,
+   "status": "proposed"
+  },
+  "b78b3d": {
+   "id": "b78b3d",
+   "title": "제너시스BBQ 신메뉴 ‘쏘이뿜’, 출시 일주일 만에 15만 마리 돌파",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028878",
+   "source": "내외경제TV",
+   "published": 1796982120.0,
+   "summary": "11일 제너시스BBQ에 따르면 지난 4일 선보인 쏘이뿜은 10일까지 하루 평균 2만 마리 이상 팔렸다. 출시 첫 주말부터 주문이 몰리며 일부 가맹점에선 물량이 조기 소진됐다. 인기 요인은 익숙한 간장 맛에 자체 조리법을 더한 점이다. 마늘·양파를 볶아낸 향미유에 간장을 가열하는 ‘소이 로스팅’ 특제 소스를 튀긴 치킨에 붓으로 발라 달콤짭짤한 맛과 바삭한 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "08cbb4": {
+   "id": "08cbb4",
+   "title": "굽네, 파기름 소스와 쌀떡 더한 신메뉴 ‘파떡치’ 출시",
+   "link": "https://www.beyondpost.co.kr/view.php?ud=20261211093817744546a9e4dd7f_30",
+   "source": "beyondpost",
+   "published": 1796953140.0,
+   "summary": "[비욘드포스트 이순곤 기자] 오븐요리 프랜차이즈 굽네를 운영하는 지앤푸드가 파기름 소스를 활용한 오븐구이 치킨에 쌀떡을 더한 신제품 ‘파떡치’를 출시했다. 이번 신제품은 고춧가루와 마늘, 참깨 등을 볶아 만든 파기름 양념을 치킨에 입힌 뒤 오븐에서 한 번 더 구워내는 방식으로 조리한다. 100% 국내산 계육을 사용했으며, 대파 향을 살린 양념과 쌀떡을 조합 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "굽네치킨"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "69737b": {
+   "id": "69737b",
+   "title": "LG유플러스, 14~18일 ‘플러스 위크’…스타벅스 1+1·서울랜드 55% 할인",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03bTVCbTZ2ZUJnOUtwM2dJWDBrY0MxTW9RUTNxZldRRjJEcFdmNE16aVRsUjZYX3ZnTmRJOEZnRVQ1Zm1vWk12ckgtNUgzQ3lQNW9KenZNa3oxNDFIM3JOcE5LeFRUUUk?oc=5",
+   "source": "투데이e코노믹",
+   "published": 1796981746.0,
+   "summary": "LG유플러스, 14~18일 ‘플러스 위크’…스타벅스 1+1·서울랜드 55% 할인 투데이e코노믹",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "e86a6f": {
+   "id": "e86a6f",
+   "title": "한국맥도날드 치이카와 해피밀 출시…새벽 오픈런·품절 잇따라",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PQlczanFNcHRBNjliWS1VVTJNRzRtS01RZTBXSjhpOGZRcEQzSlZKbjJFS0NUb1FwcHF6aFF6OFNTNkFWczh0dnQ1NA?oc=5",
+   "source": "재경일보",
+   "published": 1796979104.0,
+   "summary": "한국맥도날드 치이카와 해피밀 출시…새벽 오픈런·품절 잇따라 재경일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "59b3d6": {
+   "id": "59b3d6",
+   "title": "도미노피자, 겨울 신메뉴 ‘라구 스테이크’ 출시…사이드 메뉴도 확대",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jODBhNlVkNXJRTUItX1gtVzRNZnp5SUUzUDBHLWhEWUMtSElFNEwtTHhLOHRCZmxkbVhScUtuWkRMYjZhTGZ4QzNubTUwMWptNUxvaDJlNktXQUdJUkVKRkJ5akpPV3NheTNvNXFsQQ?oc=5",
+   "source": "이코노미사이언스",
+   "published": 1796964155.0,
+   "summary": "도미노피자, 겨울 신메뉴 ‘라구 스테이크’ 출시…사이드 메뉴도 확대 이코노미사이언스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "3372c9": {
+   "id": "3372c9",
+   "title": "LGU+, 스타벅스 1+1·배민 치킨 할인 쿠폰 닷새간 푼다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yT1VEYTV4NWkwRDZuaHpYa0EtbFdUUDZPZU42Ylo2bmNpVElzVzZaVGlaV0pia3Z4a1NHakRYT01FTVY1bmZDWmtGS1hkYy15SVRaY1ZB?oc=5",
+   "source": "지디넷코리아",
+   "published": 1796952747.0,
+   "summary": "LGU+, 스타벅스 1+1·배민 치킨 할인 쿠폰 닷새간 푼다 지디넷코리아",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "3b0fb7": {
+   "id": "3b0fb7",
+   "title": "교촌치킨 텃밭 '간장치킨'...bhc·BBQ 신메뉴는 뭐가 다를까",
+   "link": "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/%EA%B5%90%EC%B4%8C%EC%B9%98%ED%82%A8-%ED%85%83%EB%B0%AD-%EA%B0%84%EC%9E%A5%EC%B9%98%ED%82%A8-bhc-bbq-%EC%8B%A0%EB%A9%94%EB%89%B4%EB%8A%94-%EB%AD%90%EA%B0%80-%EB%8B%A4%EB%A5%BC%EA%B9%8C/ar-AA2jmmgm",
+   "source": "월요신문 on MSN",
+   "published": 1796972400.0,
+   "summary": "치킨업계가 익숙한 맛에 다시 주목하고 있다. 식품업계에서 이색 식재료와 새로운 맛을 활용한 신메뉴가 꾸준히 출시되는 가운데 bhc와 BBQ는 올해 나란히 간장치킨 신제품을 선보였다. 11일 제너시스BBQ에 따르면 지난 4일 출시한 간장치킨 신메뉴 '쏘이뿜'의 누적 판매량이 일주일 만에 15만마리를 넘어섰다. 출시 후 첫 주말에는 일부 가맹점에서 준비한 물량 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "교촌치킨",
+    "BBQ",
+    "bhc"
+   ],
+   "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "141605": {
+   "id": "141605",
+   "title": "이디야커피, 겨울 시즌 텀블러 3종 출시…커스텀 디자인부터 보온병까지",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92d1FPTmdxZFBBWkZiR1FCenItQ2duSEh5Yl8xLS11d1FENjNPVlUyd09TQ21NQVZHb2pQb2lsbGtmZFV5WHpXa19OUmNXeUhtMVlGZFVNVHVnellUbHNhNVRNelIwZnMwQXJhTQ?oc=5",
+   "source": "나눔경제뉴스",
+   "published": 1797030226.0,
+   "summary": "이디야커피, 겨울 시즌 텀블러 3종 출시…커스텀 디자인부터 보온병까지 나눔경제뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797033490.9009974,
    "status": "proposed"
   }
  },
