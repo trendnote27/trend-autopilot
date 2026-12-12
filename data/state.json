@@ -218,7 +218,15 @@
   "fbade4845b67": 1797033490.9009974,
   "80820b3a074e": 1797033490.9009974,
   "63483b9fc9ea": 1797033490.9009974,
-  "9fae02760620": 1797033490.9009974
+  "9fae02760620": 1797033490.9009974,
+  "089c284a2aad": 1797119792.2228518,
+  "dc85e8b87a20": 1797119792.2228518,
+  "2990514f29e8": 1797119792.2228518,
+  "77bb822da816": 1797119792.2228518,
+  "ba618082aefb": 1797119792.2228518,
+  "7dec46034490": 1797119792.2228518,
+  "b0885e5f63fd": 1797119792.2228518,
+  "743221496002": 1797119792.2228518
  },
  "candidates": {
   "9a52a0": {
@@ -2342,6 +2350,127 @@
     "이디야커피"
    ],
    "found_at": 1797033490.9009974,
+   "status": "proposed"
+  },
+  "9d7f39": {
+   "id": "9d7f39",
+   "title": "KFC 1+1 오늘 하루 치킨 할인 이벤트 총정리",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zRS0td3ZrejZBZTFGMkh4UmFtRXdwOFBaeVhKRVJRdVVOLWpzdTdWZmRrbG5lR3FPUm9YZWZaR1FRSTNwTFA4?oc=5",
+   "source": "판다랭크",
+   "published": 1797067523.0,
+   "summary": "KFC 1+1 오늘 하루 치킨 할인 이벤트 총정리 판다랭크",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "e18f23": {
+   "id": "e18f23",
+   "title": "[마켓 HOT 뉴스] 제너시스BBQ, '쏘이뿜' 출시 일주일 만에 15만 마리 판매…간장치킨 돌풍",
+   "link": "https://www.bizwnews.com/news/articleView.html?idxno=154892",
+   "source": "비즈월드",
+   "published": 1797073860.0,
+   "summary": "[비즈월드] 제너시스BBQ가 새롭게 선보인 간장치킨 신메뉴 '쏘이뿜'이 출시 첫 주 만에 누적 판매량 15만 마리를 기록했다고 12일 밝혔다.신제품은 하루 평균 2만 마리 이상 판매됐으며 출시 직후 일부 매장은 준비된 물량이 빠르게 소진되기도 하는 등 뜨거운 반응을 얻거 있다고 전했다.'쏘이뿜'은 마늘과 양파를 볶아낸 향미유에 간장을 직접 가열하는 '소이 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "f3382d": {
+   "id": "f3382d",
+   "title": "이삭토스트 이순채 실물 얼굴 후기 공개 후 근무 지점 현재 근황..신상 공개 우려까지",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JRnFFUkhfclAtOFJfZ3laTmsyWm5QSFQxQ25sUE0zX1ROMWpnNEV0MmxSQlg4bTIzTVpXaG5PQ0NvVjlLaDFCUkl1ZjdMV21EdjY3TS1SMkk1SU5HTkhtMGE4Z2E2b3ZsS1BMTHlR?oc=5",
+   "source": "아티브뉴스",
+   "published": 1797100165.0,
+   "summary": "이삭토스트 이순채 실물 얼굴 후기 공개 후 근무 지점 현재 근황..신상 공개 우려까지 아티브뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이삭토스트"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "cde6ea": {
+   "id": "cde6ea",
+   "title": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bVhMY2RralFtVVUxd3d0dGtMNWJTR1U1aXYxOEI2LWx6Q285NlpCNXpvdEpzUHp0Z2g5ZGlRT3pNX2oyNkRURjN0WHAwTDJxcWE5OFVCMy1zUQ?oc=5",
+   "source": "한국경제",
+   "published": 1797080403.0,
+   "summary": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학] 한국경제",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "241aa9": {
+   "id": "241aa9",
+   "title": "Npay, 스타벅스서 QR 결제 지원…연말까지 20% 할인·적립",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BWHFmN2hfNlF4NUVTamVUUzhFX3hUbm1OTi16VGRRc1RrQzdjWnh0TTlZT1RlMGEyVmx3NGRvSDEyNEpkZmhRRjUzM1ZKc2I4WkNTR2JsbTU1Z2dUMUhIMF9oT2NLTHU1RUE?oc=5",
+   "source": "비즈월드",
+   "published": 1797079140.0,
+   "summary": "Npay, 스타벅스서 QR 결제 지원…연말까지 20% 할인·적립 비즈월드",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "2b1f8a": {
+   "id": "2b1f8a",
+   "title": "동네 줄세운 ‘노동의 맛’…알바생에 난리 난 '이삭토스트'[이 집! 지금, 이 맛]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNems2WFZIX29qdmx3cDF2X0U5UkI3bHUwc29NazZFQ0FiWURQNWdSTkxSVS1nd0NhRjFoRDFWeWk2YzJzWUhzTnIxV3Rra3lOVjRZd3dSRlhRS1dJZ0ZlckhWZkdlcTQ2cWJkZ2c1NlFSTUQwY0xjUXFvdF9NNVR3Yw?oc=5",
+   "source": "이데일리",
+   "published": 1797118202.0,
+   "summary": "동네 줄세운 ‘노동의 맛’…알바생에 난리 난 '이삭토스트'[이 집! 지금, 이 맛] 이데일리",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이삭토스트"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "a65e47": {
+   "id": "a65e47",
+   "title": "조선미녀 맑은쌀 선크림, 한방 원료 이름 뒤에 '+ 성분'을 붙이는 이유",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBubFBpS1pRaElTN0dsMWFURGZaTzU1MG12QURsUlJ4TkZMUk5OT184RmpkZXdqTWhyRzFoZS1kUzA0NnJZWEU1VEg3YTkxbTZKb1dkek1waG11SGlMdTN0d0wzenlVMnNYVHBianFB?oc=5",
+   "source": "오픈애즈",
+   "published": 1797114600.0,
+   "summary": "조선미녀 맑은쌀 선크림, 한방 원료 이름 뒤에 '+ 성분'을 붙이는 이유 오픈애즈",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "조선미녀"
+   ],
+   "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "b9e228": {
+   "id": "b9e228",
+   "title": "英 유통업계서 커지는 K뷰티 존재감…아소스, 조선미녀·아누아 앞세워 마케팅 강화",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMzgzMWtOV0tfaFJodWpZSzNhekJodVJjUnZNWUVxakcwMjRRVS1NN3cxcmE2SnUxdThjc1pHRWg5cjdHXzBLWEdjaTIwaFJsemRPeUxkdG9IRFppdzNVbjc1TzRqVG5WU1A3Y08xY1Q0a0JySVow?oc=5",
+   "source": "이코노미트리뷴",
+   "published": 1797062167.0,
+   "summary": "英 유통업계서 커지는 K뷰티 존재감…아소스, 조선미녀·아누아 앞세워 마케팅 강화 이코노미트리뷴",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "조선미녀",
+    "아누아"
+   ],
+   "found_at": 1797119792.2228518,
    "status": "proposed"
   }
  },
