@@ -226,7 +226,16 @@
   "ba618082aefb": 1797119792.2228518,
   "7dec46034490": 1797119792.2228518,
   "b0885e5f63fd": 1797119792.2228518,
-  "743221496002": 1797119792.2228518
+  "743221496002": 1797119792.2228518,
+  "2205574f988b": 1797206037.4985757,
+  "1835bc14f590": 1797206037.4985757,
+  "f3886d2b55da": 1797206037.4985757,
+  "04ca874d4156": 1797206037.4985757,
+  "49ec5719ae7a": 1797206037.4985757,
+  "06ffe30a9ff8": 1797206037.4985757,
+  "601e57dcb161": 1797206037.4985757,
+  "daaa493d5f34": 1797206037.4985757,
+  "5402b53adba5": 1797206037.4985757
  },
  "candidates": {
   "9a52a0": {
@@ -2471,6 +2480,126 @@
     "아누아"
    ],
    "found_at": 1797119792.2228518,
+   "status": "proposed"
+  },
+  "bd558e": {
+   "id": "bd558e",
+   "title": "파파존스, ‘필리치즈 스테이크 피자’ 출시...최대 1만원 할인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9INFR5dFVRVVRnTFkxc0ZWX0ZzMjNfaE96Y0xZbG1hZE5TQ054dW92QzFGZlhDWTJwNXluQ0NSb1YyYTcxeTUyazAwUzg0ejZtajJJX2RfcmQzQVI3TDBQai04UjBKQQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1797203463.0,
+   "summary": "파파존스, ‘필리치즈 스테이크 피자’ 출시...최대 1만원 할인 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파파존스"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "6d25fa": {
+   "id": "6d25fa",
+   "title": "버거킹, 최자 손잡고 해장 와퍼 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jRmVQU0N2bW5zVzRpT2FZNnVGS0RMTW1JTHgyZ1RzQU9sQVFfMFBLOTF2eksxLUh0VXVNRDd1OU5NVHQzRno1bzBmdw?oc=5",
+   "source": "재경일보",
+   "published": 1797155568.0,
+   "summary": "버거킹, 최자 손잡고 해장 와퍼 한정 출시 재경일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "fec0bf": {
+   "id": "fec0bf",
+   "title": "공차, 연말맞아 최대 50% 할인 프로모션",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcklVR2ZTVmFTdUlOR2hmUExlQ3dtYXZJQy1ZUEVodWVKOGdEeTZwX3N0blBHTThpX3hMaVVjeWV5VWExWEowOHM3QndFNUNxYlRJUDZwd1NseUNGdnBaRkctLV9UQQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1797205302.0,
+   "summary": "공차, 연말맞아 최대 50% 할인 프로모션 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "공차"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "cf2535": {
+   "id": "cf2535",
+   "title": "스타벅스 자주 가는 사람은 꼭 확인하세요…음료 20% 할인에 네이버페이 20% 적립까지 시작됐다",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczNqMGptWWhXUWhrOEQwMEpzcmpMMEg4bzRKSWtheVBUeFlrVjB1OWhYZ2VtMDlzTTVCVng0UEgwNGhQaXgyYXpHd1o4QUtvTk9tR3NXT01RNlpULXQzTmlnZ2RkeFRRa1dfYzRfNndkMTlZdlBVN0pBb2hXMHNaamRYMjB1dThIbUFn?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": 1797201000.0,
+   "summary": "스타벅스 자주 가는 사람은 꼭 확인하세요…음료 20% 할인에 네이버페이 20% 적립까지 시작됐다 네이버 프리미엄콘텐츠",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "1309a1": {
+   "id": "1309a1",
+   "title": "[식품] 풀무원 대통령 표창·풀무원푸드머스와 대상 브랜드 협업…삼양사 CDP 3년 연속 최고 등급·동서식품 환경 인증 커피 출시…삼립 호빵 온라인 매출 31% 증가·파리바게뜨 프리미엄 케이크 출시",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZHNqV3hFX3RGMlNabXFpeE5IV014UDhtdVJETml2NGRieVA4SGplUFZZblM4MWtOT2s5SUIydUM1M2dWOFdDNDdEeXhKMVJVcXdDaXpFcjhPRUVTNm82STFwQzFPdU9SRjVlNGhMU0lRdw?oc=5",
+   "source": "웹이코노미",
+   "published": 1797175430.0,
+   "summary": "[식품] 풀무원 대통령 표창·풀무원푸드머스와 대상 브랜드 협업…삼양사 CDP 3년 연속 최고 등급·동서식품 환경 인증 커피 출시…삼립 호빵 온라인 매출 31% 증가·파리바게뜨 프리미엄 케이크 출시 웹이코노미",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "c1fa6d": {
+   "id": "c1fa6d",
+   "title": "“‘올리브영 어워즈’ 2년 연속 1위 기념” 한국P&G ‘질레트랩스 딥클렌징바’ 한정 기획팩",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOdEtGQS03UWNsVDhXT1ZfdUpnVXhwYlRWWVRlOE5BcncwMEFMX1FiLXdldFRuYTNNcVNBWDNlcmNCdXZmUEd2eVh4VElLMlRyQzI5TXdnZldfNG51ZGl1Yk1BY09lTDdEZS15Zk4xU1F6RXc?oc=5",
+   "source": "스포츠동아",
+   "published": 1797158566.0,
+   "summary": "“‘올리브영 어워즈’ 2년 연속 1위 기념” 한국P&G ‘질레트랩스 딥클렌징바’ 한정 기획팩 스포츠동아",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "6342d6": {
+   "id": "6342d6",
+   "title": "컴포즈커피, 티라미수·음료 '옐로 홀리데이 세트' 출시",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDcEt1X1RfU0tBZFhYSTkwYXZxYjg3ekpkYjlOZEluY1dtcDlSbGFTYmdhV05JcUlSa2h5QkFoeGhWYzBqU2Y3YVlVaVYyVmFtaVFaejhDUjUzM0RH?oc=5",
+   "source": "뉴스1",
+   "published": 1797153819.0,
+   "summary": "컴포즈커피, 티라미수·음료 '옐로 홀리데이 세트' 출시 뉴스1",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "컴포즈커피"
+   ],
+   "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "39bcd0": {
+   "id": "39bcd0",
+   "title": "오픈런에 사재기 논란…맥도날드 ‘먼작귀’ 17일 2차 판매, 구매 제한 없나",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHJqR0dkTWdfcF8yTzRmT20xUmcwOHJwQVJBVG1KTVZkd1dXLXRRU3JBbVNpRmwxbDVkekpXeWJac3FEak1zUGg1a0xyM3Fkei12OWY0SE52N25NUXotTnZmZnZqMWxCcnpKMDBXWG5YWTh5UWV2b2doc3RGN1dfaQ?oc=5",
+   "source": "이데일리",
+   "published": 1797143965.0,
+   "summary": "오픈런에 사재기 논란…맥도날드 ‘먼작귀’ 17일 2차 판매, 구매 제한 없나 이데일리",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1797206037.4985757,
    "status": "proposed"
   }
  },
