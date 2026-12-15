@@ -235,7 +235,15 @@
   "06ffe30a9ff8": 1797206037.4985757,
   "601e57dcb161": 1797206037.4985757,
   "daaa493d5f34": 1797206037.4985757,
-  "5402b53adba5": 1797206037.4985757
+  "5402b53adba5": 1797206037.4985757,
+  "fb1443556713": 1797292895.7801042,
+  "763ca9767de7": 1797292895.7801042,
+  "6056a223799c": 1797292895.7801042,
+  "2a7072b65ff9": 1797292895.7801042,
+  "2147db36bd78": 1797292895.7801042,
+  "60cfca136352": 1797292895.7801042,
+  "96d74fd01d30": 1797292895.7801042,
+  "bc3a985f441f": 1797292895.7801042
  },
  "candidates": {
   "9a52a0": {
@@ -2600,6 +2608,127 @@
     "맥도날드"
    ],
    "found_at": 1797206037.4985757,
+   "status": "proposed"
+  },
+  "f1c3fd": {
+   "id": "f1c3fd",
+   "title": "[식품·외식] 동원F&B·풀무원다논, 건강관리 제품군 강화…하이트진로, 일본 기린 라거 맥주 국내 출시 / 동서식품, 양의 해 맞이 한정판 오레오 출시…교촌에프앤비, 연말 할인·경품 행사 / 대상그룹, 베트남 청소년 장학금 지원…롯데웰푸드·배스킨라빈스, 소아암 환아·장",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBidmtJRzZMakVySEx6NHpJMGFwcFBzLUcxVVc2MGlNYkdvVEpNTm9pYTFDNE4xQnhqNVFBbEZCY2toRG8wdU5Qaml0MzZtbERCNWZoMVU4VzhPZVpSdHptV1BJcU0xTFo0U0NXUEZkWVFaUQ?oc=5",
+   "source": "웹이코노미",
+   "published": 1797256165.0,
+   "summary": "[식품·외식] 동원F&B·풀무원다논, 건강관리 제품군 강화…하이트진로, 일본 기린 라거 맥주 국내 출시 / 동서식품, 양의 해 맞이 한정판 오레오 출시…교촌에프앤비, 연말 할인·경품 행사 / 대상그룹, 베트남 청소년 장학금 지원…롯데웰푸드·배스킨라빈스, 소아암 환아·장 웹이코노미",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "배스킨라빈스",
+    "교촌치킨"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "af3317": {
+   "id": "af3317",
+   "title": "하나금융-이디야커피, 발달 장애 예술가 작품 담은 컬래버 카드 출시",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Pck1ucUVPSTU4cnh3YXVCZWlYSHRDLW1yS3padmc4SXZhVEIyWEFsb3FMSEp4Z0pIc0dZT3dmZXpmZ2VnSjAxc1FNamZvVEgzblQ3T1lvSXJPZ2ViVlJyNFJlbkJwOXptZ1Q0ejljb9IBb0FVX3lxTE5Pck1ucUVPSTU4cnh3YXVCZWlYSHRDLW1yS3padmc4SXZhVEIyWEFsb3FMSEp4Z0pIc0dZT3dmZXpmZ2VnSjAxc1FNamZvVEgzblQ3T1lvSXJPZ2ViVlJyNFJlbkJwOXptZ1Q0ejljbw?oc=5",
+   "source": "더퍼블릭",
+   "published": 1797215313.0,
+   "summary": "하나금융-이디야커피, 발달 장애 예술가 작품 담은 컬래버 카드 출시 더퍼블릭",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "845517": {
+   "id": "845517",
+   "title": "하나금융-발달장애인 콜라보 굿즈... '이디야 커피 카드' 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxWnhYMUZBektWQTVBRGVEYXE3eW9sOHd4Qjd2SHZ0TldQYjh0S0dxSTJTb0RDTFpkUHZzandPZ3ZNblp3aUo4SHZXa3Rwc3NKV1YzaENxOWNjSWFmYlY0RjZZR3RBSXpNY2ZV?oc=5",
+   "source": "디지털포스트",
+   "published": 1797212443.0,
+   "summary": "하나금융-발달장애인 콜라보 굿즈... '이디야 커피 카드' 출시 디지털포스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "d2837f": {
+   "id": "d2837f",
+   "title": "파파존스, 연말 맞이 ‘필리치즈 스테이크 피자’ 출시…신메뉴 라인업 확대",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xb2p3MmpNbTlLQ2lVcmt5YUN2Vl90eTlzOTRJUzU5MDhSeTFQa21vRFYwRDVCeXZ0Yi1NUVRPY2FnYzh5VGM2YlR1d1lrcFRyY3hxWDdxMVVIUlBhcWZ2dVZFOGhESExNaEZ6cjY3Qmlrdw?oc=5",
+   "source": "스페셜타임스",
+   "published": 1797209414.0,
+   "summary": "파파존스, 연말 맞이 ‘필리치즈 스테이크 피자’ 출시…신메뉴 라인업 확대 스페셜타임스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파파존스"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "adc7ba": {
+   "id": "adc7ba",
+   "title": "이디야커피, 크리스마스 감성 담은 홀리데이 시즌 음료 2종 출시",
+   "link": "https://www.fetimes.co.kr/news/articleView.html?idxno=129462",
+   "source": "금융경제신문",
+   "published": 1797242820.0,
+   "summary": "[금융경제신문=김정훈 기자] 이디야커피가 크리스마스와 연말을 맞아 겨울철 분위기를 더해줄 홀리데이 시즌 음료 2종을 15일 출시했다.신메뉴는 겨울철 대표 음료인 뱅쇼와 크리스마스를 떠올리게 하는 붉은색·녹색을 활용해 계절감을 살린 ‘메리베리 말차’와 ‘홀리데이 애플뱅쇼’로 구성됐다.‘메리베리 말차’는 상큼달콤한 딸기 과육에 부드러운 우유와 쌉싸름한 말차를 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "9e0347": {
+   "id": "9e0347",
+   "title": "박지훈 '팬밋업' 간다~더벤티, 딸기 신메뉴 구매고객 초청 이벤트",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789789",
+   "source": "싱글리스트",
+   "published": 1797242280.0,
+   "summary": "커피 프랜차이즈 더벤티가 겨울시즌 딸기 신메뉴를 출시하고, 구매 고객을 대상으로 브랜드 모델인 가수 겸 배우 박지훈의 팬밋업 참여 기회를 제공하는 프로모션을 진행한다.행사는 신메뉴 출시일인 12월 16일부터 내년 1월 5일까지 진행된다. 이벤트 기간 동안 매장 또는 픽업오더를 통해 신메뉴를 구매하면 참여 가능하다. 대상 메뉴는 16일 출시 예정인 ‘리얼 딸 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "더벤티"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "fbf886": {
+   "id": "fbf886",
+   "title": "컴포즈커피, 시즌 한정 ‘밤 티라미수’ 3차 리오더·판매 연장",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497932",
+   "source": "스페셜타임스",
+   "published": 1797232800.0,
+   "summary": "컴포즈커피가 지난 9월 선보인 시즌 한정 디저트 ‘밤 티라미수’가 출시 후 꾸준한 수요에 힘입어 3차 리오더를 단행하고 판매 기간을 연장했다고 14일 밝혔다.이 메뉴는 마스카포네 크림과 진한 밤 가나슈 필링을 층층이 쌓아 커피 시트와 어우러진 달콤쌉싸름한 맛이 특징이다.출시 이후 SN ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "컴포즈커피"
+   ],
+   "found_at": 1797292895.7801042,
+   "status": "proposed"
+  },
+  "0e700d": {
+   "id": "0e700d",
+   "title": "연말 해장 메뉴 경쟁…버거킹·세븐일레븐 이색 신제품 출시",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGa25kQkJKQVRaemxQN2VRQkV3SVBmVUNxOTNwS2tqUWpORTUwQ2gzQVVhOUo4X2pPeUc3bnNTQjJBaVM4QTFuY2FNTQ?oc=5",
+   "source": "재경일보",
+   "published": 1797292320.0,
+   "summary": "연말 해장 메뉴 경쟁…버거킹·세븐일레븐 이색 신제품 출시 재경일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797292895.7801042,
    "status": "proposed"
   }
  },
