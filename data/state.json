@@ -253,7 +253,20 @@
   "4c9830594e57": 1797379579.7468708,
   "e2ef6bde2dd6": 1797379579.7468708,
   "fb2eec1c41b1": 1797379579.7468708,
-  "31dccb45cd81": 1797379579.7468708
+  "31dccb45cd81": 1797379579.7468708,
+  "a154a262c31c": 1797463535.1383476,
+  "96e810b220fa": 1797463535.1383476,
+  "39cb5f1acec3": 1797463535.1383476,
+  "007341196a27": 1797463535.1383476,
+  "83c47ef1bdcc": 1797463535.1383476,
+  "6e30d7e27afc": 1797463535.1383476,
+  "deb0e2f38bce": 1797463535.1383476,
+  "7e56274e5b8d": 1797463535.1383476,
+  "c60bfff47a3d": 1797463535.1383476,
+  "7d3e7425502e": 1797463535.1383476,
+  "99b74b6025a2": 1797463535.1383476,
+  "953246601f68": 1797463535.1383476,
+  "c923b1a4ef4f": 1797463535.1383476
  },
  "candidates": {
   "9a52a0": {
@@ -2860,6 +2873,127 @@
     "스타벅스"
    ],
    "found_at": 1797379579.7468708,
+   "status": "proposed"
+  },
+  "a7c815": {
+   "id": "a7c815",
+   "title": "겨울 메뉴 출시 잇따라…스타벅스·이디야·풀무원 신메뉴",
+   "link": "https://www.dailypop.kr/news/articleView.html?idxno=105853",
+   "source": "데일리팝",
+   "published": 1797409740.0,
+   "summary": "연말 시즌 메뉴가 매장에 나왔다. 새해 모임에 맞춰 받을 수 있는 신년 홀케이크도 예약 판매에 들어갔다.스타벅스 코리아는 12월 23일까지 스타벅스 앱에서 첫 신년 홀케이크 ‘럭키 쉽 케이크’를 한정 수량 예약 판매한다. 스타벅스 코리아에 따르면 크리스마스가 지난 뒤부터 신년까지 케이크 주문이 꾸준히 이어져 왔다. 양 모양의 케이크에는 고구마 무스와 화이트 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "스타벅스",
+    "이디야커피"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "b1a62d": {
+   "id": "b1a62d",
+   "title": "할리스, 애니메이션 ‘월레스와 그로밋’ 콜라보 MD 5종 출시",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuV0lYRm14d01ydDBFeEZUb2FRek9VcmdlVFZPaURDVTlfMXpCNlpxVXg2SUMxVjNfZEpZV3dBVW1Gb2FISEhQUDd5XzJRUDltVy1aUmZfT3ZsNHFIQ1p1MHptbmZpNEw5OUZtVnhlZVhvbEU?oc=5",
+   "source": "스페셜타임스",
+   "published": 1797419927.0,
+   "summary": "할리스, 애니메이션 ‘월레스와 그로밋’ 콜라보 MD 5종 출시 스페셜타임스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "할리스"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "d6e572": {
+   "id": "d6e572",
+   "title": "버거킹, '솔티드 카라멜 피칸 파이로얄' 출시... 올데이스낵 할인 혜택 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41NklLZ1hfOEhBNDhJa3BUOGthTEpRZktSZEtRclpncEZmc0xhNGZSLUYxQTQtZy1OVUN2NHFlTmxVWkZQbE1INlZKT2twM0tfd3NTU3VtME9aV0x2TXlOYm1LRGJjNWg5TVE?oc=5",
+   "source": "금강일보",
+   "published": 1797412990.0,
+   "summary": "버거킹, '솔티드 카라멜 피칸 파이로얄' 출시... 올데이스낵 할인 혜택 확대 금강일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "966b82": {
+   "id": "966b82",
+   "title": "컴포즈커피, 버터 풍미 살린 신메뉴 ‘크루아상’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wSWwtM2V1Q2RLV3pERXJ1dzkwSmRtalpJUEYybVdkRnUtc1NqNzhzUTdObDBQVGRXQnpTMzNLSzYxOHMxX0FUTFU1WElMQzNUX3EwVk03RnUtZ1BiTG5zbEEtcWVScWwzMjEw?oc=5",
+   "source": "BBS불교방송",
+   "published": 1797400395.0,
+   "summary": "컴포즈커피, 버터 풍미 살린 신메뉴 ‘크루아상’ 출시 BBS불교방송",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "컴포즈커피"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "674338": {
+   "id": "674338",
+   "title": "더벤티, 딸기 신메뉴 5종 출시..음료 4종·디저트 1종",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE85bklGMnhyeEt3SFZERTd4dnRITVhnZXhsOF9ldlFuenJoRWw0aU1zd1FuQkN5QzJtRU9EVjhjai1PZw?oc=5",
+   "source": "브레이크뉴스",
+   "published": 1797392160.0,
+   "summary": "더벤티, 딸기 신메뉴 5종 출시..음료 4종·디저트 1종 브레이크뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "더벤티"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "022b2b": {
+   "id": "022b2b",
+   "title": "bhc, 크리스마스까지 매일 쿠폰 증정…앱 출석 이벤트 진행",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095539",
+   "source": "신아일보",
+   "published": 1797401400.0,
+   "summary": "치킨 프랜차이즈 bhc가 오는 25일까지 자사 앱에서 ‘메리 치킨 박스’ 어드벤트 캘린더 이벤트를 진행한다. 이번 행사는 매일 새로운 쿠폰을 제공하는 방식으로, 치킨과 사이드 메뉴 등에 사용할 수 있는 총 25종의 쿠폰을 하루 하나씩 공개한다.",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "bd4bd1": {
+   "id": "bd4bd1",
+   "title": "치이카와 열풍 이어 '귀칼'도 한국 상륙할까...日 맥도날드, 한정판 굿즈 판매",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZnBXc21Nei1OYzVkZ0xsU3ZDV1BoSWc2ZXZSUC1BQlJpMGxlc1UwVHBieHdrZXY4U3FWMU05bGFVUjFJODJIRFBCRUI3bFZaRnZtVFZnWG5RdXpDNlNvUHI1eTgwSUdJSmc?oc=5",
+   "source": "월요신문",
+   "published": 1797436530.0,
+   "summary": "치이카와 열풍 이어 '귀칼'도 한국 상륙할까...日 맥도날드, 한정판 굿즈 판매 월요신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "5f8cf5": {
+   "id": "5f8cf5",
+   "title": "이디야커피, 겨울 시즌 음료 2종 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GTWtjUjBDZ3RyZm96bmI5dTdpdTlUbktOT1RQQTBOR1NxWTZSVjFhY2ZBNTNMTE9lQUNhbDczd3B4SG9FSHk2RmVCRnIyNU1KUFBBdU1xTFVRd2Jyc3FtQTJRanZLUQ?oc=5",
+   "source": "이슈투데이",
+   "published": 1797421089.0,
+   "summary": "이디야커피, 겨울 시즌 음료 2종 출시 이슈투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797463535.1383476,
    "status": "proposed"
   }
  },
