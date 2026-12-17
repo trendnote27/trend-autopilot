@@ -266,7 +266,18 @@
   "7d3e7425502e": 1797463535.1383476,
   "99b74b6025a2": 1797463535.1383476,
   "953246601f68": 1797463535.1383476,
-  "c923b1a4ef4f": 1797463535.1383476
+  "c923b1a4ef4f": 1797463535.1383476,
+  "2bcbfa13f13d": 1797550002.080264,
+  "6038051420a6": 1797550002.080264,
+  "6010e5556ad7": 1797550002.080264,
+  "d8eab3e62d6a": 1797550002.080264,
+  "b5134c1c4938": 1797550002.080264,
+  "f3c34c171772": 1797550002.080264,
+  "1bac45de42e1": 1797550002.080264,
+  "039ef80dd246": 1797550002.080264,
+  "209522212e5c": 1797550002.080264,
+  "289810c8d524": 1797550002.080264,
+  "cd553f8369cd": 1797550002.080264
  },
  "candidates": {
   "9a52a0": {
@@ -2994,6 +3005,126 @@
     "이디야커피"
    ],
    "found_at": 1797463535.1383476,
+   "status": "proposed"
+  },
+  "e70f5d": {
+   "id": "e70f5d",
+   "title": "버거킹, '플레임그라운드' 신메뉴 6종 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
+   "source": "싱글리스트",
+   "published": 1797501420.0,
+   "summary": "프리미엄 햄버거 브랜드 버거킹이 서울 성수동 플래그십 스토어 ‘플레임그라운드’에서만 만나볼 수 있는 신메뉴 6종을 선보인다. 이번 출시로 플레임그라운드는 버거 플레이스의 경계를 넘어 디저트카페의 영역까지 아우르는 올데이 미식 장소로 탈바꿈했다.신제품은 전복과 랍스터, 북아프리카 전통 소시지 메르게즈 등 일반적인 버거 메뉴에서 쉽게 접하기 어려운 식재료를 활 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "a4191d": {
+   "id": "a4191d",
+   "title": "더벤티, 딸기 신메뉴 5종 출시…음료·디저트 라인업 확대",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499347",
+   "source": "스페셜타임스",
+   "published": 1797475200.0,
+   "summary": "커피 프랜차이즈 더벤티가 겨울철 대표 과일인 딸기를 활용한 신메뉴 5종을 선보였다. 이번 출시는 음료 4종과 디저트 1종으로 구성돼 기존 딸기 메뉴 라인업을 한층 넓혔다.새 음료는 딸기 본연의 맛을 살리는 데 초점을 맞췄다. ‘리얼 딸기 비타민주스’는 딸기 과즙에 비타민C를 더했고, ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "더벤티"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "b5511c": {
+   "id": "b5511c",
+   "title": "롯데리아, 판매량 300만 개 넘긴 시즌 메뉴 2종 한정 재출시",
+   "link": "https://www.ttlnews.com/news/articleView.html?idxno=3173224",
+   "source": "티티엘뉴스",
+   "published": 1797468960.0,
+   "summary": "롯데리아가 고객 재출시 요청에 따라 시즌 한정 메뉴 ‘리아 불고기 레드’와 ‘리아 두툼새우’를 추가 한정 판매한다. 시즌 누적 판매량 300만 개 이상을 기록한 두 제품은 각 메뉴의 매운맛과 식감을 살려 다시 선보인다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "d9b4c5": {
+   "id": "d9b4c5",
+   "title": "메가커피, 신메뉴 ‘라 크레페 인페르노’ 출시 예고... 가격은?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mZHgxdGxlLUp2NXFhcVRZUEVLNUNSSUM5cUphWlFxNzdNNUFER0tCT0RkYVYzRTFPVkhXOWlrN3IxRjR5R3FYak1IUWVpZWFvTHg1QjBNb1BSai04cFZXNHdZeHp5UUVTNFE?oc=5",
+   "source": "금강일보",
+   "published": 1797509688.0,
+   "summary": "메가커피, 신메뉴 ‘라 크레페 인페르노’ 출시 예고... 가격은? 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "메가MGC커피"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "7efb4b": {
+   "id": "7efb4b",
+   "title": "맘스터치, 신메뉴 ‘핫치즈 골든밤’ 출시... 가격·출시일은?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYcV9tcGg3VE4xakJ2cnRxZ25lLWV5ZDVfN0xnRWFnQWRvUGJPc2ttRnRiTWNfOFEzQWtrR2JJUkhla1VmWFVzS0w2d1BMZjYwZFdLQk1UUE9QZFhpUldYMzliR1FwQ3NjcWc?oc=5",
+   "source": "금강일보",
+   "published": 1797505250.0,
+   "summary": "맘스터치, 신메뉴 ‘핫치즈 골든밤’ 출시... 가격·출시일은? 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맘스터치"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "5619e9": {
+   "id": "5619e9",
+   "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시... 신메뉴도?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkYTNUNGJJWWwxS082MjIxbFAwUWdpcmpTMDNobXZ5MlctUEdFYmIzeF9hMEN4WVFtS0xCemIxNDdFZ3dlbXFSWEY0UjFRRF81RjhhOWY5Qi14LXBRd2J2STFaczNzWGVBcFE?oc=5",
+   "source": "금강일보",
+   "published": 1797501126.0,
+   "summary": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시... 신메뉴도? 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "d16a21": {
+   "id": "d16a21",
+   "title": "“집에서도 스벅 감성 그대로”... 스타벅스, 최대 40% 할인 ‘스위트 딜라이츠’ 오픈",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtYjhoYnBIc0pIZXY3SW5pbUk0NW1OR1FsZHBlRHgtcFEtQWtEMV9CUmE2dlNraHgxNVUxUThnaEdpWTdjckxlWmF0bXlUQQ?oc=5",
+   "source": "인사이트",
+   "published": 1797484924.0,
+   "summary": "“집에서도 스벅 감성 그대로”... 스타벅스, 최대 40% 할인 ‘스위트 딜라이츠’ 오픈 인사이트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "299a56": {
+   "id": "299a56",
+   "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11RC0wWVpKb3ZtMzNlQTc4aV9vclh6UzFaNE5xYmhta1RfWFdNVm9nTkJzal95bHB3Z1NxcXdrNElvUlZYeFd4NGozTnFGODd4dzJFdl85VUZQendTakpHZ0dwSnZ4blZZTGNYc3gtNmhrekl0?oc=5",
+   "source": "파이낸셜포스트",
+   "published": 1797481729.0,
+   "summary": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택 파이낸셜포스트",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797550002.080264,
    "status": "proposed"
   }
  },
