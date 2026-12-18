@@ -277,7 +277,18 @@
   "039ef80dd246": 1797550002.080264,
   "209522212e5c": 1797550002.080264,
   "289810c8d524": 1797550002.080264,
-  "cd553f8369cd": 1797550002.080264
+  "cd553f8369cd": 1797550002.080264,
+  "9b650cd9cc17": 1797636161.2807689,
+  "41d940eafe3c": 1797636161.2807689,
+  "5b138c408b7a": 1797636161.2807689,
+  "4890a95732eb": 1797636161.2807689,
+  "74ca9ad07a1f": 1797636161.2807689,
+  "81bd9deac0fe": 1797636161.2807689,
+  "e0e32a87894a": 1797636161.2807689,
+  "3874096743ce": 1797636161.2807689,
+  "bbe68d4eb5fa": 1797636161.2807689,
+  "ce8c0d516e25": 1797636161.2807689,
+  "0b95a33d3183": 1797636161.2807689
  },
  "candidates": {
   "9a52a0": {
@@ -3125,6 +3136,126 @@
     "bhc"
    ],
    "found_at": 1797550002.080264,
+   "status": "proposed"
+  },
+  "e55ed3": {
+   "id": "e55ed3",
+   "title": "롯데리아, 겨울 한정 ‘스노우치즈 양념감자’ 출시…크리스마스 패키지 선봬",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096351",
+   "source": "신아일보",
+   "published": 1797581400.0,
+   "summary": "롯데GRS가 운영하는 롯데리아가 크리스마스 시즌을 맞아 겨울 한정 메뉴 ‘스노우치즈 양념감자’와 기획 상품 ‘눙물감튀솦팩’을 출시했다. ‘스노우치즈 양념감자’는 달콤한 버터 풍미에 치즈 시즈닝을 더한 제품으로 가격은 2900원이다. ‘눙물감튀솦팩’은 스노우치즈 양념감자와 소프트콘, 크리스마스 한정 굿즈, 떼리앙 양말로 구성했다. 가격은 4300원이며 전국 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "e1eef8": {
+   "id": "e1eef8",
+   "title": "버거킹, 성수 ‘플레임그라운드’ 전용 신메뉴 6종 출시",
+   "link": "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EC%9D%BC%EB%B0%98/%EB%B2%84%EA%B1%B0%ED%82%B9-%EC%84%B1%EC%88%98-%ED%94%8C%EB%A0%88%EC%9E%84%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%A0%84%EC%9A%A9-%EC%8B%A0%EB%A9%94%EB%89%B4-6%EC%A2%85-%EC%B6%9C%EC%8B%9C/ar-AA2jQGAy",
+   "source": "미디어펜 on MSN",
+   "published": 1797554156.0,
+   "summary": "버거킹은 서울 성수동 플래그십 스토어 '플레임그라운드'에서 전복, 랍스터 등 이색 재료를 활용한 신메뉴 6종을 출시했다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "30e19f": {
+   "id": "30e19f",
+   "title": "올리브영 OC 첫 매장 오픈…선착순 200명 선물 증정",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yODBzaUdDSnY5Um1mWnE3YjFDU3pzb2U5anhuS3hjMFVReFN6dERsLUlPNDRta1NzMS1Uc0oyUzVWMVk4QlZoMEhSdzdzYXNrZ0RpTFlDWFhIQ1dpRlVKWFdB?oc=5",
+   "source": "미주중앙일보",
+   "published": 1797630360.0,
+   "summary": "올리브영 OC 첫 매장 오픈…선착순 200명 선물 증정 미주중앙일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "8a943c": {
+   "id": "8a943c",
+   "title": "BBQ, 간장치킨 신메뉴 ‘쏘이뿜’ 출시…특제 소이소스 차별화 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak9OT1JwQkRvOHhpN1VQVlVlVXJGVWdKdHAzb2JwQkxMN0JjdFBLeEg1YktoN1RxbVhnZlAydUhvdlFZSEJUck1fVnEzVE82MEhhMi10RG1mUm94TnRHUHBmZHlBdTgteElPelhCUVBGSUdHV01hR0Z0X0ZoeTNHOEJ4Ri1STVNUZi1qWDdn?oc=5",
+   "source": "Naver Blog",
+   "published": 1797602425.0,
+   "summary": "BBQ, 간장치킨 신메뉴 ‘쏘이뿜’ 출시…특제 소이소스 차별화 : 네이버 블로그 Naver Blog",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "BBQ"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "498b59": {
+   "id": "498b59",
+   "title": "피자헛, 크리스마스 특별 세트 2종 출시…연말 한정 구성 선봬",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2YVhZN2VsdXB6RDRGY3NWaHV0ejdmUFQ0V05JVFhscFRJZmd3UVZERl9oemhKV19pbFN5czlnVmdKclNXU04zT3o3SVY1NFlxblp4eW9CcldlUldCVm05VDVxalVzRGIyaTM5U3hrYlVHYzJTS3I4ZTdR?oc=5",
+   "source": "로이슈",
+   "published": 1797589264.0,
+   "summary": "피자헛, 크리스마스 특별 세트 2종 출시…연말 한정 구성 선봬 로이슈",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "피자헛"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "d04c12": {
+   "id": "d04c12",
+   "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정판 재출시…고객 성원에 힘입어 추가 운영 결정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YVDNOZUhKaTlDdjhYYlZTTmFIY3kzRjdhZU1zQTZ6LVhhNW9hUlVoY3BGU2FtQUVsM0RJeG9YY3dkWmdCM3Z0WUJCSlVyMFRFaUdkNTlCU2dsckhvX1NJM0c1aldPc3lvMHBv?oc=5",
+   "source": "비즈월드",
+   "published": 1797550920.0,
+   "summary": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정판 재출시…고객 성원에 힘입어 추가 운영 결정 비즈월드",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "56e775": {
+   "id": "56e775",
+   "title": "[오늘의신상]\"전복 내장으로 만든 햄버거\"…버거킹 '게우버거'",
+   "link": "https://www.asiae.co.kr/article/2026121808222925243",
+   "source": "아시아경제",
+   "published": 1797554460.0,
+   "summary": "버거킹은 전복과 랍스터, 북아프리카 전통 소시지 메르게즈 등 일반적인 버거 메뉴에서 쉽게 접하기 어려운 식재료를 활용한 시그니처 버거 3종과 디저트 버거 2종 등을 출시했다고 18일 밝혔다. 이번 신제품 출시로 플레임그라운드에서는 기존 'K-큐브갈비버거', '필리치즈스테이크'를 포함해 총 5종의 시그니처 버거를 만나볼 수 있다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "eef929": {
+   "id": "eef929",
+   "title": "bhc, '2026 연말 감사제' 진행... 신메뉴 투표하면 쿠폰 준다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZG5ldS1EdXc5SE5Nc01aWUo1cXBDTGVzdktZdjczZDQzbC1qV2NVT2pQemc0YWc3aUo2a3NVaklnTDNWWnF1THVpRGM1ZlVncmcwX1NfOWVOYnZRTWdaQzJ5Zjdjbmt4emc?oc=5",
+   "source": "금강일보",
+   "published": 1797591000.0,
+   "summary": "bhc, '2026 연말 감사제' 진행... 신메뉴 투표하면 쿠폰 준다 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797636161.2807689,
    "status": "proposed"
   }
  },
