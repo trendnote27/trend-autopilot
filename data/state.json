@@ -288,7 +288,15 @@
   "3874096743ce": 1797636161.2807689,
   "bbe68d4eb5fa": 1797636161.2807689,
   "ce8c0d516e25": 1797636161.2807689,
-  "0b95a33d3183": 1797636161.2807689
+  "0b95a33d3183": 1797636161.2807689,
+  "225cba822c29": 1797722458.84498,
+  "46497b442734": 1797722458.84498,
+  "79eeac8f5d17": 1797722458.84498,
+  "8ce7d778b183": 1797722458.84498,
+  "946c86b739b7": 1797722458.84498,
+  "b57b78757ebf": 1797722458.84498,
+  "d7b457944d38": 1797722458.84498,
+  "098536606a9f": 1797722458.84498
  },
  "candidates": {
   "9a52a0": {
@@ -3256,6 +3264,127 @@
     "bhc"
    ],
    "found_at": 1797636161.2807689,
+   "status": "proposed"
+  },
+  "37462b": {
+   "id": "37462b",
+   "title": "파리바게뜨, 19일 전 품목 10% 할인…20일엔 무료 선물 증정",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jS0ZWUkhSeU9kNHRJLVdTbkNMSkVIZ0l6MVRQTjhqZ0hRck1DMW8wNlczNkRMVzVBS3FrU3I0WW96aGUwb2tRQ3U5bFRTY01pUFNGX3NxU01EMmRaYjJmajZR?oc=5",
+   "source": "미주중앙일보",
+   "published": 1797692400.0,
+   "summary": "파리바게뜨, 19일 전 품목 10% 할인…20일엔 무료 선물 증정 미주중앙일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "d4da53": {
+   "id": "d4da53",
+   "title": "롯데리아, 시즌 한정 버거 300만개 팔려…불고기 레드·두툼새우 재출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZnoza2Nwb0ZwUDVCSFFmYVRoVktydlF1SlpLS1FZdW9uVmNZS0NfMURhTk5Ja1VCN1BHZWZFN0NCTVl2LWZJVXpoVWlueF90VENtRGhFaEFfa1lQMVRfUE5DT09pTDJBRld5bw?oc=5",
+   "source": "미래경제",
+   "published": 1797659100.0,
+   "summary": "롯데리아, 시즌 한정 버거 300만개 팔려…불고기 레드·두툼새우 재출시 미래경제",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "dba7ea": {
+   "id": "dba7ea",
+   "title": "ビョンウソクコミュニティの投稿 - 닥터지 팝업 다녀왔어요🎶🎵🎶 소그룹",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiRXNBUnFabjdUTjYteWRkc2c5Z0RvanNua0dwTlpwZHIzWklTQ0FpQWIyWHlHcWJFMkRfVmFVcDhPd182M1NHaVdLTURVRWtaY0NUVEkzdG9Bak9SWEVEaWd4N3M1S1Jl?oc=5",
+   "source": "Weverse",
+   "published": 1797689359.0,
+   "summary": "ビョンウソクコミュニティの投稿 - 닥터지 팝업 다녀왔어요🎶🎵🎶 소그룹 Weverse",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "닥터지"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "6774db": {
+   "id": "6774db",
+   "title": "bhc, 신메뉴 3종 연이어 흥행…쏘이갈릭킹 200만개 돌파",
+   "link": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxNdmt0aEMxZkN2ZXJXS09HSjM5b09ndmZHb19PdWdnc2p0Nk93TVFqWi1BRFRJVEVmRHZCWUFXbFNnSHB3aHZJUVdqYkxvcGF1VXZ3NTl5YTNPT24tdVVCalBweFZzZVJ1WVhlNUp3LUVUT1FCVklMQ3lZNjFsekpnNmNNdWVFeXFNcnNYXzlfUmJpVTdwakROY001WWpzZnlvVFJrNTNmWUp5MlFhQnhvLXdmM3VtbGFERGxQM1FxempPVm5zYUs4Z1BXaVdOcEsxY3Z4aklPS0VHNkdISmNjMENNVTVNcWxUekhyZWJUbGp4REtobExubGtOM0ZaUkgtTXRLVTF0VjhwVHZCd2tfdldIQW1zLVp6VzZFNVNoaURqVk1qTk9XOExua3BRb3U0NjdqQlVjdXdad0otQTBWandGbF9OakJqMTZjYTh3WU1LcUE2OGc5aF9sMFBZNmhvcU54RXljd2ZDdHJ3bHFheGYzUUlDUzZqeUxXcENfZENnem9hUU9USm5hTVpmdEVmUTlFRG9Ea3dTLVcyRVhrZTRuWkNwTUE2Q2l6QzBrNHZ0OWVrVTV4Q1d0N3Jiem5KX2dXeDU0a2ZXcjlmS3ZvelczcjYtTnVqNEFJMHNLQ1JHc3p4T3ZrdUg4MVh6SnZ2ekFYdlBFcGE5UjZWYTRPU1hjcHNSQlAxb011V0xtdnNEZnRWRXJnNUFEeW1VRjR6WjN6eGNUQjdSU3BFdzYzV2FlcVp3ZzVKOWpPNUFsMnQtaDluVDdzS1dtelVyYXpaUkJKTXdMeTFqS2RwOUF6b1VadHFpYXpFdTdteHVJSlFJQjJCbHVkazJ6aGVJTlhKSHczLTFpb043OEpyYzc1VW1oRWtoX2dpVk9YeGd5SEtnVUVfamtiWXJKVWhPdGJnb3pkN2FBZENWLWlNc0VyMmJCTklpOV9EVjh4U002M2tfQ0ZXbHZHVTc0eGlJMk8wTW1vMA?oc=5",
+   "source": "전자신문",
+   "published": 1797671000.0,
+   "summary": "bhc, 신메뉴 3종 연이어 흥행…쏘이갈릭킹 200만개 돌파 전자신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "3117cc": {
+   "id": "3117cc",
+   "title": "배민 푸라닭 3천 원 할인 쿠폰, 12월 20일까지 | is보험 토크",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DLW45Z0FZUE5abzJ0alkybGdUMnZleFpRRHhuem4xaU8xZ2p5UDJ4RFh0MlJlb1RScGppdk8zZW1tMElYdWxHRHl1Z2FaVmxLTHJhaU9RQXczcWwzdHE3cmJB?oc=5",
+   "source": "이즈보험",
+   "published": 1797660715.0,
+   "summary": "배민 푸라닭 3천 원 할인 쿠폰, 12월 20일까지 | is보험 토크 이즈보험",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "푸라닭"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "1be90b": {
+   "id": "1be90b",
+   "title": "bhc 신메뉴 투표하면 1.5만원 쿠폰팩 | is보험 토크",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RV1dLcFlKd1lqM3V0bXpaUmx0UEs3T0xUOFZKZkRMdURzMW9FQi1SN1BKbElwMlBoeHBCdHRBN3MzUnJvNXRVOHZIRFRfbWVIeXQ1VVRaUmdYSFFDcTMtNUdB?oc=5",
+   "source": "이즈보험",
+   "published": 1797659884.0,
+   "summary": "bhc 신메뉴 투표하면 1.5만원 쿠폰팩 | is보험 토크 이즈보험",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "9b8655": {
+   "id": "9b8655",
+   "title": "˚₊‧ 𝗔 𝗦𝗣𝗘𝗖𝗜𝗔𝗟 𝗚𝗜𝗙𝗧 𝗙𝗢𝗥 𝗬𝗢𝗨 ‧₊˚ 토리든이 전하는 설렘 가득한 연말 선물 𓂃 ࣪˖ ִֶָ𐀔 올 한 해 많은 사랑을 받은 2026 올리브영 어워즈 4관왕*! 수상템부터 NEW 다이브인 인텐시브 크림까지 📅 12/18(금) – 12/24(목) 올리브영에서 누리는 최대 51% 할인 혜택! 소",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbjdEU3VQVXljcmJaMEk3TnBCYTVpNnppVE9Sb1IwcHBaR3NnTnVGM3JtTkJTZUM2UlNR?oc=5",
+   "source": "Howl.link",
+   "published": 1797645850.0,
+   "summary": "˚₊‧ 𝗔 𝗦𝗣𝗘𝗖𝗜𝗔𝗟 𝗚𝗜𝗙𝗧 𝗙𝗢𝗥 𝗬𝗢𝗨 ‧₊˚ 토리든이 전하는 설렘 가득한 연말 선물 𓂃 ࣪˖ ִֶָ𐀔 올 한 해 많은 사랑을 받은 2026 올리브영 어워즈 4관왕*! 수상템부터 NEW 다이브인 인텐시브 크림까지 📅 12/18(금) – 12/24(목) 올리브영에서 누리는 최대 51% 할인 혜택! 소 Howl.link",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영",
+    "토리든"
+   ],
+   "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "2f6bf7": {
+   "id": "2f6bf7",
+   "title": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…\"3차 출시 계획 없다\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FM0FIeHkxSU5HWEl2MThGSEV2Um15YThsMEZpaThUOE85S0ZvaUhvV2V4eXNmWl83X01EN3JjQWdUejlpeTJ0Nk5RN01WSVRIRkNTc1l5Y3JGVm1SY0lMU0ZjSVhNMEpEcVVaendyZkZWZU0?oc=5",
+   "source": "핀포인트뉴스",
+   "published": 1797639282.0,
+   "summary": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…\"3차 출시 계획 없다\" 핀포인트뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1797722458.84498,
    "status": "proposed"
   }
  },
