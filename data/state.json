@@ -296,7 +296,18 @@
   "946c86b739b7": 1797722458.84498,
   "b57b78757ebf": 1797722458.84498,
   "d7b457944d38": 1797722458.84498,
-  "098536606a9f": 1797722458.84498
+  "098536606a9f": 1797722458.84498,
+  "979543f30b1a": 1797809492.1812139,
+  "24beeccc0e9d": 1797809492.1812139,
+  "6af3b4d25b2c": 1797809492.1812139,
+  "75c41401e9b4": 1797809492.1812139,
+  "b14d185f954a": 1797809492.1812139,
+  "44abcdcc6a81": 1797809492.1812139,
+  "c6386aa5e4f4": 1797809492.1812139,
+  "1f5a45b2a229": 1797809492.1812139,
+  "6f79cfe90817": 1797809492.1812139,
+  "3f0139fc9aed": 1797809492.1812139,
+  "91f8e14497c5": 1797809492.1812139
  },
  "candidates": {
   "9a52a0": {
@@ -3385,6 +3396,126 @@
     "맥도날드"
    ],
    "found_at": 1797722458.84498,
+   "status": "proposed"
+  },
+  "d26f91": {
+   "id": "d26f91",
+   "title": "굽네치킨, 파기름 소스 입힌 신메뉴 ‘파떡치’ 출시…치킨·떡 조합에 매운맛 3단계",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096851",
+   "source": "신아일보",
+   "published": 1797747000.0,
+   "summary": "파떡치는 대파 향을 살린 양념과 오븐구이 치킨, 쌀떡을 함께 구성한 메뉴다. 고춧가루와 마늘, 참깨 등을 볶아 만든 소스를 치킨에 입힌 뒤 오븐에서 한 번 더 구워 풍미를 더했다. 국내산 계육을 사용하고 굽네의 오븐 조리 방식을 적용했다.",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "굽네치킨"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "e59e8e": {
+   "id": "e59e8e",
+   "title": "bhc, 신메뉴 '양념킹' 출시…메뉴 경쟁력 강화",
+   "link": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOLWxHWkppX25TYmFxN2kyR2R5MTFEX3d5cnFvbkhTaXBzUlh6SEpNWVIyT0lMc0lFMEZ2c1FrWGRGdW5FQk5nYVF4YlpTNnBmcExUNHVnNlAyN1Y4aFFoRGNJS0JOSmlJbjZaWFNqUUpxa09qQUVveFdRMkN6Y1RRQV9kZHNsbmFJQmNmaU4zMEYwVlZ5NGlXQWFyZUxZRGloR3Z5WEY3ZEppX3VhN2VaM3VYOXZFakpfLVZvbXNvQ0pHQ1N6dWgydnhlU2h1UzhmQV83V0JXemtWSWxicjVBOWh6NnlTV1pqLXVBT19WbXVGeVpNaVdHRTB2dGVOT092X1kzWGw1MDZ3cG9RdTZGM3pldGNMbHFndnYweFdwYzVGd256a1NpVEpMUnIweHU2b2lyNE5pZnY1VVpCbWlkSEZRNFNLWDdZRWtXVnVlNkx5dHZTS01sc295Q0YteVBvYlZSLThUSFppeGFyZE1jTUo3cDhFV2owZFp1QXpjbVk3bnhiY3QtLWFfcExnWmduX3JZYWNwS09kVHBkZjlDMVJZNlo4X3hhWWZmUk40TVYxb19tTTRWbXVNeGNOMEVRYmV4UFlDVlMtUEszYzJER0hnNmNuQkVidDQwUjJsd19Bek1DMXQ3dmp6Y1I3XzQyTThTSW9nbzlkZVhXV3dsWTRhM0FCbHlNZnM5U0dwNzZZTVMyNVl1QlZoeDlCYkl0VEU0bXEtdmZ5ZVJTbURPS0ZiM0lwcVFBRE5XZDZyLWp6QXI1aW1TQ3d2UFZ4LUQ4czVIcDRpNHV1TS1UVm1JdjF0amJobm1zODNHU2pnbkxqU1ZRY3ZkRkNkcHlTQ0d0OFlURldnZEw0NjJmXzUwc2xoSGloU29wMThiVTA4aWJvUDkxX3NIQi1DRzVjVC10MXdNVHlHc2xFdXVmVEhlOQ?oc=5",
+   "source": "전자신문",
+   "published": 1797755021.0,
+   "summary": "bhc, 신메뉴 '양념킹' 출시…메뉴 경쟁력 강화 전자신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "48bdb5": {
+   "id": "48bdb5",
+   "title": "스타벅스 신상 라떼, 출시 3일 만에 15만잔 팔렸다…일부 매장 품절",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxY21pSlpnSV94cTRtN1k4Y0Q4M0pFZjF1VF9TWkZ6M2FOTnlGVTducHdsT2F1OUZyeUkxMlY2SUJab0tVd0k0NnRQakRIV1FMajdrRS1R?oc=5",
+   "source": "지디넷코리아",
+   "published": 1797754290.0,
+   "summary": "스타벅스 신상 라떼, 출시 3일 만에 15만잔 팔렸다…일부 매장 품절 지디넷코리아",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "9be6ec": {
+   "id": "9be6ec",
+   "title": "맘스터치, 옛날통닭·로스트치킨 출시…치킨 라인업 확대",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHYzhDOHNGd0QzUDZHVkV4aTNJMUZHZ1RyRlE2TTNJSHVLX2xYeElfeS12ZGFoeDVwTTl0dWJhYzh5RzFwaTlWVkRJZjJHMU5YUEc0ag?oc=5",
+   "source": "데일리안",
+   "published": 1797809100.0,
+   "summary": "맘스터치, 옛날통닭·로스트치킨 출시…치킨 라인업 확대 데일리안",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맘스터치"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "c5c55d": {
+   "id": "c5c55d",
+   "title": "파리바게뜨, 크리스마스 케이크 최대 50% 할인 매장 프로모션",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00cS1jZUlfWnhHeUZoTzBqUnBsMl9Vc2N2YV80U2c4bHdGYlJiY0I1NGZRMmEtTVdVdngxSE54VzhsRGszMmRTVnVLZFJXc3Q2LU1MalFLZm8zS0xha1BLUXQwc055Zw?oc=5",
+   "source": "싱글리스트",
+   "published": 1797808475.0,
+   "summary": "파리바게뜨, 크리스마스 케이크 최대 50% 할인 매장 프로모션 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "f0b683": {
+   "id": "f0b683",
+   "title": "버거킹, ‘2026 어워즈’ 프로모션...수상작 최대 40% 할인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jTTVIYVZSSE1oUXNPRlljS0lsbi1Lci1vQ2xtZTBEZ2hGRjZKSWZVWFExMWpVb003SjRXR1Y0YU9mbHV0eFBrRC1IdWJrdjhkLURtWTBTV1VDMmtDQUhzSUVQYlVudw?oc=5",
+   "source": "싱글리스트",
+   "published": 1797807528.0,
+   "summary": "버거킹, ‘2026 어워즈’ 프로모션...수상작 최대 40% 할인 싱글리스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "7f87ec": {
+   "id": "7f87ec",
+   "title": "12월 올영신상위크 기획전 상세 | 올리브영",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96b3BwLXpjSi02TGlkWnVCenZDZ1pQWm1vNzF1TTQ1ZkNVNWttZjFMTDJfUnRIUXJRR3Bn?oc=5",
+   "source": "Howl.link",
+   "published": 1797780224.0,
+   "summary": "12월 올영신상위크 기획전 상세 | 올리브영 Howl.link",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1797809492.1812139,
+   "status": "proposed"
+  },
+  "25b298": {
+   "id": "25b298",
+   "title": "출시 첫날 판매량 3위…스타벅스, ‘리치 밀크 카페 라떼’ 돌풍",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pNTZTYTNkNmkwWTZTWGJEenNiQVJ3cVBtdVFDaE82Z3EyOG95SFo0MVBLS3Vqa0RJX28zWXljR2pvUGdmS0l1NHBvNHM0eFI0bDl0UmxQeW9aMVlUaU5aMHdmQ18?oc=5",
+   "source": "디지털데일리",
+   "published": 1797764455.0,
+   "summary": "출시 첫날 판매량 3위…스타벅스, ‘리치 밀크 카페 라떼’ 돌풍 디지털데일리",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797809492.1812139,
    "status": "proposed"
   }
  },
