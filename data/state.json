@@ -317,7 +317,21 @@
   "d7b237a9bbe4": 1797895660.1106093,
   "8613b458e488": 1797895660.1106093,
   "3874b84e4ab6": 1797895660.1106093,
-  "2a5c8845a25c": 1797895660.1106093
+  "2a5c8845a25c": 1797895660.1106093,
+  "3981099f34d1": 1797982064.3145666,
+  "53bc8b098aaf": 1797982064.3145666,
+  "5217e6b5b104": 1797982064.3145666,
+  "f65e439cf589": 1797982064.3145666,
+  "276d277bbca0": 1797982064.3145666,
+  "7ce143327ac6": 1797982064.3145666,
+  "275e354d3373": 1797982064.3145666,
+  "7a1e50567393": 1797982064.3145666,
+  "9c71e1393662": 1797982064.3145666,
+  "10348951b223": 1797982064.3145666,
+  "88f93bd2c1d8": 1797982064.3145666,
+  "0314f0af9086": 1797982064.3145666,
+  "113a3df1bfe3": 1797982064.3145666,
+  "0026245e74d7": 1797982064.3145666
  },
  "candidates": {
   "9a52a0": {
@@ -3646,6 +3660,127 @@
     "버거킹"
    ],
    "found_at": 1797895660.1106093,
+   "status": "proposed"
+  },
+  "4ff0ed": {
+   "id": "4ff0ed",
+   "title": "메가MGC커피, 매운 라면 품은 크레페 ‘라 크레페 인페르노’ 한정 출시",
+   "link": "https://www.senmoney.co.kr/news/articleView.html?idxno=39603",
+   "source": "센머니 (SEN Money)",
+   "published": 1797925440.0,
+   "summary": "[센머니=현비 기자] 메가MGC커피가 달콤한 디저트로 인식되던 크레페에 강렬한 매운맛을 접목했다. 매운 라면과 통소시지, 모짜렐라 치즈를 담은 시즌 한정 메뉴 ‘라 크레페 인페르노(La Crepe Inferno)’를 22일 전국 매장에 한정 수량으로 선보인다.‘지옥에서 온 크레페’라는 뜻을 담은 라 크레페 인페르노는 익숙한 분식 조합을 크레페 형태로 재해석 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "메가MGC커피"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "6e6845": {
+   "id": "6e6845",
+   "title": "\"술이야? 커피야?\"…스타벅스, 위스키 오크통 숙성 커피 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mYVhBcWdYQmdqU2Z6eXY4UzYxTzV0MEFxUFQyZ0pobkxVNDM5d0libnNpV3RQNlB2WXEzZHF0RV9mYTRDV0kzbnFoR0pBTUFkLVhVMDZQRmE5cC1iRGJv?oc=5",
+   "source": "조세일보",
+   "published": 1797918357.0,
+   "summary": "\"술이야? 커피야?\"…스타벅스, 위스키 오크통 숙성 커피 한정 출시 조세일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "스타벅스"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "51ed6f": {
+   "id": "51ed6f",
+   "title": "더벤티, 네이버페이 제휴 ‘분식 세트’ 할인 행사 진행",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNG1rbUoydXlEbHZ0QjkyZGliRFBaVWxJWnBfRUhXcTR6SDJXelNjbWJnNTdnN2dpNW1IdDNMM1ZyaTVOdWtQVkVINU8tbDFQeVdPWGk5aXZqdXV3ZXZVYkFSYXp2Tk1qb2cwaGdlSEY5dHU3WjUwVk95SGg?oc=5",
+   "source": "비욘드포스트",
+   "published": 1797981170.0,
+   "summary": "더벤티, 네이버페이 제휴 ‘분식 세트’ 할인 행사 진행 비욘드포스트",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "더벤티"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "24f3ac": {
+   "id": "24f3ac",
+   "title": "이디야커피, 겨울 시즌 텀블러 3종 출시",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nWXlxcXhZTUpaRE1pM2luQk9CZjN2NlpkXzJsRU5lbGxGMFNTeEtHV3ZBLWd5SzJQZy1vamN3VkZqN1hqR2VyaEVYcEc5T2Vpem53NnJ1OXEyR2kwTXQ2YkNScmdJSnIyMkh3QWttSUtyOFU?oc=5",
+   "source": "스포츠동아",
+   "published": 1797924530.0,
+   "summary": "이디야커피, 겨울 시즌 텀블러 3종 출시 스포츠동아",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이디야커피"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "13f9b8": {
+   "id": "13f9b8",
+   "title": "명랑핫도그&떡볶이, 덕산 스플라스 리솜점 푸드트럭 오픈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kSkh1R3pFV2FTQWVKTzdyMWRBbWd3X2NVODFpeGl2bFRHbExYcmV3cHhpLWRQbjlmSGdodjRGYjBXUTI3U1dENzJpRkk4LXQ1UFZPV1F3WXNDaDZrS0swcnMxekZGN2hlM05kc9IBcEFVX3lxTE1IaTNwWFdLRW1oWWJJbVRicTZmYTBfemhteExpNWV6NXVHTVJYWEk5TjV6cFNtLVI4YklNeDgyMTlMS2lMelNSek82UkY1TjVJUlVQZDdsVFZrMmNTVU1UVWRkeVJMdDFIT0FpZFY5cVo?oc=5",
+   "source": "이넷뉴스",
+   "published": 1797923692.0,
+   "summary": "명랑핫도그&떡볶이, 덕산 스플라스 리솜점 푸드트럭 오픈 이넷뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "명랑핫도그"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "29f3a4": {
+   "id": "29f3a4",
+   "title": "크리스마스 강자 해리포터 콜라보 러시...빙그레·오설록·공차 참여",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UNWpuWGx0cks5cjJQcWdzbGdKaWd6QlA0MURDTGdRY2cxa1BqNDBLZ25pZ0t1cXJuSzljTGtRZXNUYWkyejYydXBvcUozUnBwNTZHQXFqR0ZxZjVxUXY1Yno3aU9KUTlfVW5qdFN5WErSAXRBVV95cUxOaDBLakZSVlkzZ2x6YTJFbWxSTTdLWGVjNE50NlZ6NlZIZkhmM2pCNmhkUU44ZGZ0Q3N0OXJDTXRTVUNQOFhHLUc3Vmh4am1WZjcyQlRvRUUxM1hmZHRzQXdsaS02TnhsSV9FcVRqcjhSS0JHaQ?oc=5",
+   "source": "뉴스워커",
+   "published": 1797923427.0,
+   "summary": "크리스마스 강자 해리포터 콜라보 러시...빙그레·오설록·공차 참여 뉴스워커",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "공차"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "5244b0": {
+   "id": "5244b0",
+   "title": "배리웨이 ‘프루틴칩’, 출시 첫날 올리브영 전체 랭킹 1위…단백질 간식 시장 돌풍",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXI2OEFZSlJEUHU3Q1FEYlFXWXlzWkFkQzFmU0dQeFBkNEw1c3BTejhvSjZXQVp0bnBkeDM3XzNKd0oybU03ZGJBN2JFMmVKVkxXdXZuX0dhb0dPZEFWVk5GYjZuSHlwVk1MUWFEUmFTMUFrUEtDZVZDUUlISFNtUTBubGZ6ZHpmVk9QZ1Z3?oc=5",
+   "source": "뷰티트래블뉴스",
+   "published": 1797921482.0,
+   "summary": "배리웨이 ‘프루틴칩’, 출시 첫날 올리브영 전체 랭킹 1위…단백질 간식 시장 돌풍 뷰티트래블뉴스",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "61517d": {
+   "id": "61517d",
+   "title": "[위클리오늘] 배스킨라빈스, 크리스마스 아이스크림 케이크 24종 출시…쿠키·모찌·샤베트로 차별화",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYVZmTU1GdTJSRUxsRHlXU0RXSDZIdkRxS2RHYVlkMDlrbDhpbGpsMzUxeDNjUzhrYU5QbzFGWXdsSjM2QWF0bXRMRmQ5RnlwYXZoUUpDZFJCeWl2eDdCb3YyamNoSVlfblRlNHFfVQ?oc=5",
+   "source": "위클리오늘",
+   "published": 1797921211.0,
+   "summary": "[위클리오늘] 배스킨라빈스, 크리스마스 아이스크림 케이크 24종 출시…쿠키·모찌·샤베트로 차별화 위클리오늘",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "배스킨라빈스",
+    "클리오"
+   ],
+   "found_at": 1797982064.3145666,
    "status": "proposed"
   }
  },
