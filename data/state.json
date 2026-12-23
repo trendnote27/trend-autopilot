@@ -331,7 +331,28 @@
   "88f93bd2c1d8": 1797982064.3145666,
   "0314f0af9086": 1797982064.3145666,
   "113a3df1bfe3": 1797982064.3145666,
-  "0026245e74d7": 1797982064.3145666
+  "0026245e74d7": 1797982064.3145666,
+  "07b0fcb9d003": 1798068570.0660264,
+  "3d7731bb663d": 1798068570.0660264,
+  "ae5c4b8ca823": 1798068570.0660264,
+  "8b5e9f422eec": 1798068570.0660264,
+  "d70ffbbc619e": 1798068570.0660264,
+  "d62d35191463": 1798068570.0660264,
+  "266d0b88d16f": 1798068570.0660264,
+  "f996d8cbb9bf": 1798068570.0660264,
+  "7ed64cb108a6": 1798068570.0660264,
+  "b2296be0cadb": 1798068570.0660264,
+  "d4d33188a771": 1798068570.0660264,
+  "bc4d666836e3": 1798068570.0660264,
+  "125b67ceb248": 1798068570.0660264,
+  "925e1afe8ecd": 1798068570.0660264,
+  "b3694b2efc93": 1798068570.0660264,
+  "1178bedf1e8e": 1798068570.0660264,
+  "695dbb51b8c7": 1798068570.0660264,
+  "f07896915f97": 1798068570.0660264,
+  "4afc54c751e5": 1798068570.0660264,
+  "fc9400b10184": 1798068570.0660264,
+  "3a40653e9bab": 1798068570.0660264
  },
  "candidates": {
   "9a52a0": {
@@ -3781,6 +3802,127 @@
     "클리오"
    ],
    "found_at": 1797982064.3145666,
+   "status": "proposed"
+  },
+  "eebe0c": {
+   "id": "eebe0c",
+   "title": "토리든, 올리브영 해리포터 콜라보 캠페인 참여···‘골든 스니치’ 담은 한정판 에디션 출시",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YdG5JOFRfdWtJY0htVmFZRWxMVW93aHhneHloUVRKcmdBWmtUNmtzWEpCV3ZrRzREdk1WWjhpc3BRdFA3QTJGQ2RtZlJFekp2Z2RvQXBTMXJ0ekcybUHSAWNBVV95cUxON2U5alpJOWtpSkxMbkMtZ05reG1ncUxoX3ZhMEx0LXFYSVAzUDZvcktXM0NfdVRDMTJlRTN1ajdsa0lsMVdNbWYwQWpMRHduMnE4Wi1VenBvTzROcUxVSE5vaGs?oc=5",
+   "source": "스포츠경향",
+   "published": 1798050540.0,
+   "summary": "토리든, 올리브영 해리포터 콜라보 캠페인 참여···‘골든 스니치’ 담은 한정판 에디션 출시 스포츠경향",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영",
+    "토리든"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "9c23d8": {
+   "id": "9c23d8",
+   "title": "피자헛 크리스마스 홈파티 특별세트 최대 49% 할인…한정판 접시·콜라 증정",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmNi1LXzJ0dUh1RUkzX1NkTGU2c2Z5TVMzbElLZGN0bGtYMm1GR2dOWG0zUmlWa0Z2eDlZWjFqWVppQ0pTYUhaSjBCRDdBeFdkTDhBTndB?oc=5",
+   "source": "와우투데이",
+   "published": 1798038186.0,
+   "summary": "피자헛 크리스마스 홈파티 특별세트 최대 49% 할인…한정판 접시·콜라 증정 와우투데이",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "피자헛"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "3d5705": {
+   "id": "3d5705",
+   "title": "[유통街] 올리브영, ‘해리포터’와 새해 컬래버…230종 출시·전국 팝업 운영",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5RFR2bllmX25jUFRlT1VuUzhZaWhwZlYxYlNTYjRPUXg1aGJFdmlWZUs4UVMzS3FfZ1ZPRlRMODhRaHZNZ29aZW8xeHdWc2VpeGZDS1NqdXZaeF8zLVJla2hqRDfSAWhBVV95cUxQcE5JTy1yVEpxSVNGZTAyMTF0UjVBelUyNjJ6a0Via1czQ1hWR3lqZ0I2RDY3cEhzTkY4bHd1NU5jZDVxak5SQ25xREtYTzl0RUdRNHMyT1lyVXNqUktUTTlmNGxsaS1sTA?oc=5",
+   "source": "경인방송 뉴스",
+   "published": 1797984656.0,
+   "summary": "[유통街] 올리브영, ‘해리포터’와 새해 컬래버…230종 출시·전국 팝업 운영 경인방송 뉴스",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "6fe9b3": {
+   "id": "6fe9b3",
+   "title": "12월 22일 신규 오픈! 성심당·네이버페이 2만 원에 롯데리아 1+1까지 위기브 연말 이벤트 5선",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQzVaWVBfeXZnbUdfMzJuUGZfYWI4YlBLcGZVaXlVUnBDX0taOTVKN3g1ZzhoMl90Q2Z2NjhlaGFMeGZGX3FMcDJnZjhfajNQV01fbGZR?oc=5",
+   "source": "고향사랑기부제 위기브",
+   "published": 1798035495.0,
+   "summary": "12월 22일 신규 오픈! 성심당·네이버페이 2만 원에 롯데리아 1+1까지 위기브 연말 이벤트 5선 고향사랑기부제 위기브",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "롯데리아"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "c49d80": {
+   "id": "c49d80",
+   "title": "마리엔메이, 동남아 공략 박차…토리든, 해리포터 한정판 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EY1RNa1FjVjBNNVdld0tKR1Fab0VKNFhGNVRVVi0xOWN0UGV5WTMycmNXM0N0TWtoQXd3TGJUZW1KdXc0bVRpRWxNcEtZTDI1MGdyUWg0cFFsbGlWOHltNHJGczdPUQ?oc=5",
+   "source": "싱글리스트",
+   "published": 1798029019.0,
+   "summary": "마리엔메이, 동남아 공략 박차…토리든, 해리포터 한정판 출시 싱글리스트",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "토리든"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "f1e4cb": {
+   "id": "f1e4cb",
+   "title": "도미노피자, 연말 포장 할인 행사…겨울 신메뉴도 대상",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwaHAzd1hzZFcwYThORHROQkZlcW5SUTRHZEcxelFmZ1gyVUdpazN5bE5SdklUakxRV1V0SWdHRUFUSU9oMm1CcFV3aGo1Y0dPdGZfcDZVOUdnWUVORUFRMVpaX1F4OVhOZ2NPNV9nWXFuM3Jtc0JaNQ?oc=5",
+   "source": "로이슈",
+   "published": 1798018168.0,
+   "summary": "도미노피자, 연말 포장 할인 행사…겨울 신메뉴도 대상 로이슈",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "도미노피자"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "85420e": {
+   "id": "85420e",
+   "title": "올리브영 5% 할인·호텔 최대 34%↓⋯코리아그랜드세일 특수 잡아라",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qMEM0UnN3bURZWTJZcXprWWZHbm9NNWZ6MlY3dVUzdUprZ3VjczVheG9xejI3d2I4Qm5OMFBCZWxRQXZGajY5di1VZXRHZ2tLd3N5LQ?oc=5",
+   "source": "이투데이",
+   "published": 1798006800.0,
+   "summary": "올리브영 5% 할인·호텔 최대 34%↓⋯코리아그랜드세일 특수 잡아라 이투데이",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798068570.0660264,
+   "status": "proposed"
+  },
+  "a2e3a4": {
+   "id": "a2e3a4",
+   "title": "모다모다, 12월 올영세일 매출 200% 증가 '블랙샴푸10' 품절 행렬",
+   "link": "https://www.msn.com/ko-kr/lifestyle/other/%EB%AA%A8%EB%8B%A4%EB%AA%A8%EB%8B%A4-12%EC%9B%94-%EC%98%AC%EC%98%81%EC%84%B8%EC%9D%BC-%EB%A7%A4%EC%B6%9C-200-%EC%A6%9D%EA%B0%80-%EB%B8%94%EB%9E%99%EC%83%B4%ED%91%B810-%ED%92%88%EC%A0%88-%ED%96%89%EB%A0%AC/ar-AA2kdTVS",
+   "source": "스포츠경향 on MSN",
+   "published": 1798027860.0,
+   "summary": "헤어케어 브랜드 모다모다(대표 배형진)가 ‘12월 올영세일’에서 직전 행사 대비 매출이 200% 증가했다고 23일 전했다. 올영세일에서는 대표 제품인 블랙샴푸10을 비롯해 버블샴푸와 헤어 타투 브러쉬 등 새치케어 제품군이 실적을 견인했다. 매일 감는 샴푸부터 국소 부위에 바르는 브러쉬까지 다양한 형태의 제품이 고른 판매 성과를 거뒀다. 매출 1위 제품은 ‘ ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798068570.0660264,
    "status": "proposed"
   }
  },
