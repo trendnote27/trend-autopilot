@@ -375,7 +375,15 @@
   "99f75f565f5e": 1798241271.2261388,
   "cf136bf732bb": 1798241271.2261388,
   "d5f7598098ed": 1798241271.2261388,
-  "0ee6f8ac7174": 1798241271.2261388
+  "0ee6f8ac7174": 1798241271.2261388,
+  "622b15dc53b5": 1798327430.3209295,
+  "e52603e9f0e5": 1798327430.3209295,
+  "005ced144442": 1798327430.3209295,
+  "36661320408e": 1798327430.3209295,
+  "466278b6c503": 1798327430.3209295,
+  "d6ba5465854a": 1798327430.3209295,
+  "04f0a048f4a0": 1798327430.3209295,
+  "fb74ed2e9263": 1798327430.3209295
  },
  "candidates": {
   "9a52a0": {
@@ -4188,6 +4196,127 @@
     "도미노피자"
    ],
    "found_at": 1798241271.2261388,
+   "status": "proposed"
+  },
+  "69b2f2": {
+   "id": "69b2f2",
+   "title": "클리오, 올리브영 해리포터 콜라보 에디션 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SRHViVVRRRGM3RTAtUHFmb1FUWWRULWhpcVdYMWo5b1J2LUpGczFqRDN1UEJrRWZGRFJ3dWZvVDdwTzBBUnVvd1JCYlBlNHBkU1Fra041NEhaTXc4OFdiOUJPdUJVZUZUcnU4?oc=5",
+   "source": "주간신문씨엠엔",
+   "published": 1798283511.0,
+   "summary": "클리오, 올리브영 해리포터 콜라보 에디션 출시 주간신문씨엠엔",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영",
+    "클리오"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "2d78d7": {
+   "id": "2d78d7",
+   "title": "모다모다, 12월 올영세일 매출 200% 증가",
+   "link": "https://www.cmn.co.kr/sub/news/news_view.asp?news_idx=52001",
+   "source": "CMN(Cosmetic Mania News)",
+   "published": 1798254360.0,
+   "summary": "[CMN] 헤어케어 브랜드 모다모다(대표 배형진)가 ‘12월 올영세일’에서 직전 행사 대비 매출이 200% 증가했다고 지난 23일 밝혔다. 이번 올영세일에서는 대표 제품인 블랙샴푸10을 비롯해 버블샴푸와 헤어 타투 브러쉬 등 새치케어 제품군이 실적을 견인했다. 매일 감는 샴푸부터 국소 부위에 바르는 브러쉬까지 다양한 형태의 제품이 고른 판매 성과를 거뒀다.",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "af2069": {
+   "id": "af2069",
+   "title": "맥도날드 행운버거 28일 출시…구매당 100원 기부",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1M05JVkhCN19SdGhIYXRNOW1JdmxZWXgtUFQyUndyaFo3ZkprNmxybEl3ZklPQ1ZkTkxEdXEwWkpxRkhwMjNKSnNqQQ?oc=5",
+   "source": "재경일보",
+   "published": 1798281637.0,
+   "summary": "맥도날드 행운버거 28일 출시…구매당 100원 기부 재경일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "b23e9f": {
+   "id": "b23e9f",
+   "title": "[연예] 맥도날드, '행운버거' 출시... 캠페인 모델에 에스파 카리나 선정 [공식] : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JS2xsU0hNcmY0RFY4NHFJSm9iRDdRWUZNQ2dWSjl5elhNSW1iaDVKZS0xMy13emVodjV3?oc=5",
+   "source": "Howl.link",
+   "published": 1798264633.0,
+   "summary": "[연예] 맥도날드, '행운버거' 출시... 캠페인 모델에 에스파 카리나 선정 [공식] : 네이버 블로그 Howl.link",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "89ee2d": {
+   "id": "89ee2d",
+   "title": "올리브영N 성수 어워즈 팝업 28일 마감…트렌드팟은 27일 먼저 종료",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuM3I3d1ZkNHlOYlBOc2tvSl9iVkNLN1k2V2VPUU9QNzVza3VvdTFGeGhkUHhqZkxQWmVYQzdTSUVQZVBManNaWTc1dThVc0ZNazhPSHdoQW9mNFNkcjI5WUw3NjA5aUdRSWlR?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": 1798256430.0,
+   "summary": "올리브영N 성수 어워즈 팝업 28일 마감…트렌드팟은 27일 먼저 종료 https://www.diarypoint.com/",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "37d5c8": {
+   "id": "37d5c8",
+   "title": "와퍼부터 롱치킨버거까지…버거킹, 연말 메뉴 할인 행사",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yS3RKWEs3WjRZRndocTAyUF9KT2xBelRoV1RIYWtWVXlQUkI4Y2hLTENDRVNicjMwTmY2aUJhcnNUMG51eTZaTjh3cmZOa25kQmdScjMxVHd1S252eFpWM2Z0VTY3S00zUXR1Uk8tS1E?oc=5",
+   "source": "신아일보",
+   "published": 1798254600.0,
+   "summary": "와퍼부터 롱치킨버거까지…버거킹, 연말 메뉴 할인 행사 신아일보",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "버거킹"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "ca3e7a": {
+   "id": "ca3e7a",
+   "title": "올리브영 ‘올리브베러’ 8호점 홍대 오픈… 역대 최대 240평 4개 층엔 무엇이 있나",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSZVVQRG8zVl81TFlYT3RQb2poN0F6dV8xOHJwWHozU1Nrb3lEZUd1Ty1fdlczQ1J6eDF4UHVaOVFvRnUzX3dZSHppa1l1eUgzV1ctRGQ2MWw4Szk0dUNUdTRQYjJCMWpBdDFJ?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": 1798252920.0,
+   "summary": "올리브영 ‘올리브베러’ 8호점 홍대 오픈… 역대 최대 240평 4개 층엔 무엇이 있나 https://www.diarypoint.com/",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798327430.3209295,
+   "status": "proposed"
+  },
+  "23c897": {
+   "id": "23c897",
+   "title": "4400만회 조회수 ‘이순채 효과’…이삭토스트 매출 ‘껑충’",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45ZW9IdDdCSnA2RU5XOEpJR01zanJ6S0NBRV9EemdDQXNxZVJ5UmdMQ1dKZE96a3hhNXc5MS1UbDFuZTdFZ3AxbXMxT2wzRjc0?oc=5",
+   "source": "문화일보",
+   "published": 1798327054.0,
+   "summary": "4400만회 조회수 ‘이순채 효과’…이삭토스트 매출 ‘껑충’ 문화일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "이삭토스트"
+   ],
+   "found_at": 1798327430.3209295,
    "status": "proposed"
   }
  },
