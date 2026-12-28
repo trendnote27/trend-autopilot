@@ -396,7 +396,17 @@
   "33fa39dbe067": 1798413915.8563623,
   "028ed297bc9c": 1798413915.8563623,
   "79f6d6d1298c": 1798413915.8563623,
-  "b0355498c063": 1798413915.8563623
+  "b0355498c063": 1798413915.8563623,
+  "fda517404459": 1798500720.7664242,
+  "9e923618d215": 1798500720.7664242,
+  "55101b7a074e": 1798500720.7664242,
+  "988c1e4210d7": 1798500720.7664242,
+  "12be8cedca9c": 1798500720.7664242,
+  "fe13681f08c2": 1798500720.7664242,
+  "3f8e1aae5eff": 1798500720.7664242,
+  "609c6c95e3d0": 1798500720.7664242,
+  "06cef097d241": 1798500720.7664242,
+  "102f0d6c86d8": 1798500720.7664242
  },
  "candidates": {
   "9a52a0": {
@@ -4450,6 +4460,127 @@
     "롯데리아"
    ],
    "found_at": 1798413915.8563623,
+   "status": "proposed"
+  },
+  "7f578b": {
+   "id": "7f578b",
+   "title": "키엘, ‘조앤프렌즈 스페셜 에디션’ 올리브영 선출시...홍대타운점 팝업 오픈",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLOVk3R2t4N0hvdzVNTFlkVnZINWVNSzN0bHk2RWNWbVFlNXhzSWMyUlJueUxnZjVaVXdiU2NRTFlsWlFiRU9yR3luanlJbVpJRWRFRGZ1LVJ5SXAtWFNjQUc5N001R0VMUm1JamtHN0dDMnZMT25jQVEyemw?oc=5",
+   "source": "글로벌에픽",
+   "published": 1798449300.0,
+   "summary": "키엘, ‘조앤프렌즈 스페셜 에디션’ 올리브영 선출시...홍대타운점 팝업 오픈 글로벌에픽",
+   "origin": "google",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "f69efc": {
+   "id": "f69efc",
+   "title": "어뮤즈, 올리브영 x 해리포터 콜라보 캠페인 통해 한정판 ‘해리포터 에디션’ 퍼퓸 출시",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3BwTmJPMnVIYXB0M0hYLThHV2Y5c1daR0JQcXhMSUpManEtbFZZMXdaZXdoNzh0UDI4dTdrT1RZckF3T2FmOC1RZWx2a2lMSTFMdXVWeGRfZWl3QTB3LTB4cjlCT21oc3hJTDZINnRQOGVqXzFOZldMa0hsbFJlZnZ5UjRiMER5N1Zyb0JiLTJiRGxmTlE?oc=5",
+   "source": "신세계그룹 뉴스룸",
+   "published": 1798420268.0,
+   "summary": "어뮤즈, 올리브영 x 해리포터 콜라보 캠페인 통해 한정판 ‘해리포터 에디션’ 퍼퓸 출시 신세계그룹 뉴스룸",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영",
+    "어뮤즈"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "ed94f6": {
+   "id": "ed94f6",
+   "title": "클리오, 호그와트행 설렘을 담은 해리포터 콜라보 에디션 출시",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUGszUDgwZXJabTRiRFlqXzNWNTcwd0lWWlpGT1MyTm9hRU9uQUtOcTFVVzZqZjI4V1AydkM0TXZ2dkx4bUh4S0VtTEdGS2hwcEg3S09faF8wamtEb1JLdFNiTnNZZTZhN2c?oc=5",
+   "source": "뉴스에이",
+   "published": 1798480386.0,
+   "summary": "클리오, 호그와트행 설렘을 담은 해리포터 콜라보 에디션 출시 뉴스에이",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "클리오"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "a4bf46": {
+   "id": "a4bf46",
+   "title": "투썸플레이스 겨울 딸기 시즌 개막…생딸기 주스·라떼 10% 할인 쿠폰 증정",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rcklVUUNoNTA2aHQzalFYalZnNjBMMGhQZ1Rndm5xM0FKaXpNdklMenhRNFAzQ0ZZWjZhUG4zdVRjMnhoLURka2FkNThhU2RoOVg1bjZR?oc=5",
+   "source": "와우투데이",
+   "published": 1798470496.0,
+   "summary": "투썸플레이스 겨울 딸기 시즌 개막…생딸기 주스·라떼 10% 할인 쿠폰 증정 와우투데이",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "투썸플레이스"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "b5a20c": {
+   "id": "b5a20c",
+   "title": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…31일 올리브영 판매",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByejB4S25UbVp1YnJHdURUdlJTSFk5YjFWem5iOUpvdktXOG9kOFpPWTJ2dU83dUlQLVpVbl81VDlVdU1FMXZZU1QtWS1hMWFNZW13UVFnSzRLQ1VtN2MxdmtYVTlqRkNzOVE3Si1B?oc=5",
+   "source": "국제뉴스",
+   "published": 1798453498.0,
+   "summary": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…31일 올리브영 판매 국제뉴스",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "ceec6d": {
+   "id": "ceec6d",
+   "title": "지드래곤 캐릭터 ‘조앤프렌즈’ 키엘과 협업…31일 올리브영 한정판 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZ2VlOEVRbnZnWFNBSVhJWkNhU3lSSXF6MnNnWV9WNDhWUS1DMXhBd3dNZ3poaEJLMGd3M25TZVhoWUJwT2dZZFJYa2FTNDVWZ0tQZ1lIcEpadDNzZXdSX0lEcDF4b3Rwa1F3?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": 1798452180.0,
+   "summary": "지드래곤 캐릭터 ‘조앤프렌즈’ 키엘과 협업…31일 올리브영 한정판 출시 https://www.diarypoint.com/",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "c72dac": {
+   "id": "c72dac",
+   "title": "[유통 레이더] KT&G·bhc·다이소몰, 소비자 접점 확대… 한정판 출시·치킨 나눔·회원 1000만",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iTklFb2xkUHdzVVZMOG5xWFNiODh4X2tyUVZZc2RLX0pkMG9LdFE4Z1AtSFVEVEpHUjNocWtUWTc1ZDRqTWo3SkFQckZVQ0pYRDk2eA?oc=5",
+   "source": "더밸류뉴스",
+   "published": 1798431099.0,
+   "summary": "[유통 레이더] KT&G·bhc·다이소몰, 소비자 접점 확대… 한정판 출시·치킨 나눔·회원 1000만 더밸류뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "c60b08": {
+   "id": "c60b08",
+   "title": "맥도날드, 시즌 한정 메뉴 ‘행운버거’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OQy1VX0lmTXJ1QTNQVVZvSUtBdV9SYldkUmZCTEc1dTVycUFScjA5V1l1dGJNTG5ZRE5yUGtaTjV1NGtIR0EyV1AwUjRITTVXWTJyOFB3?oc=5",
+   "source": "헤럴드경제",
+   "published": 1798424390.0,
+   "summary": "맥도날드, 시즌 한정 메뉴 ‘행운버거’ 출시 헤럴드경제",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "맥도날드"
+   ],
+   "found_at": 1798500720.7664242,
    "status": "proposed"
   }
  },
