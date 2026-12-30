@@ -406,7 +406,21 @@
   "3f8e1aae5eff": 1798500720.7664242,
   "609c6c95e3d0": 1798500720.7664242,
   "06cef097d241": 1798500720.7664242,
-  "102f0d6c86d8": 1798500720.7664242
+  "102f0d6c86d8": 1798500720.7664242,
+  "5aac53b0005b": 1798600556.6783338,
+  "19067bebf921": 1798600556.6783338,
+  "60efb762333c": 1798600556.6783338,
+  "2454105ff84d": 1798600556.6783338,
+  "7ed7d873534f": 1798600556.6783338,
+  "eae1b9a80178": 1798600556.6783338,
+  "7275efa318e8": 1798600556.6783338,
+  "9884dd3595eb": 1798600556.6783338,
+  "990dd410e04c": 1798600556.6783338,
+  "f85528739fe2": 1798600556.6783338,
+  "348ff9567fed": 1798600556.6783338,
+  "c770b72ce680": 1798600556.6783338,
+  "f0a6b07c5070": 1798600556.6783338,
+  "2cb55b1f0136": 1798600556.6783338
  },
  "candidates": {
   "9a52a0": {
@@ -4581,6 +4595,127 @@
     "맥도날드"
    ],
    "found_at": 1798500720.7664242,
+   "status": "proposed"
+  },
+  "60d2b0": {
+   "id": "60d2b0",
+   "title": "일리윤, 해리포터 콜라보 에디션 3종 한정 출시…12월 31일 올리브영 판매",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zaGFBR2cwcThoSHZDdVBmZXpfenp0OGc2dEJQNVVEcGhCRnhSRWNWdjkwSWRNd1Bjb2JZUE9TSkcwV29kdHlNa1NhZ0Y5LUI3REFNN0ZHdUQyMVR4LV9WOFU2dWdYblVZbjFfTkJfOA?oc=5",
+   "source": "뉴스퀘스트",
+   "published": 1798591469.0,
+   "summary": "일리윤, 해리포터 콜라보 에디션 3종 한정 출시…12월 31일 올리브영 판매 뉴스퀘스트",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "f16644": {
+   "id": "f16644",
+   "title": "[오늘의 신상품] 맘스터치, 무한도전 콜라보 세트 출시 外 대상·신세계까사·파리바게뜨",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETEEtcWg0a1lmSGFCNlFlSG9OWk0yNElnRkxwODdGcG9OR2F3ZFpqZHA5UTA2ZVB2N2dVS1VQbUgtRmFPOGJvVnR5U0NjcEl1cGFaSGRtWmxMX09PR203aXdCYUtQSXhOVkw2OdIBcEFVX3lxTFBHUDU1bUtQd0VRNjBOUnF5SUZvVEZPYzJ6VGk4THpBZHBheDg1YmJmalQ1TUhfUmFuTHo4YkZYbUtSNzhXVEVUc1BUSUw1TmZKMWhUaG5qS3FhOUxXZHJpOUlQWkxsdHFteUJkQzBia2s?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1798533773.0,
+   "summary": "[오늘의 신상품] 맘스터치, 무한도전 콜라보 세트 출시 外 대상·신세계까사·파리바게뜨 글로벌경제신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨",
+    "맘스터치"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "4e40be": {
+   "id": "4e40be",
+   "title": "맘스터치, ‘무한도전’과 두 번째 협업...신메뉴 버거 3종·굿즈 세트 출시",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612291033014002204ead0791_7",
+   "source": "thepowernews",
+   "published": 1798514160.0,
+   "summary": "[더파워 진병두 기자]맘스터치가 신메뉴 버거 3종에 한정판 굿즈를 묶은 기획 세트를 내놨다. MBC 예능 프로그램 ‘무한도전’과 손잡은 두 번째 협업으로, 2027년 2월 22일까지 진행된다.주제는 ‘2027 무도키즈 운수대통 프로젝트’다. 무한도전의 ‘관상 특집’을 새해 출세와 행운을 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "맘스터치"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "1f21d6": {
+   "id": "1f21d6",
+   "title": "뚜레쥬르, 양의 해 맞아 ‘상하목장’과 컬래버레이션 신제품 출시",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOeGgtVDlCN3lMZldzZHVFM21KendVLUd1Nk9LUGxNa1prbmpjNm02U1RQMjJFcnVTQTNrekdRaW5ONVpvMGxiVUoxeDc3MzluTFl1amg2TExJU19JaDV1SzdBM29rY0lBZWkya3FYWnBxWEYzdXk4d3VQRDBhQ1hNa3pxSW5ib0hmV0NqeGtic1d4ekNSUGJfLWxHb0M3N3FOY1Jkd1dNSi1rMmxJUGE1SkhXWG5hN3pvRERWVmZWZUVvYWhQVVpOQVhkTHhRNlZpSlE5V2VzZGFjTlBmY1hwYVR3OTNoTjhsV0J3RE1ZeVNCVjZZVDl0NGxjSGdOQjgyeFRTZXJ4aEpKVFNYQnc1WWlWdTlQLTM4ZEdCZTkxTzJFOTd5Y2c?oc=5",
+   "source": "CJ 뉴스룸",
+   "published": 1798595174.0,
+   "summary": "뚜레쥬르, 양의 해 맞아 ‘상하목장’과 컬래버레이션 신제품 출시 CJ 뉴스룸",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "뚜레쥬르"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "f15d3f": {
+   "id": "f15d3f",
+   "title": "코스알엑스, 가나디와 두 번째 협업…31일 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUzFBZnBuRmN6LTMtZzN0b2I5VW5OeElwRzFaS1dkODVvRDVFcFZLWjBoZDhsY1ZyVDRkM0RjQnNUek90bl95c2pHUjBlZzZTTlJEVVpDcS1XN1dURzFnb0tCXzhtRExjWUp4OThsbFZrQlNyNlE?oc=5",
+   "source": "어패럴뉴스",
+   "published": 1798592278.0,
+   "summary": "코스알엑스, 가나디와 두 번째 협업…31일 한정 출시 어패럴뉴스",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "코스알엑스"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "f5ab3f": {
+   "id": "f5ab3f",
+   "title": "KFC, 폼폼푸린 협업 신메뉴 ‘올댓치즈’ 1월 5일 출시…총 6종",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91VERaTXAySkxERlA5LXJsYU1yOHhNZUNjQWQya18zZFdXR2RkXzk5SEUtd043WlMteHJFdUNrdFR2c01MeEl0bDJQLUROWk04ZWVESEZ0b19Ganp3OGRmQzYxVk1FOWk4b2NZ?oc=5",
+   "source": "내외경제TV",
+   "published": 1798591045.0,
+   "summary": "KFC, 폼폼푸린 협업 신메뉴 ‘올댓치즈’ 1월 5일 출시…총 6종 내외경제TV",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "d63b73": {
+   "id": "d63b73",
+   "title": "양으로 변신한 춘식이를 가방에 쏙! 파리바게뜨, ‘춘식이 행복 키링 세트’ 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hbjZidjEyajZ1WVN3SVBnWllJY2NIbE1FLTdGSFBBRmJPZldXRTUtRWFOeUFtRlFIeFF4cllIYkxObkVGYThaT19wa1JzekFTSWRQT2x6QmNMVHRfOUwxS2tyRC1Wdw?oc=5",
+   "source": "자유방송",
+   "published": 1798566000.0,
+   "summary": "양으로 변신한 춘식이를 가방에 쏙! 파리바게뜨, ‘춘식이 행복 키링 세트’ 한정 출시 자유방송",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "6f8cb1": {
+   "id": "6f8cb1",
+   "title": "KFC, 산리오 인기 캐릭터 ‘폼폼푸린’ 신메뉴 6종 출시 예고... 라인업·출시일은?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRDdiRFVBVUZzbWVfODNTcU9tQWhlX0Vpcm42ZFRSNnlqcHZEU2FxWkJ2MXl5R0k2bGs0MnB6MkpObGVxS09oLWZqbHFBRVQxdTR1RlNlVFVheno0YmJTWUNrckJjOWR3S1E?oc=5",
+   "source": "금강일보",
+   "published": 1798534580.0,
+   "summary": "KFC, 산리오 인기 캐릭터 ‘폼폼푸린’ 신메뉴 6종 출시 예고... 라인업·출시일은? 금강일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1798600556.6783338,
    "status": "proposed"
   }
  },
