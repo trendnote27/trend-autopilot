@@ -420,7 +420,17 @@
   "348ff9567fed": 1798600556.6783338,
   "c770b72ce680": 1798600556.6783338,
   "f0a6b07c5070": 1798600556.6783338,
-  "2cb55b1f0136": 1798600556.6783338
+  "2cb55b1f0136": 1798600556.6783338,
+  "e5bea3f42fa1": 1798687540.6797273,
+  "bc7aece43c7d": 1798687540.6797273,
+  "9c70caa5ab78": 1798687540.6797273,
+  "dd5ddeeab304": 1798687540.6797273,
+  "193a77a72c2e": 1798687540.6797273,
+  "f61e29aa716b": 1798687540.6797273,
+  "092116744a57": 1798687540.6797273,
+  "39f22da2248c": 1798687540.6797273,
+  "46fd95fd2f3e": 1798687540.6797273,
+  "712fc6f3b98e": 1798687540.6797273
  },
  "candidates": {
   "9a52a0": {
@@ -4716,6 +4726,128 @@
     "KFC"
    ],
    "found_at": 1798600556.6783338,
+   "status": "proposed"
+  },
+  "4c9365": {
+   "id": "4c9365",
+   "title": "파스쿠찌, 2027 딸기 시즌 신메뉴 6종 출시…예예 작가 협업·최대 20% 할인",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZeTdiSFdYTXJEQWF5OGpKLUNybzFGZ29yNDFRNWx6OWs1ZTdya2UwT1NySmlOWHJmZlFoSVEwT0ViRnp4QTVxZ096N202aEtZak5PTmR3?oc=5",
+   "source": "와우투데이",
+   "published": 1798643204.0,
+   "summary": "파스쿠찌, 2027 딸기 시즌 신메뉴 6종 출시…예예 작가 협업·최대 20% 할인 와우투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파스쿠찌"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "218dc5": {
+   "id": "218dc5",
+   "title": "[오늘의 신상품] 일리윤, 해리포터 콜라보 에디션 3종 출시 外 LG생활건강·차지·오비맥주·하림·파리바게뜨",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FQUZmdExmSzFBT3g3N2l1V0ZNSENseFNYOFRYSjR5bHE3cnp2NmYtVWU4TS05VXkzTEl0emI5UTlNa0x6d3hZSV9ORVJkdkNTYWJDaHVnUlVPakxjR1Z3dG9NLWgwYmtvc0VsR9IBcEFVX3lxTE1rbU15MGdqajBScEtRc01LaURqbHVJaEIwZlQzZmY4ZmN6aU5QSUw2eGhZR00xZjA5azFZSHJYMEQ2UExZT3NXVmZ5Sk84YjlCNVZBMG04c0NzWU9hbDFqWlNobFR3cmxFVVVrc0lzRF8?oc=5",
+   "source": "글로벌경제신문",
+   "published": 1798616135.0,
+   "summary": "[오늘의 신상품] 일리윤, 해리포터 콜라보 에디션 3종 출시 外 LG생활건강·차지·오비맥주·하림·파리바게뜨 글로벌경제신문",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "fd8436": {
+   "id": "fd8436",
+   "title": "[오늘의 신상] 삼립·배스킨라빈스·스타벅스, 새해·겨울철 수요 겨냥 신제품 출시",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84WXE3UWhOUEFMSkt0aXZiYk1RQ0JNYTB4WFVzaFRKU1VIaXVxWW1LZGNGRmI2MjhFdUlqTlM0ekprdTBFV3VyNVBpQlpEREllZHRCRjdueU9yb1RkU3JURng2bWhZQ2NPVXc?oc=5",
+   "source": "한국면세뉴스",
+   "published": 1798678483.0,
+   "summary": "[오늘의 신상] 삼립·배스킨라빈스·스타벅스, 새해·겨울철 수요 겨냥 신제품 출시 한국면세뉴스",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "배스킨라빈스",
+    "스타벅스"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "327dc3": {
+   "id": "327dc3",
+   "title": "어뮤즈, 올리브영 ‘해리포터’ 협업 참여···한정판 퍼퓸 에디션 5종 출시",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kMXVCdWV6LVd4TzJjNzZVLUxOODZReHR1SmFWNUN6Uy1YdTNkU1B5eGFuaS0weTd2UEZ5LVNNcHdjaUVuNzM1X0t3?oc=5",
+   "source": "주간현대",
+   "published": 1798619880.0,
+   "summary": "어뮤즈, 올리브영 ‘해리포터’ 협업 참여···한정판 퍼퓸 에디션 5종 출시 주간현대",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영",
+    "어뮤즈"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "e3a4a3": {
+   "id": "e3a4a3",
+   "title": "KFC, 폼폼푸린 협업 신메뉴 ‘올댓치즈’ 출시...앱 이벤트&프로모션 진행",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JUW91aGI4RG83UHczUng1TUZka0tuUi1kcWxOVkxGYjBpWmZ2Qml3VGFhSWQybmhUX2pzVjhZaUJtQlh0TDJVQU1OLVpwN3BVdlVLaF9ua09zNHNMVzlOX3BNSXdQUQ?oc=5",
+   "source": "푸드투데이",
+   "published": 1798619838.0,
+   "summary": "KFC, 폼폼푸린 협업 신메뉴 ‘올댓치즈’ 출시...앱 이벤트&프로모션 진행 푸드투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "2befac": {
+   "id": "2befac",
+   "title": "파스쿠찌 딸기 신메뉴 20% 할인 받으려면… 1월 해피오더 주문 일정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRW9lZkREU3BjSElQRTB5bzlVUV9vTlFETzB6TDF0M2VRbWp2Ump2WmJuTmM4Rnh3T1hCbUZtZVNIUmlXQXZPZll0aHZxemNiVEpJcVg4b2NSWXBQdEE5X2Z0c2N6LUpqQUdB?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": 1798613580.0,
+   "summary": "파스쿠찌 딸기 신메뉴 20% 할인 받으려면… 1월 해피오더 주문 일정 https://www.diarypoint.com/",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파스쿠찌"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "235c1e": {
+   "id": "235c1e",
+   "title": "bhc '콰삭모짜킹' 50만개 돌파…신메뉴 흥행에 판매 채널 확대",
+   "link": "https://www.msn.com/ko-kr/money/other/bhc-%EC%BD%B0%EC%82%AD%EB%AA%A8%EC%A7%9C%ED%82%B9-50%EB%A7%8C%EA%B0%9C-%EB%8F%8C%ED%8C%8C-%EC%8B%A0%EB%A9%94%EB%89%B4-%ED%9D%A5%ED%96%89%EC%97%90-%ED%8C%90%EB%A7%A4-%EC%B1%84%EB%84%90-%ED%99%95%EB%8C%80/ar-AA2kEcf9",
+   "source": "메가경제 on MSN",
+   "published": 1798651718.0,
+   "summary": "[메가경제=심영범 기자]치킨업계의 신메뉴 경쟁이 치열해지는 가운데 bhc가 신제품 흥행을 발판으로 판매 채널 확대에 나섰다. 신메뉴를 통한 소비자 관심을 실제 구매로 연결하고 온·오프라인 유통망을 활용해 고객 접점을 넓히려는 전략이다. 다이닝브랜즈그룹 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "bhc"
+   ],
+   "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "65b6bc": {
+   "id": "65b6bc",
+   "title": "성수동고릴라, 새해 팝업 목록 공개…'해리포터'부터 사쿠라의 꾸로셰까지",
+   "link": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EC%88%98%EB%8F%99%EA%B3%A0%EB%A6%B4%EB%9D%BC-%EC%83%88%ED%95%B4-%ED%8C%9D%EC%97%85-%EB%AA%A9%EB%A1%9D-%EA%B3%B5%EA%B0%9C-%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0-%EB%B6%80%ED%84%B0-%EC%82%AC%EC%BF%A0%EB%9D%BC%EC%9D%98-%EA%BE%B8%EB%A1%9C%EC%85%B0%EA%B9%8C%EC%A7%80/ar-AA2kE6yN",
+   "source": "싱글리스트 on MSN",
+   "published": 1798644669.0,
+   "summary": "성수동고릴라가 31일 올리브영의 ‘해리포터’ 협업 매장과 르세라핌 사쿠라의 뜨개질 브랜드 꾸로셰 등 새해 첫 달 서울 성수동에서 열리는 팝업스토어 목록을 공개했다.성수동 지역 정보를 소개하는 플랫폼 성수동고릴라는 ‘2027년 1월 월간팝업BOOK’에 서울 지하철 2호선 성수역과 뚝섬역, 서울숲 일대의 팝업스토어를 분야별로 정리했다.CJ올리브영은 1월 31일 ...",
+   "origin": "bing",
+   "category": "popup",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798687540.6797273,
    "status": "proposed"
   }
  },
