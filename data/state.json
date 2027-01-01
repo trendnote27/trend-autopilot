@@ -430,7 +430,17 @@
   "092116744a57": 1798687540.6797273,
   "39f22da2248c": 1798687540.6797273,
   "46fd95fd2f3e": 1798687540.6797273,
-  "712fc6f3b98e": 1798687540.6797273
+  "712fc6f3b98e": 1798687540.6797273,
+  "1b5c97541d04": 1798774317.3597927,
+  "75718c8039d7": 1798774317.3597927,
+  "a4aca7c0414b": 1798774317.3597927,
+  "a338f241d878": 1798774317.3597927,
+  "9045e4e8689b": 1798774317.3597927,
+  "c0eeb85bb234": 1798774317.3597927,
+  "d576490bf4ba": 1798774317.3597927,
+  "c2119d56a93b": 1798774317.3597927,
+  "fa58810d581f": 1798774317.3597927,
+  "5f8ddb5d140b": 1798774317.3597927
  },
  "candidates": {
   "9a52a0": {
@@ -4848,6 +4858,130 @@
     "올리브영"
    ],
    "found_at": 1798687540.6797273,
+   "status": "proposed"
+  },
+  "7d5268": {
+   "id": "7d5268",
+   "title": "피자 포장 40% 할인, 치킨 1+1…새해 외식 맛있는 할인 쏟아진다",
+   "link": "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EC%9D%8C%EB%A3%8C/%ED%94%BC%EC%9E%90-%ED%8F%AC%EC%9E%A5-40-%ED%95%A0%EC%9D%B8-%EC%B9%98%ED%82%A8-1-1-%EC%83%88%ED%95%B4-%EC%99%B8%EC%8B%9D-%EB%A7%9B%EC%9E%88%EB%8A%94-%ED%95%A0%EC%9D%B8-%EC%8F%9F%EC%95%84%EC%A7%84%EB%8B%A4/ar-AA2kI92H",
+   "source": "매일경제 on MSN",
+   "published": 1798732803.0,
+   "summary": "공차, 카드사 제휴 음료 할인 도미노, 신년 운세에 할인쿠폰 쿠팡이츠, 브랜드 100여곳 참여 왼쪽부터 공차코리아의 새해 행사 상품, 도미노피자의 가상공간 ‘도미노 스트리트’, KFC의 ‘올댓치즈’ 신메뉴. [사진제공=공차코리아·도미노피자·KFC, 챗지피티 편집] 새해 첫 사흘 연휴를 맞 외식업계가 잇달아 할인 행사에 나서고 있다. 고물가로 소비자들의 외식 ...",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "도미노피자",
+    "KFC",
+    "공차"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "c5fdb9": {
+   "id": "c5fdb9",
+   "title": "컴포즈커피, 생딸기 듬뿍 담은 겨울 시즌 신메뉴 출시",
+   "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285075",
+   "source": "비즈니스코리아",
+   "published": 1798690680.0,
+   "summary": "컴포즈커피가 내년 1월 5일부터 생딸기를 전면에 내세운 겨울 시즌 메뉴를 선보이며 제철 과일 음료 시장 공략에 나선다. 품질과 가격 경쟁력을 동시에 확보해 소비자들의 겨울 입맛을 사로잡겠다는 전략이다.이번 신메뉴는 음료 3종과 디저트 4종 등 총 7종으로 구성됐다. 음료 라인업은 생딸 ...",
+   "origin": "bing",
+   "category": "food",
+   "brands": [
+    "컴포즈커피"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "b6456c": {
+   "id": "b6456c",
+   "title": "크런틴, 올리브영 해리포터 콜라보 참여…‘휘낭시에바’ 2종 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PejVOa2RSWDFFT2NGY1E3cDRoV2xVRlN2Vng3SG9LUUluV3VhN043NGdndURZNTZPMWJHbUMybC0xaTRNTnM1czl4TUE5X2MyU3lCVWVKUWRfSGpUNmlWWnluWDZmTzlTdDlOdjhmdETSAXRBVV95cUxQSnB2ZndvS2RVdHJ4NlpmZTRzQjBpeGhPbW9wQzBCSzJOTGdQTThhWExKUHZTLUk2eFI3YU5ueFlLYjVnRkdwd1RPOUZZSlNZMC0tSklDQ2NtaWpnQnFrSm9RMEFvY0ZqUVluWmRzVWFON2hscQ?oc=5",
+   "source": "이뉴스투데이",
+   "published": 1798758000.0,
+   "summary": "크런틴, 올리브영 해리포터 콜라보 참여…‘휘낭시에바’ 2종 출시 이뉴스투데이",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "2e5e1c": {
+   "id": "2e5e1c",
+   "title": "KFC 새해 첫 신메뉴 ‘올댓치즈’…폼폼푸린과 협업, 2월 15일까지 한정 판매",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yc2R3OWJNUUZCQW5OTnFLM1R3Ty11cTJEczJieFEwd2tSS0loOHVQbzc2ZFFMRFM1amVwdG1nN3NKWVlhbUpYYkJmSk02S2VxX2FUTVV3?oc=5",
+   "source": "와우투데이",
+   "published": 1798729563.0,
+   "summary": "KFC 새해 첫 신메뉴 ‘올댓치즈’…폼폼푸린과 협업, 2월 15일까지 한정 판매 와우투데이",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "KFC"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "ed95d2": {
+   "id": "ed95d2",
+   "title": "공차 카드 제휴 할인·컴포즈커피 딸기 7종 출시…이디야 농구영신 참여",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uWC1meHJia1NWRlBueUtoSl9WVFY4VW1TODdudWVJUjE2LVdNeWx1NUd3aE1uRGN2WmJtZE9BVDZZaG0wR3FmTWdveVVhRFhULUFCaDBLcUw4eVBpRFhIcHZ6Nlc5Y3JYS0HSAW5BVV95cUxNVVFSWHlnNW1mcGkybXF3djg2dFRKN3ZUTFpMWFRZOU9tR245cEVZc0ExRzdKaHY1d0NQMlJ1R2hOOXFqSlREX2tXLW14VU53bzdUOGZWWWxjSGdwbHliYUZSUVk4Q0NnY0tReWRUdw?oc=5",
+   "source": "지피코리아",
+   "published": 1798709878.0,
+   "summary": "공차 카드 제휴 할인·컴포즈커피 딸기 7종 출시…이디야 농구영신 참여 지피코리아",
+   "origin": "google",
+   "category": "sale",
+   "brands": [
+    "컴포즈커피",
+    "이디야커피",
+    "공차"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "3a46b7": {
+   "id": "3a46b7",
+   "title": "파리바게뜨, 카카오프렌즈 협업 ‘춘식이 행복 키링’ 한정 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OOFdmeDhtV20wVWtjTnM1VHR5NUVNNkx5X1ZVeGJpc2d1U04wVDZYZXktcTVJOVpIYkRhLXNWLWRLWXZzNkZhUzFLdEMydUp1bnc3amZPekJLUy03TUduQkp3VXZ5VEJRUTFKbU1XcnE?oc=5",
+   "source": "신아일보",
+   "published": 1798697400.0,
+   "summary": "파리바게뜨, 카카오프렌즈 협업 ‘춘식이 행복 키링’ 한정 출시 신아일보",
+   "origin": "google",
+   "category": "food",
+   "brands": [
+    "파리바게뜨"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "a42118": {
+   "id": "a42118",
+   "title": "7년 연속 올리브영 맨즈 컬러립밤 1위 그라펜, '트리플립™ PRO' 해리포터 콜라보 에디션 출시",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JcG1CQ0NGRjJyWWxveFozYmw4RlIycEtieHZkdkNvdUQzZmN0djhFLVQ0aUhxMi1rNkE1WF9feU1xMnEzT0FLeHZlYmhoY0pfZkVNbHNOdVUwenYxOUNiUWtpTTZ1VFNRcEZQd010NkNtcnRVMGNVSTItYjM?oc=5",
+   "source": "비욘드포스트",
+   "published": 1798689600.0,
+   "summary": "7년 연속 올리브영 맨즈 컬러립밤 1위 그라펜, '트리플립™ PRO' 해리포터 콜라보 에디션 출시 비욘드포스트",
+   "origin": "google",
+   "category": "beauty",
+   "brands": [
+    "올리브영"
+   ],
+   "found_at": 1798774317.3597927,
+   "status": "proposed"
+  },
+  "4513c3": {
+   "id": "4513c3",
+   "title": "11번가, 새해 첫 ‘월간 십일절’…패션·뷰티 중심 할인 행사",
+   "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316292",
+   "source": "FETV",
+   "published": 1798711140.0,
+   "summary": "11번가는 내년 1월 1일부터 11일까지 ‘월간 십일절’을 진행한다고 밝혔다. 행사 기간 게스, 밀레, 미샤, 휠라, 에스트라 등 주요 패션˙뷰티 브랜드 상품을 일별 특가로 판매하고 전용 11% 할인 쿠폰을 제공한다.",
+   "origin": "bing",
+   "category": "sale",
+   "brands": [
+    "에스트라"
+   ],
+   "found_at": 1798774317.3597927,
    "status": "proposed"
   }
  },
